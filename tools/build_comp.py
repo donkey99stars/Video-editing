@@ -107,8 +107,17 @@ def scene(id, img, vo=None, lead=0.5, tail=0.5, dur=None, xin=("cut", 0), fout=0
                   cam=cam, ov=list(ov), note=note, img_style=img_style, ease=ease, plate=plate))
 
 
+# MUKA DEPAN --------------------------------------------------------------------
+scene("cover", "img19", None, dur=7.2, xin=("fade", 0.6),
+      cam=(1.15, 1.19, 0, 420, 0, 0, 0, 0), note="Muka depan tugasan", plate="cut/img19_plate.jpg",
+      ov=[("kites_far", dict(items=[dict(sp="20b", x=1240, y=170, w=46, at=0.4, dx=-30),
+                                    dict(sp="04b", x=1780, y=120, w=38, at=0.9, dx=20, flip=True)])),
+          ("birds", dict(n=5, x0=2000, y0=240, x1=900, y1=180, dur=7.5, at=0.6, seed=3, size=22)),
+          ("kite_live", dict(name="img19", sway=4, bob=14, drift=16, pivot=(0.55, 0.42))),
+          ("cover", dict(at=0.25)),
+          ("sweep", dict(at=4.6, dur=1.6))])
 # HOOK ------------------------------------------------------------------------
-scene("s00", "img13", "h1", lead=0.9, tail=0.45, xin=("fade", 0.9),
+scene("s00", "img13", "h1", lead=0.9, tail=0.45, xin=("x", 0.9),
       cam=(1.0, 1.16, 937, 473, 0, 0, 0, 0), note="Hook A: busur bergetar — 'ia menyanyi'",
       ov=[("rings", dict(x=937, y=473, at=("h1", "Ia"), n=4, color=GOLD)),
           ("shake", dict(at=("h1", "Ia"), dur=1.5, amp=6, seed=11)),
@@ -784,6 +793,80 @@ def render_overlay(sc, k, kind, o, tl):
             t += 0.045
         js.append(f'tl.to("#{sc["id"]}-shk", {{x:0, y:0, duration:0.1, ease:"power1.out"}}, {t:.3f});')
         return "", js
+    if kind == "cover":
+        # assignment cover: logo strip, course, title, group + lecturer plaque
+        t0 = o.get("at", 0.2)
+        logos = [("ukm", None), ("logo/tekad57.png", 74), ("logo/citra.png", 84), ("logo/sdg.png", 74), ("logo/sdg4.png", 92)]
+        ukm = (f'<div id="{pid}-lg0" style="display:flex;align-items:center;gap:14px">'
+               f'<img src="assets/img/logo/ukm_crest.png" style="height:100px" alt=""/>'
+               f'<div style="font-family:\'Times New Roman\',\'Liberation Serif\',serif;color:#1a1a1a;line-height:1.0">'
+               f'<div style="font-size:27px;letter-spacing:0.02em"><span style="font-size:36px">U</span>NIVERSITI</div>'
+               f'<div style="font-size:27px;letter-spacing:0.02em"><span style="font-size:36px">K</span>EBANGSAAN</div>'
+               f'<div style="font-size:27px;letter-spacing:0.02em"><span style="font-size:36px">M</span>ALAYSIA</div>'
+               f'<div style="font-size:17px;font-style:italic;margin-top:4px;color:#333">The National University of Malaysia</div>'
+               f'</div></div>')
+        strip = ukm + "".join(
+            f'<div style="width:2px;height:70px;background:rgba(80,50,20,0.25)"></div>'
+            f'<img id="{pid}-lg{i}" src="assets/img/{src}" style="height:{h}px" alt=""/>'
+            for i, (src, h) in enumerate(logos) if src != "ukm")
+        names = [("NUR AMEERA NADIA BINTI MOHD ALI", "A201675"),
+                 ("NUR AINA SAFIA BINTI JELATULAH", "A200966"),
+                 ("MEI LISYA A/P MALITOU", "A202446")]
+        rows = "".join(
+            f'<div id="{pid}-n{i}" style="display:flex;justify-content:space-between;gap:30px;margin:5px 0">'
+            f'<span>{esc(n)}</span><span style="font-weight:400;letter-spacing:0.06em">{m}</span></div>'
+            for i, (n, m) in enumerate(names))
+        grad = "linear-gradient(180deg,#FFF0B8 0%,#F2C55C 45%,#C98A1E 100%)"
+        title_css = (f"font-family:'Playfair Display',serif;font-weight:800;background:{grad};"
+                     f"-webkit-background-clip:text;background-clip:text;color:transparent;"
+                     f"filter:drop-shadow(0 3px 0 rgba(70,28,6,0.9)) drop-shadow(0 10px 22px rgba(20,8,0,0.7));line-height:1.04")
+        wau = "".join(f'<span id="{pid}-w{i}" style="display:inline-block">{c if c != " " else "&nbsp;"}</span>'
+                      for i, c in enumerate("WAU BULAN"))
+        mk = f"""
+<div class="ov" style="background:linear-gradient(90deg, rgba(24,10,3,0.72) 0%, rgba(24,10,3,0.5) 38%, rgba(24,10,3,0) 62%)"></div>
+<div class="ov" style="background:linear-gradient(180deg, rgba(24,10,3,0.35) 0%, rgba(24,10,3,0) 22%)"></div>
+<div id="{pid}-strip" style="position:absolute;left:50%;top:30px;transform:translateX(-50%);display:flex;align-items:center;gap:30px;
+     padding:14px 40px;background:rgba(255,252,244,0.93);border-radius:22px;border:2px solid rgba(226,176,74,0.9);
+     box-shadow:0 12px 34px rgba(0,0,0,0.35);white-space:nowrap">{strip}</div>
+<div style="position:absolute;left:90px;top:228px;width:1060px">
+  <div id="{pid}-k" style="font-family:'Lato',sans-serif;font-weight:700;font-size:28px;letter-spacing:0.24em;color:{CREAM};
+       text-shadow:0 2px 10px rgba(0,0,0,0.8)">LMCR1212 &nbsp;·&nbsp; SASTERA SIBER</div>
+  <div id="{pid}-t1" style="{title_css};font-size:74px;margin-top:10px">PROJEK VIDEO KREATIF:</div>
+  <div id="{pid}-t2" style="{title_css};font-size:74px">WARISAN <span style="font-weight:400">×</span> AI</div>
+  <svg width="620" height="40" viewBox="0 0 620 40" style="display:block;margin:12px 0 4px;overflow:visible">
+    <line id="{pid}-l1" x1="0" y1="20" x2="280" y2="20" stroke="{GOLD}" stroke-width="2.5" stroke-linecap="round"/>
+    <path id="{pid}-m" d="M 312 4 A 17 17 0 1 0 312 36 A 13 13 0 1 1 312 4 Z" fill="{GOLD}"/>
+    <line id="{pid}-l2" x1="340" y1="20" x2="620" y2="20" stroke="{GOLD}" stroke-width="2.5" stroke-linecap="round"/>
+  </svg>
+  <div id="{pid}-wb" style="font-family:'Playfair Display',serif;font-weight:700;font-size:112px;letter-spacing:0.1em;color:{CREAM};
+       text-shadow:0 3px 0 rgba(70,28,6,0.85), 0 10px 34px rgba(20,8,0,0.85);line-height:1.0">{wau}</div>
+  <div id="{pid}-sub" style="font-family:'Playfair Display',serif;font-style:italic;font-size:44px;color:{GOLD};margin-top:8px;
+       text-shadow:0 3px 16px rgba(0,0,0,0.85)">Bulan Sabit di Langit Kelantan</div>
+</div>
+<div id="{pid}-pl" style="position:absolute;left:90px;top:742px;width:880px;padding:18px 34px 20px;border-radius:18px;
+     background:linear-gradient(180deg,#FBE7A8 0%,#E9C46A 55%,#C9962E 100%);border:3px solid #7A4A12;
+     box-shadow:inset 0 0 0 5px rgba(255,244,210,0.55), 0 14px 34px rgba(0,0,0,0.5);
+     font-family:'Lato',sans-serif;font-weight:700;font-size:27px;color:#3A1E06">
+  <div style="font-size:22px;letter-spacing:0.2em;color:#6B3A0C;margin-bottom:6px">DISEDIAKAN OLEH:</div>
+  {rows}
+  <div id="{pid}-lec" style="border-top:2px solid rgba(122,74,18,0.45);margin-top:12px;padding-top:10px;font-size:25px">
+    <span style="font-size:22px;letter-spacing:0.2em;color:#6B3A0C">PENSYARAH: </span>PROF. MADYA DR. AFIFUDDIN HUSAIRI BIN HUSSAIN</div>
+</div>"""
+        js += [
+            f'tl.fromTo("#{pid}-strip", {{opacity:0, y:-50}}, {{opacity:1, y:0, duration:0.8, ease:"power3.out"}}, {t0});',
+            f'tl.fromTo("#{pid}-strip img, #{pid}-lg0", {{opacity:0, scale:0.6}}, {{opacity:1, scale:1, duration:0.5, stagger:0.09, ease:"back.out(2)"}}, {t0 + 0.3});',
+            f'tl.fromTo("#{pid}-k", {{opacity:0, x:-30}}, {{opacity:1, x:0, duration:0.6, ease:"power2.out"}}, {t0 + 0.5});',
+            f'tl.fromTo("#{pid}-t1", {{opacity:0, y:40, filter:"blur(8px)"}}, {{opacity:1, y:0, filter:"blur(0px)", duration:0.8, ease:"power3.out"}}, {t0 + 0.7});',
+            f'tl.fromTo("#{pid}-t2", {{opacity:0, y:40, filter:"blur(8px)"}}, {{opacity:1, y:0, filter:"blur(0px)", duration:0.8, ease:"power3.out"}}, {t0 + 0.9});',
+            f'tl.fromTo("#{pid}-l1", {{attr:{{x2:0}}}}, {{attr:{{x2:280}}, duration:0.7, ease:"power2.out"}}, {t0 + 1.3});',
+            f'tl.fromTo("#{pid}-l2", {{attr:{{x1:620}}}}, {{attr:{{x1:340}}, duration:0.7, ease:"power2.out"}}, {t0 + 1.3});',
+            f'tl.fromTo("#{pid}-m", {{opacity:0, rotation:-90, scale:0.3, transformOrigin:"50% 50%"}}, {{opacity:1, rotation:0, scale:1, duration:0.7, ease:"back.out(2)"}}, {t0 + 1.3});',
+            f'tl.fromTo("#{pid}-wb span", {{opacity:0, y:60, scale:0.5}}, {{opacity:1, y:0, scale:1, duration:0.55, stagger:0.06, ease:"back.out(2.2)"}}, {t0 + 1.5});',
+            f'tl.fromTo("#{pid}-sub", {{opacity:0, y:16}}, {{opacity:1, y:0, duration:0.7, ease:"power2.out"}}, {t0 + 2.1});',
+            f'tl.fromTo("#{pid}-pl", {{opacity:0, y:70}}, {{opacity:1, y:0, duration:0.8, ease:"power3.out"}}, {t0 + 2.3});',
+            f'tl.fromTo("#{pid}-pl > div:not(:first-child)", {{opacity:0, x:-20}}, {{opacity:1, x:0, duration:0.45, stagger:0.15, ease:"power2.out"}}, {t0 + 2.6});',
+        ]
+        return mk, js
     raise ValueError(kind)
 
 
@@ -989,6 +1072,8 @@ bed("hum-close", HUM, S0("s23"), S1("s23") + 0.5, 0.12, fi=1.0, fo=3.0, ms=25)
 
 # Gongs mark the three structural beats: title lands, climax, closing line.
 GONG = "assets/sfx/gong.mp3"
+fx("gong-cover", GONG, S0("cover") + 0.3, 5.0, 0.42)
+fx("sfx-cover", "assets/sfx/whoosh-cinematic.mp3", S0("cover") + 1.4, 3.0, 0.12)
 fx("gong-title", GONG, S0("s05") + 1.0, 5.0, 0.5)
 fx("gong-climax", GONG, S0("s20"), 5.0, 0.42)
 fx("gong-close", GONG, S0("s23") + 1.2, 5.0, 0.5)
@@ -1030,6 +1115,7 @@ def music(id, src, a, b, up, duck, fi, fo, ms=0.0, pre=None):
 
 
 LOFI, CALM, FEST = "assets/music/lofi_gamelan_bed.mp3", "assets/music/calm_gamelan_bed.mp3", "assets/music/festive_bed.mp3"
+music("mus-cover", CALM, S0("cover"), S0("s00") + 0.9, up=0.6, duck=0.2, fi=1.0, fo=0.9, ms=8)
 music("mus-calm-a", CALM, S0("s02") - 0.6, S0("s05") + 0.6, up=0.38, duck=0.2, fi=2.5, fo=0.8)
 music("mus-lofi", LOFI, S0("s05"), S0("s14") + 1.0, up=0.36, duck=0.2, fi=0.3, fo=1.4, pre=(S1("s05"), 0.75))
 music("mus-fest-a", FEST, S0("s15"), S0("s16") + 0.8, up=0.5, duck=0.24, fi=0.5, fo=0.9)

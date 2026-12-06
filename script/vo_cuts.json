@@ -1,0 +1,294 @@
+{
+ "h1": {
+  "raw_start": 0,
+  "raw_end": 5.01,
+  "pieces": [
+   [
+    0,
+    3.675
+   ],
+   [
+    3.765,
+    5.01
+   ]
+  ],
+  "duration": 4.92,
+  "pause_removed": 0.09
+ },
+ "h2": {
+  "raw_start": 6.04,
+  "raw_end": 10.270000000000001,
+  "pieces": [
+   [
+    6.04,
+    10.270000000000001
+   ]
+  ],
+  "duration": 4.23,
+  "pause_removed": 0.0
+ },
+ "k01": {
+  "raw_start": 11.639999999999999,
+  "raw_end": 15.51,
+  "pieces": [
+   [
+    11.639999999999999,
+    15.51
+   ]
+  ],
+  "duration": 3.87,
+  "pause_removed": 0.0
+ },
+ "k02": {
+  "raw_start": 15.92,
+  "raw_end": 20.82,
+  "pieces": [
+   [
+    15.92,
+    20.82
+   ]
+  ],
+  "duration": 4.9,
+  "pause_removed": 0.0
+ },
+ "k03": {
+  "raw_start": 21.6,
+  "raw_end": 27.689999999999998,
+  "pieces": [
+   [
+    21.6,
+    27.689999999999998
+   ]
+  ],
+  "duration": 6.09,
+  "pause_removed": 0.0
+ },
+ "k05": {
+  "raw_start": 28.42,
+  "raw_end": 34.900000000000006,
+  "pieces": [
+   [
+    28.42,
+    34.900000000000006
+   ]
+  ],
+  "duration": 6.48,
+  "pause_removed": 0.0
+ },
+ "k06": {
+  "raw_start": 35.25,
+  "raw_end": 44.57,
+  "pieces": [
+   [
+    35.25,
+    38.63
+   ],
+   [
+    38.87,
+    44.57
+   ]
+  ],
+  "duration": 9.08,
+  "pause_removed": 0.24
+ },
+ "k07": {
+  "raw_start": 45.5,
+  "raw_end": 53.09,
+  "pieces": [
+   [
+    45.5,
+    53.09
+   ]
+  ],
+  "duration": 7.59,
+  "pause_removed": 0.0
+ },
+ "k08": {
+  "raw_start": 54.3,
+  "raw_end": 63.080000000000005,
+  "pieces": [
+   [
+    54.3,
+    63.080000000000005
+   ]
+  ],
+  "duration": 8.78,
+  "pause_removed": 0.0
+ },
+ "k09": {
+  "raw_start": 64.0,
+  "raw_end": 72.4,
+  "pieces": [
+   [
+    64.0,
+    67.19
+   ],
+   [
+    67.63000000000001,
+    72.4
+   ]
+  ],
+  "duration": 7.96,
+  "pause_removed": 0.44
+ },
+ "k10": {
+  "raw_start": 73.24,
+  "raw_end": 80.0,
+  "pieces": [
+   [
+    73.24,
+    80.0
+   ]
+  ],
+  "duration": 6.76,
+  "pause_removed": 0.0
+ },
+ "k11": {
+  "raw_start": 80.88,
+  "raw_end": 89.85000000000001,
+  "pieces": [
+   [
+    80.88,
+    84.28
+   ],
+   [
+    85.01,
+    89.85000000000001
+   ]
+  ],
+  "duration": 8.24,
+  "pause_removed": 0.73
+ },
+ "k12": {
+  "raw_start": 91.06,
+  "raw_end": 94.53,
+  "pieces": [
+   [
+    91.06,
+    94.53
+   ]
+  ],
+  "duration": 3.47,
+  "pause_removed": 0.0
+ },
+ "k13": {
+  "raw_start": 95.2,
+  "raw_end": 103.45,
+  "pieces": [
+   [
+    95.2,
+    103.45
+   ]
+  ],
+  "duration": 8.25,
+  "pause_removed": 0.0
+ },
+ "k14": {
+  "raw_start": 104.42999999999999,
+  "raw_end": 114.26,
+  "pieces": [
+   [
+    104.42999999999999,
+    109.27
+   ],
+   [
+    109.78,
+    114.26
+   ]
+  ],
+  "duration": 9.32,
+  "pause_removed": 0.51
+ },
+ "k15": {
+  "raw_start": 114.89999999999999,
+  "raw_end": 120.18,
+  "pieces": [
+   [
+    114.89999999999999,
+    120.18
+   ]
+  ],
+  "duration": 5.28,
+  "pause_removed": 0.0
+ },
+ "k16": {
+  "raw_start": 121.03999999999999,
+  "raw_end": 128.89000000000001,
+  "pieces": [
+   [
+    121.03999999999999,
+    124.515
+   ],
+   [
+    124.765,
+    128.89000000000001
+   ]
+  ],
+  "duration": 7.6,
+  "pause_removed": 0.25
+ },
+ "k17": {
+  "raw_start": 129.99,
+  "raw_end": 136.41,
+  "pieces": [
+   [
+    129.99,
+    136.41
+   ]
+  ],
+  "duration": 6.42,
+  "pause_removed": 0.0
+ },
+ "k18": {
+  "raw_start": 137.27,
+  "raw_end": 142.21,
+  "pieces": [
+   [
+    137.27,
+    142.21
+   ]
+  ],
+  "duration": 4.94,
+  "pause_removed": 0.0
+ },
+ "k19": {
+  "raw_start": 143.1,
+  "raw_end": 148.8,
+  "pieces": [
+   [
+    143.1,
+    148.8
+   ]
+  ],
+  "duration": 5.7,
+  "pause_removed": 0.0
+ },
+ "k20": {
+  "raw_start": 149.79,
+  "raw_end": 158.37,
+  "pieces": [
+   [
+    149.79,
+    153.44
+   ],
+   [
+    153.72,
+    158.37
+   ]
+  ],
+  "duration": 8.3,
+  "pause_removed": 0.28
+ },
+ "k21": {
+  "raw_start": 159.29,
+  "raw_end": 164.62,
+  "pieces": [
+   [
+    159.29,
+    164.62
+   ]
+  ],
+  "duration": 5.27,
+  "pause_removed": 0.0
+ }
+}

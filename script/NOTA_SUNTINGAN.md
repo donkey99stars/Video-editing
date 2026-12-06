@@ -1,6 +1,6 @@
 # Wau Bulan — Nota Suntingan (Pratonton Draf)
 
-**Durasi:** 3:04.9 · **Format:** 1920×1080, 30 fps · **Status:** PRATONTON — belum render akhir, belum ada muzik
+**Durasi:** 3:04.9 · **Format:** 1920×1080, 30 fps · **Status:** PRATONTON v2 — belum render akhir
 
 ## 1. Hook baharu (0:00–0:11)
 Video kini dibuka dengan **soalan + taruhan** sebelum cerita bermula:
@@ -54,6 +54,18 @@ Video kini dibuka dengan **soalan + taruhan** sebelum cerita bermula:
 | 2:48.7 | 7.2s | `img37.jpg` | Klip 22A: penutup |
 | 2:54.8 | 10.0s | `img38.jpg` | Klip 22B: kredit |
 ## 5. Grafik bergerak
+### Baharu dalam v2 — elemen bergerak
+- **Wau sebenar dalam gambar kini terbang** — wau dipotong keluar daripada gambar (segmentasi BiRefNet, `tools/kite_cutout.py`) dan latar langit di belakangnya ditampal semula. Wau itu berayun, terapung dan hanyut ditiup angin di **Tajuk (img04), Imbas kembali (img05), Klimaks (img19, wau naik ke langit), Klip 20 (img20)**
+- **Wau-wau jauh** di langit: Tajuk, Imbas kembali (sepia), Festival (3 wau melayang melintas), Klip 20, Penutup (siluet di bawah bulan)
+- **Klimaks:** pada "nyanyiannya bergema semula", **5 wau naik satu demi satu dari kaki langit**: langit yang kosong di Hook kini penuh semula
+- **Hook B:** satu wau terakhir di langit **jatuh dan hilang** pada "semakin jarang", sebagai simbol warisan yang pudar
+- **Gegaran kamera** mengikut dengungan busur (Hook, Klip 13)
+- **Burung terbang** (Klip 1, Klip 17), **jalur angin** (Klip 18), **bintang berkelip** (Penutup)
+- **Penjejak langkah "SENI PEMBUATAN" 1→4** (Meraut buluh → Menebuk motif → Menampal kertas → Memasang busur) di Klip 9–12
+- **Kesan cahaya hangat** (light leak) semasa masuk ke imbas kembali sepia dan pada subuh Klip 17; **kilatan cahaya** pada potongan ke klimaks
+- Dibetulkan: jalur hitam nipis di tepi frame semasa zum (Klip 5, Klip 19)
+
+### Dari v1
 - **Gelang getaran** emas dari tali busur (Hook, Klip 13, Klip 19) — divisualkan bunyi "menyanyi"
 - **Kain diselak + sapuan cahaya** mendedahkan wau (Klip 3)
 - **Tajuk** "WAU BULAN" + garis emas + bulan sabit (Klip 4)
@@ -73,13 +85,18 @@ Video kini dibuka dengan **soalan + taruhan** sebelum cerita bermula:
 | Ambien (sawah pagi, cengkerik, angin) | ~−20 dB di bawah suara | ElevenLabs SFX, loop |
 | Dengungan wau | −12 dB pada Tajuk, Klip 13, Klip 19 | Lebih perlahan di Hook, Festival, Klip 20, Penutup |
 | Aksen (kain, kilauan, syiling, raut buluh, pop label, whoosh, riser→impak klimaks, gelak kanak-kanak) | −26 hingga −32 LUFS | |
-| **Muzik** | **BELUM ADA** | Slot disediakan dalam `index.html` (−24 dB bawah suara, −14 dB pada Tajuk & Penutup) |
+| **Muzik — gamelan tenang** | penuh ~−22 LUFS; bawah suara ~−34 LUFS | Klip 1–3, Klip 15–18, Penutup |
+| **Muzik — lofi gamelan (beat)** | "drop" pada Tajuk; kemudian di bawah suara | Tajuk → Klip 12 (berhenti pada Klip 13 supaya dengungan busur menonjol) |
+| **Muzik — rebana & gamelan meriah** | | Festival (Klip 14) dan Klimaks → Klip 21 |
+| **Gong** | | Tajuk muncul, potongan ke klimaks, "Jagalah warisan" |
 
+> Muzik **diturunkan secara automatik setiap kali suara bercakap** (ducking ~16 dB di bawah suara) dan naik semula di celah ayat yang panjang. Semua muzik dijana dengan ElevenLabs Sound Effects v3 (gelung 30 s; ~317 kredit).
+>
 > Aras diukur dengan alat (LUFS), **belum didengar oleh manusia** — sila semak terutamanya bunyi dengungan wau.
 
 ## 7. Perlu semakan anda
 1. **Gambar Klip 3 tiada** — `3.jpg` hampir sama dengan `10.jpg` (menebuk kertas). Klip 3 kini guna petikan wau dari `7.jpg`. Jika anda ada gambar "tangan membuka kain, wau terserlah", hantar dan saya ganti.
 2. **`16.jpg` berbentuk segi empat (1024×1024)** — dipotong ke 16:9 (bahagian Tok Wan, gadis, wau & pelita kekal).
 3. **Fakta untuk disahkan:** "Wau Burung (Terengganu)", "Wau Jala Budi (Kedah)", "Warisan Kebangsaan", "syiling 50 sen siri 1989".
-4. **Kredit:** "Animasi Video: Google Flow (Veo)" ditukar kepada "Animasi & Suntingan Video: HyperFrames" kerana video ini dibina daripada gambar pegun, bukan klip Flow. Baris "Muzik" masih "[akan ditambah]".
+4. **Kredit:** "Animasi Video: Google Flow (Veo)" ditukar kepada "Animasi & Suntingan Video: HyperFrames" kerana video ini dibina daripada gambar pegun, bukan klip Flow. Baris "Muzik" kini: "Gamelan, lofi & rebana dijana dengan ElevenLabs Sound Effects (AI)".
 5. **Sebutan TTS** — perkataan berkeyakinan rendah dalam transkripsi: "giliran" (2:43), beberapa "wau". Dengar sama ada sebutan betul.

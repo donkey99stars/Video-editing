@@ -9,17 +9,19 @@
   .label { position:absolute; font-family:'Lato',sans-serif; color:#FFF4DC; white-space:nowrap; }
   .card { background:rgba(20,10,6,0.62); border:1.5px solid rgba(226,176,74,0.85); border-radius:10px;
            padding:14px 24px 16px; box-shadow:0 10px 30px rgba(0,0,0,0.35); }
-  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.22em; font-size:20px; color:#E2B04A; }
+  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.2em; font-size:26px; color:#E2B04A; }
   .big { font-family:'Playfair Display',serif; font-weight:700; font-size:44px; color:#FFF4DC; margin-top:4px; }
   .chip { font-family:'Lato',sans-serif; font-weight:700; font-size:34px; letter-spacing:0.04em; color:#1A0F0A;
           background:#E2B04A; border-radius:999px; padding:10px 28px; box-shadow:0 6px 18px rgba(0,0,0,0.35); }
 </style>
   <div id="root" data-composition-id="s21" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
     <div id="s21-fx" class="fx">
+     <div id="s21-shk" class="cam">
       <div id="s21-cam" class="cam">
-        <img id="s21-img" class="plate" src="assets/img/img20.jpg" alt="" />
-        
+        <img id="s21-img" class="plate" src="assets/img/cut/img20_plate.jpg" alt="" />
+        <div class="ov" data-layout-ignore><div id="s21-o0-0" style="position:absolute;left:401px;top:123px;width:58px;height:55px;opacity:0"><div id="s21-o0-0-m" style="position:absolute;inset:0"><svg width="232" height="348" viewBox="0 0 232 348" style="position:absolute;left:26px;top:34px;overflow:visible"><path d="M 0 0 Q -29 139 -93 348" fill="none" stroke="rgba(255,240,210,0.35)" stroke-width="0.8"/></svg><img id="s21-o0-0-k" src="assets/img/cut/far_19.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;filter:saturate(0.8) brightness(1.04) contrast(0.9) blur(0.6px);transform:none"/></div></div><div id="s21-o0-1" style="position:absolute;left:780px;top:74px;width:40px;height:43px;opacity:0"><div id="s21-o0-1-m" style="position:absolute;inset:0"><svg width="160" height="240" viewBox="0 0 160 240" style="position:absolute;left:18px;top:27px;overflow:visible"><path d="M 0 0 Q -20 96 64 240" fill="none" stroke="rgba(255,240,210,0.35)" stroke-width="0.8"/></svg><img id="s21-o0-1-k" src="assets/img/cut/far_04.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;filter:saturate(0.8) brightness(1.04) contrast(0.9) blur(0.6px);transform:scaleX(-1)"/></div></div></div><div id="s21-o1" style="position:absolute;left:1305px;top:19px;width:349px;height:381px;transform-origin:50% 40%"><div id="s21-o1-m" style="position:absolute;inset:0;transform-origin:50% 40%"><img id="s21-o1-k" src="assets/img/cut/img20_kite_crop.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;transform-origin:50% 40%"/></div></div>
       </div>
+     </div>
       
     </div>
   </div>
@@ -29,7 +31,15 @@
     tl.fromTo("#s21-cam", {scale:1.0, x:0, y:0, transformOrigin:"900px 400px"},
               {scale:1.08, x:0, y:0, duration:9.300, ease:"none"}, 0);
     tl.fromTo("#s21-fx", {opacity:0}, {opacity:1, duration:0.5, ease:"power1.inOut"}, 0);
-    
+    tl.fromTo("#s21-o0-0", {opacity:0, y:0}, {opacity:0.92, y:0, duration:1.2, ease:"power2.out"}, 0.300);
+    tl.fromTo("#s21-o0-0-m", {x:0}, {x:25, duration:9.300, ease:"none"}, 0);
+    tl.fromTo("#s21-o0-0-k", {rotation:-5.000}, {rotation:5.000, duration:1.000, ease:"sine.inOut", repeat:8, yoyo:true}, 0.000);
+    tl.fromTo("#s21-o0-1", {opacity:0, y:0}, {opacity:0.92, y:0, duration:1.2, ease:"power2.out"}, 0.800);
+    tl.fromTo("#s21-o0-1-m", {x:0}, {x:20, duration:9.300, ease:"none"}, 0);
+    tl.fromTo("#s21-o0-1-k", {rotation:-5.000}, {rotation:5.000, duration:1.185, ease:"sine.inOut", repeat:6, yoyo:true}, 0.210);
+    tl.fromTo("#s21-o1-k", {rotation:-4.000}, {rotation:4.000, duration:1.150, ease:"sine.inOut", repeat:7, yoyo:true}, 0.000);
+    tl.fromTo("#s21-o1-m", {y:-12.000}, {y:12.000, duration:1.700, ease:"sine.inOut", repeat:4, yoyo:true}, 0.400);
+    tl.fromTo("#s21-o1-m", {x:-14.000}, {x:14.000, duration:2.300, ease:"sine.inOut", repeat:2, yoyo:true}, 0.900);
     window.__timelines["s21"] = tl;
   </script>
 </template>

@@ -14,6 +14,8 @@ COMP = PROJ / "compositions"
 COMP.mkdir(exist_ok=True)
 
 W, H = 1920, 1080
+KITES = json.load(open(ROOT / "wau-bulan/assets/img/cut/kites.json"))   # in-place kite cutouts (tools/kite_cutout.py)
+FAR = {"19": (320, 303), "20": (293, 320), "04": (298, 320), "20b": (293, 320), "04b": (298, 320)}               # small far-kite sprites, px
 GOLD, CREAM, RED, INK = "#E2B04A", "#FFF4DC", "#8E1B12", "#1A0F0A"
 
 # ----------------------------------------------------------------------------
@@ -99,21 +101,25 @@ S = []
 
 
 def scene(id, img, vo=None, lead=0.5, tail=0.5, dur=None, xin=("cut", 0), fout=0.0,
-          cam=(1.0, 1.08, 960, 540, 0, 0, 0, 0), ov=(), note="", img_style=None, ease="none"):
+          cam=(1.0, 1.08, 960, 540, 0, 0, 0, 0), ov=(), note="", img_style=None, ease="none", plate=None):
     S.append(dict(id=id, img=img, vo=vo, lead=lead, tail=tail, dur=dur, xin=xin, fout=fout,
-                  cam=cam, ov=list(ov), note=note, img_style=img_style, ease=ease))
+                  cam=cam, ov=list(ov), note=note, img_style=img_style, ease=ease, plate=plate))
 
 
 # HOOK ------------------------------------------------------------------------
 scene("s00", "img13", "h1", lead=0.9, tail=0.45, xin=("fade", 0.9),
       cam=(1.0, 1.16, 937, 473, 0, 0, 0, 0), note="Hook A: busur bergetar — 'ia menyanyi'",
-      ov=[("rings", dict(x=937, y=473, at=("h1", "Ia"), n=4, color=GOLD))])
+      ov=[("rings", dict(x=937, y=473, at=("h1", "Ia"), n=4, color=GOLD)),
+          ("shake", dict(at=("h1", "Ia"), dur=1.5, amp=6, seed=11))])
 scene("s01", "img15", "h2", lead=0.35, tail=0.8, xin=("cut", 0), fout=0.6,
       cam=(1.14, 1.0, 1500, 620, 0, 0, 0, 0), note="Hook B: langit kosong, remaja & telefon",
-      ov=[("vignette", dict(strength=0.55))])
+      ov=[("kites_far", dict(items=[dict(sp="20", x=560, y=210, w=64, at=0.0, rd=0.4, dx=60, sway=7,
+                                         fall=300, fall_at=("h2", "semakin"), fd=2.6)])),
+          ("vignette", dict(strength=0.55))])
 # BABAK 1 ---------------------------------------------------------------------
 scene("s02", "img01", "k01", lead=0.7, tail=0.45, xin=("fade", 0.9),
-      cam=(1.0, 1.12, 1060, 520, 0, 0, 0, 0), note="Klip 1: pulang ke kampung")
+      cam=(1.0, 1.12, 1060, 520, 0, 0, 0, 0), note="Klip 1: pulang ke kampung",
+      ov=[("birds", dict(n=7, x0=1700, y0=170, x1=-250, y1=110, dur=8.5, at=0.2, seed=5, size=28))])
 scene("s03", "img02", "k02", lead=0.35, tail=0.45, xin=("x", 0.6),
       cam=(1.0, 1.10, 1000, 470, 0, 0, 0, 0), note="Klip 2: para rumah, kain lusuh",
       ov=[("dust", dict(x0=1080, x1=1500, y0=0, y1=820, n=26, seed=7))])
@@ -122,12 +128,19 @@ scene("s04", "img07", "k03", lead=0.25, tail=0.6, xin=("cut", 0),
       note="Klip 3: wau terserlah (petikan dari img07 — tiada gambar khas Klip 3)",
       ov=[("cloth", dict(at=0.0, dur=1.1)), ("sweep", dict(at=0.9, dur=1.6))])
 scene("s05", "img04", None, dur=6.6, xin=("x", 0.8), fout=0.5,
-      cam=(1.18, 1.04, 960, 300, 0, 0, 80, -20), ease="power1.inOut", note="Klip 4: TAJUK",
-      ov=[("shade", dict()), ("title", dict(at=1.0))])
+      cam=(1.18, 1.04, 960, 300, 0, 0, 40, -10), ease="power1.inOut", note="Klip 4: TAJUK",
+      plate="cut/img04_plate.jpg",
+      ov=[("kites_far", dict(items=[dict(sp="20", x=420, y=250, w=86, at=0.5, rise=60, dx=40),
+                                    dict(sp="04", x=700, y=130, w=54, at=1.3, rise=50, dx=30, flip=True)])),
+          ("kite_live", dict(name="img04", sway=3.2, bob=12, drift=16, par=0.05)),
+          ("shade", dict()), ("title", dict(at=1.0))])
 # BABAK 2 ---------------------------------------------------------------------
 scene("s06", "img05", "k05", lead=0.6, tail=0.5, xin=("fade", 0.6),
-      cam=(1.06, 1.0, 960, 540, -30, 30, 0, 0), note="Klip 5: imbas kembali sepia",
-      ov=[("tag", dict(at=0.4, text="IMBAS KEMBALI", sub="Kelantan · 1960-an"))])
+      cam=(1.08, 1.04, 960, 540, -24, 24, 0, 0), note="Klip 5: imbas kembali sepia",
+      plate="cut/img05_plate.jpg",
+      ov=[("kites_far", dict(items=[dict(sp="19", x=1230, y=105, w=70, at=0.8, tint="sepia", dx=-30, op=0.8)])),
+          ("kite_live", dict(name="img05", sway=4.5, bob=14, drift=18, ps=2.2, pivot=(0.45, 0.4))),
+          ("tag", dict(at=0.4, text="IMBAS KEMBALI", sub="Kelantan · 1960-an"))])
 scene("s07", "img06", "k06", lead=0.4, tail=0.8, xin=("x", 0.8),
       cam=(1.0, 1.12, 940, 300, 0, 0, 0, 0), ease="power1.inOut", note="Klip 6: peta tiga negeri",
       ov=[("maplabel", dict(x=1350, y=368, at=("k06", "Burung"), name="Wau Burung", state="Terengganu", side="r")),
@@ -158,11 +171,15 @@ scene("s13", "img12", "k12", lead=0.3, tail=0.4, xin=("cut", 0),
       cam=(1.0, 1.08, 1000, 560, 0, 0, 0, 0), note="Klip 12: pasang busur")
 scene("s14", "img13", "k13", lead=0.4, tail=1.3, xin=("cut", 0), fout=0.5,
       cam=(1.06, 1.0, 937, 473, 0, 0, 0, 0), note="Klip 13: busur berdengung",
-      ov=[("rings", dict(x=937, y=473, at=("k13", "bergetar"), n=6, color=GOLD))])
+      ov=[("rings", dict(x=937, y=473, at=("k13", "bergetar"), n=6, color=GOLD)),
+          ("shake", dict(at=("k13", "bergetar"), dur=1.8, amp=4, seed=13))])
 # BABAK 4 ---------------------------------------------------------------------
 scene("s15", "img14", "k14", lead=0.5, tail=0.6, xin=("fade", 0.5),
       cam=(1.08, 1.08, 960, 540, 60, -60, 0, 0), note="Klip 14: Festival Wau Tumpat",
-      ov=[("tag", dict(at=0.4, text="FESTIVAL WAU ANTARABANGSA", sub="Tumpat, Kelantan"))])
+      ov=[("kites_far", dict(items=[dict(sp="19", x=330, y=360, w=150, at=0.1, dx=160, sway=6, blur=0),
+                                    dict(sp="04", x=1480, y=210, w=110, at=0.5, dx=-140, flip=True, sway=6, blur=0.2),
+                                    dict(sp="20", x=1010, y=110, w=66, at=0.9, dx=90)])),
+          ("tag", dict(at=0.4, text="FESTIVAL WAU ANTARABANGSA", sub="Tumpat, Kelantan"))])
 scene("s16", "img15", "k15", lead=0.4, tail=0.8, xin=("x", 0.8),
       cam=(1.0, 1.12, 1500, 620, 0, 0, 0, 0), note="Klip 15: anak muda & dunia digital",
       ov=[("vignette", dict(strength=0.45))])
@@ -171,21 +188,36 @@ scene("s17", "img16", "k16", lead=0.6, tail=1.0, xin=("x", 0.8), fout=0.8,
       img_style="square", ov=[("glow", dict(x=1653, y=352, r=260, seed=3))])
 # BABAK 5 ---------------------------------------------------------------------
 scene("s18", "img17", "k17", lead=0.7, tail=0.4, xin=("fade", 0.8),
-      cam=(1.0, 1.10, 900, 560, 0, 0, 0, 0), note="Klip 17: subuh ke sawah")
+      cam=(1.0, 1.10, 900, 560, 0, 0, 0, 0), note="Klip 17: subuh ke sawah",
+      ov=[("birds", dict(n=6, x0=-150, y0=190, x1=2050, y1=120, dur=7.0, at=0.3, seed=8, size=30))])
 scene("s19", "img18", "k18", lead=0.3, tail=0.35, xin=("cut", 0),
-      cam=(1.0, 1.07, 1000, 500, 0, 0, 0, 0), note="Klip 18: lepaskan wau")
+      cam=(1.0, 1.07, 1000, 500, 0, 0, 0, 0), note="Klip 18: lepaskan wau",
+      ov=[("wind", dict(n=7, y0=60, y1=430, at=0.1, gap=0.6, seed=4))])
 scene("s20", "img19", "k19", lead=0.25, tail=2.0, xin=("cut", 0),
-      cam=(1.12, 1.0, 1100, 300, 0, 0, 60, -10), ease="power2.out", note="Klip 19: KLIMAKS — wau megah",
-      ov=[("rings", dict(x=1150, y=330, at=("k19", "nyanyiannya"), n=5, color=CREAM))])
+      cam=(1.12, 1.03, 1100, 300, 0, 0, 20, -6), ease="power2.out", note="Klip 19: KLIMAKS — wau megah",
+      plate="cut/img19_plate.jpg",
+      ov=[("kites_far", dict(items=[dict(sp="20", x=300, y=300, w=84, at=("k19", "nyanyiannya"), off=0.0, rise=280, dx=30),
+                                    dict(sp="04", x=590, y=170, w=60, at=("k19", "nyanyiannya"), off=0.6, rise=300, dx=25, flip=True),
+                                    dict(sp="19", x=150, y=130, w=52, at=("k19", "nyanyiannya"), off=1.2, rise=300, dx=20),
+                                    dict(sp="20b", x=760, y=400, w=44, at=("k19", "nyanyiannya"), off=1.8, rise=200, dx=20, flip=True),
+                                    dict(sp="04b", x=1810, y=330, w=56, at=("k19", "nyanyiannya"), off=2.3, rise=280, dx=-20)])),
+          ("kite_live", dict(name="img19", sway=3.5, bob=14, drift=18, rise=(90, 2.4), par=0.0, pivot=(0.55, 0.42))),
+          ("rings", dict(x=1150, y=330, at=("k19", "nyanyiannya"), n=5, color=CREAM))])
 scene("s21", "img20", "k20", lead=0.4, tail=0.6, xin=("x", 0.5),
-      cam=(1.0, 1.08, 900, 400, 0, 0, 0, 0), note="Klip 20: tali yang teguh")
+      cam=(1.0, 1.08, 900, 400, 0, 0, 0, 0), note="Klip 20: tali yang teguh", plate="cut/img20_plate.jpg",
+      ov=[("kites_far", dict(items=[dict(sp="19", x=430, y=150, w=58, at=0.3, dx=25),
+                                    dict(sp="04", x=800, y=95, w=40, at=0.8, dx=20, flip=True)])),
+          ("kite_live", dict(name="img20", sway=4, bob=12, drift=14, ps=2.3, pivot=(0.5, 0.4)))])
 scene("s22", "img21", "k21", lead=0.4, tail=0.9, xin=("x", 0.8),
       cam=(1.0, 1.08, 1000, 600, 0, 0, 0, 0), note="Klip 21: mewariskan")
 scene("s23", "img37", None, dur=7.2, xin=("x", 1.0),
       cam=(1.0, 1.06, 960, 380, 0, 0, 0, 0), note="Klip 22A: penutup",
-      ov=[("closing", dict(at=1.2))])
+      ov=[("stars", dict(n=46, x0=0, x1=1920, y0=0, y1=520, seed=21, avoid=(930, 330, 300))),
+          ("kites_far", dict(items=[dict(sp="20", x=1470, y=220, w=66, at=0.4, tint="sil", dx=-40, op=0.85),
+                                    dict(sp="04", x=360, y=300, w=48, at=1.0, tint="sil", dx=30, op=0.8, flip=True)])),
+          ("closing", dict(at=1.2))])
 scene("s24", "img38", None, dur=10.0, xin=("x", 1.0), fout=1.0,
-      cam=(1.0, 1.0, 960, 540, 0, 0, 0, 0), note="Klip 22B: kredit",
+      cam=(1.0, 1.03, 960, 540, 0, 0, 0, 0), note="Klip 22B: kredit",
       ov=[("credits", dict(at=0.6))])
 
 # ----------------------------------------------------------------------------
@@ -225,7 +257,7 @@ SCENE_CSS = f"""
   .label {{ position:absolute; font-family:'Lato',sans-serif; color:{CREAM}; white-space:nowrap; }}
   .card {{ background:rgba(20,10,6,0.62); border:1.5px solid rgba(226,176,74,0.85); border-radius:10px;
            padding:14px 24px 16px; box-shadow:0 10px 30px rgba(0,0,0,0.35); }}
-  .kicker {{ font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.22em; font-size:20px; color:{GOLD}; }}
+  .kicker {{ font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.2em; font-size:26px; color:{GOLD}; }}
   .big {{ font-family:'Playfair Display',serif; font-weight:700; font-size:44px; color:{CREAM}; margin-top:4px; }}
   .chip {{ font-family:'Lato',sans-serif; font-weight:700; font-size:34px; letter-spacing:0.04em; color:{INK};
           background:{GOLD}; border-radius:999px; padding:10px 28px; box-shadow:0 6px 18px rgba(0,0,0,0.35); }}
@@ -234,6 +266,16 @@ SCENE_CSS = f"""
 
 def esc(s):
     return html.escape(s, quote=True)
+
+
+def osc(sel, prop, amp, period, D, ph=0.0, base=0.0):
+    """Swing `prop` of `sel` between base-amp and base+amp, half a period each way, ending inside the scene."""
+    half = period / 2
+    n = int((D - ph) // half)
+    if n < 1:
+        return []
+    return [f'tl.fromTo("{sel}", {{{prop}:{base - amp:.3f}}}, {{{prop}:{base + amp:.3f}, duration:{half:.3f}, '
+            f'ease:"sine.inOut", repeat:{n - 1}, yoyo:true}}, {ph:.3f});']
 
 
 def render_overlay(sc, k, kind, o, tl):
@@ -349,7 +391,7 @@ def render_overlay(sc, k, kind, o, tl):
 <div id="{pid}" class="label" style="{pos}">
   <div style="background:{bg};border:{border};border-radius:10px;padding:10px 22px 12px;box-shadow:0 8px 24px rgba(0,0,0,0.35)">
     <div style="font-family:'Playfair Display',serif;font-weight:700;font-size:{40 if hero else 34}px;color:{CREAM}">{esc(o['name'])}</div>
-    <div class="kicker" style="font-size:18px;color:{'#FFE3A3' if hero else GOLD}">{esc(o['state']).upper()}</div>
+    <div class="kicker" style="font-size:24px;color:{'#FFE3A3' if hero else GOLD}">{esc(o['state']).upper()}</div>
   </div>
 </div>"""
         js += [f'tl.fromTo("#{pid}-ring", {{opacity:0.9, scale:0.3}}, {{opacity:0, scale:1.4, duration:1.0, ease:"sine.out"}}, {t0-0.05:.3f});',
@@ -440,7 +482,7 @@ def render_overlay(sc, k, kind, o, tl):
             ("Suara Latar", "ElevenLabs — suara “Aisyah”"),
             ("Kesan Bunyi", "ElevenLabs Sound Effects & pustaka bunyi HyperFrames"),
             ("Animasi & Suntingan Video", "HyperFrames (HTML → video)"),
-            ("Muzik", "Muzik Tradisional Tanpa Hak Cipta — [akan ditambah]"),
+            ("Muzik", "Gamelan, lofi & rebana dijana dengan ElevenLabs Sound Effects (AI)"),
         ]
         rows_html = "".join(
             f'<div class="crow" style="display:flex;gap:28px;margin:7px 0"><div style="width:380px;text-align:right;'
@@ -459,8 +501,109 @@ def render_overlay(sc, k, kind, o, tl):
 </div>"""
         js += [f'tl.fromTo("#{pid}-h", {{opacity:0, y:12}}, {{opacity:1, y:0, duration:0.6, ease:"expo.out"}}, {t0});',
                f'tl.fromTo("#{pid}-rows .crow", {{opacity:0}}, {{opacity:1, duration:0.35, stagger:0.12, ease:"power1.out"}}, {t0+0.4});',
-               f'tl.fromTo("#{pid}-n", {{opacity:0}}, {{opacity:1, duration:0.5}}, {t0+1.4});']
+               f'tl.fromTo("#{pid}-n", {{opacity:0}}, {{opacity:1, duration:0.5}}, {t0+0.9});']
         return mk, js
+
+    if kind == "kite_live":
+        # the kite cut out of this very picture, flying on its own layer over the clean plate
+        k = KITES[o["name"]]
+        px, py = o.get("pivot", (0.5, 0.45))
+        org = f"{px*100:.0f}% {py*100:.0f}%"
+        mk = (f'<div id="{pid}" style="position:absolute;left:{k["x"]}px;top:{k["y"]}px;width:{k["w"]}px;height:{k["h"]}px;transform-origin:{org}">'
+              f'<div id="{pid}-m" style="position:absolute;inset:0;transform-origin:{org}">'
+              f'<img id="{pid}-k" src="assets/img/cut/{o["name"]}_kite_crop.png" alt="" '
+              f'style="position:absolute;inset:0;width:100%;height:100%;transform-origin:{org}"/></div></div>')
+        par = o.get("par", 0.0)
+        if par or o.get("rise"):
+            dy, rd = o.get("rise", (0, 1))
+            js.append(f'tl.fromTo("#{pid}", {{scale:{1 + par}, y:{dy}}}, {{scale:1, y:0, duration:{rd if dy else D:.2f}, ease:"power2.out"}}, 0);')
+        js += osc(f"#{pid}-k", "rotation", o.get("sway", 3), o.get("ps", 2.6), D)
+        js += osc(f"#{pid}-m", "y", o.get("bob", 12), o.get("pb", 3.4), D, ph=0.4)
+        js += osc(f"#{pid}-m", "x", o.get("drift", 14), o.get("pd", 4.6), D, ph=0.9)
+        return mk, js
+    if kind == "kites_far":
+        # distant kites: small sprites with haze; optional rise from the horizon
+        parts = []
+        for i, it in enumerate(o["items"]):
+            sw, sh = FAR[it["sp"]]
+            w = it["w"]
+            h = w * sh / sw
+            tint = {"sepia": "sepia(1) saturate(0.7) brightness(0.95)", "sil": "brightness(0)",
+                    None: "saturate(0.8) brightness(1.04) contrast(0.9)"}[it.get("tint")]
+            blur = it.get("blur", 0.6 if w < 120 else 0.3)
+            flip = "scaleX(-1)" if it.get("flip") else "none"
+            q = f"{pid}-{i}"
+            parts.append(
+                f'<div id="{q}" style="position:absolute;left:{it["x"] - w/2:.0f}px;top:{it["y"] - h/2:.0f}px;width:{w}px;height:{h:.0f}px;opacity:0">'
+                f'<div id="{q}-m" style="position:absolute;inset:0">'
+                f'<svg width="{w*4}" height="{w*6}" viewBox="0 0 {w*4} {w*6}" style="position:absolute;left:{w*0.45:.0f}px;top:{h*0.62:.0f}px;overflow:visible">'
+                f'<path d="M 0 0 Q {-w*0.5:.0f} {w*2.4:.0f} {-w*1.6*(1 if not it.get("flip") else -1):.0f} {w*6:.0f}" fill="none" stroke="rgba(255,240,210,{0.35 if it.get("tint") != "sil" else 0.5})" stroke-width="{max(0.8, w/110):.1f}"/></svg>'
+                f'<img id="{q}-k" src="assets/img/cut/far_{it["sp"]}.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;'
+                f'filter:{tint} blur({blur}px);transform:{flip}"/></div></div>')
+            t0 = at_time(sc, it.get("at", 0.0)) + it.get("off", 0.0)
+            rise = it.get("rise", 0)
+            op = it.get("op", 0.92)
+            js.append(f'tl.fromTo("#{q}", {{opacity:0, y:{rise}}}, {{opacity:{op}, y:0, duration:{it.get("rd", 1.2 if not rise else 2.4)}, ease:"power2.out"}}, {t0:.3f});')
+            js.append(f'tl.fromTo("#{q}-m", {{x:0}}, {{x:{it.get("dx", 30)}, duration:{D:.3f}, ease:"none"}}, 0);')
+            js += osc(f"#{q}-k", "rotation", it.get("sway", 5), it.get("ps", 2.0 + 0.37 * i), D, ph=0.21 * i)
+            if it.get("fall"):   # a kite losing the wind: drifts down and away
+                js.append(f'tl.to("#{q}", {{y:{it["fall"]}, opacity:0, duration:{it.get("fd", 3)}, ease:"power1.in"}}, {at_time(sc, it["fall_at"]):.3f});')
+        return f'<div class="ov" data-layout-ignore>{"".join(parts)}</div>', js
+    if kind == "birds":
+        rnd = random.Random(o["seed"])
+        parts = []
+        t0 = at_time(sc, o.get("at", 0.0))
+        for i in range(o["n"]):
+            q = f"{pid}-b{i}"
+            sz = o.get("size", 26) * rnd.uniform(0.7, 1.2)
+            ox, oy = rnd.uniform(-160, 160), rnd.uniform(-70, 70)
+            parts.append(f'<div id="{q}" style="position:absolute;left:{o["x0"] + ox:.0f}px;top:{o["y0"] + oy:.0f}px;width:{sz:.0f}px;height:{sz/2:.0f}px">'
+                         f'<svg id="{q}-w" width="{sz:.0f}" height="{sz/2:.0f}" viewBox="-20 -10 40 20" style="overflow:visible">'
+                         f'<path d="M -19 -1 Q -10 -10 0 2 Q 10 -10 19 -1" fill="none" stroke="{o.get("color", "rgba(40,28,20,0.8)")}" '
+                         f'stroke-width="2.6" stroke-linecap="round"/></svg></div>')
+            dur = o["dur"] * rnd.uniform(0.9, 1.1)
+            js.append(f'tl.fromTo("#{q}", {{x:0, y:0}}, {{x:{o["x1"] - o["x0"]:.0f}, y:{o["y1"] - o["y0"] + rnd.uniform(-40, 40):.0f}, '
+                      f'duration:{min(dur, D - t0):.2f}, ease:"none"}}, {t0:.2f});')
+            js += osc(f"#{q}-w", "scaleY", 0.75, rnd.uniform(0.32, 0.46), D - t0, ph=t0 + rnd.uniform(0, 0.2), base=0.25)
+        return f'<div class="ov" data-layout-ignore>{"".join(parts)}</div>', js
+    if kind == "wind":
+        rnd = random.Random(o["seed"])
+        paths = []
+        for i in range(o["n"]):
+            y = rnd.uniform(o["y0"], o["y1"])
+            x = rnd.uniform(-200, 600)
+            L = rnd.uniform(700, 1200)
+            d = f"M {x:.0f} {y:.0f} C {x + L*0.3:.0f} {y - 40:.0f}, {x + L*0.6:.0f} {y + 40:.0f}, {x + L:.0f} {y - 20:.0f}"
+            paths.append(f'<path id="{pid}-w{i}" d="{d}" fill="none" stroke="rgba(255,250,232,0.85)" stroke-width="{rnd.uniform(3, 5):.1f}" style="filter:drop-shadow(0 0 4px rgba(255,255,255,0.6))" '
+                         f'stroke-linecap="round" pathLength="100" stroke-dasharray="30 140" stroke-dashoffset="30"/>')
+            st = at_time(sc, o.get("at", 0.0)) + i * o.get("gap", 0.45)
+            if st < D - 1.2:
+                js.append(f'tl.fromTo("#{pid}-w{i}", {{strokeDashoffset:30}}, {{strokeDashoffset:-100, duration:1.3, ease:"power1.inOut"}}, {st:.2f});')
+        mk = f'<svg class="ov" width="{W}" height="{H}" viewBox="0 0 {W} {H}" data-layout-ignore>{"".join(paths)}</svg>'
+        return mk, js
+    if kind == "stars":
+        rnd = random.Random(o["seed"])
+        dots = []
+        for i in range(o["n"]):
+            x, y = rnd.uniform(o["x0"], o["x1"]), rnd.uniform(o["y0"], o["y1"])
+            r = rnd.uniform(1.2, 2.6)
+            if "avoid" in o and (x - o["avoid"][0]) ** 2 + (y - o["avoid"][1]) ** 2 < o["avoid"][2] ** 2:
+                continue
+            dots.append(f'<div id="{pid}-s{i}" style="position:absolute;left:{x:.0f}px;top:{y:.0f}px;width:{2*r:.1f}px;height:{2*r:.1f}px;'
+                        f'border-radius:50%;background:#FFF4DC;box-shadow:0 0 {3*r:.0f}px rgba(255,236,190,0.9);opacity:0.3"></div>')
+            js += osc(f"#{pid}-s{i}", "opacity", 0.35, rnd.uniform(0.9, 2.2), D, ph=rnd.uniform(0, 0.8), base=0.5)
+        return f'<div class="ov" data-layout-ignore>{"".join(dots)}</div>', js
+    if kind == "shake":
+        # the picture trembles with the kite's hum
+        rnd = random.Random(o.get("seed", 1))
+        t0 = at_time(sc, o["at"])
+        t, a = t0, o["amp"]
+        while t < t0 + o["dur"]:
+            k = 1 - (t - t0) / o["dur"]
+            js.append(f'tl.to("#{sc["id"]}-shk", {{x:{rnd.uniform(-a, a) * k:.1f}, y:{rnd.uniform(-a, a) * k:.1f}, duration:0.045, ease:"none"}}, {t:.3f});')
+            t += 0.045
+        js.append(f'tl.to("#{sc["id"]}-shk", {{x:0, y:0, duration:0.1, ease:"power1.out"}}, {t:.3f});')
+        return "", js
     raise ValueError(kind)
 
 
@@ -472,7 +615,8 @@ def write_scene(sc):
     for k, (kind, o) in enumerate(sc["ov"]):
         mk, j = render_overlay(sc, k, kind, o, None)
         # map labels ride with the camera; everything else sits on top of it
-        overlays.append((kind in ("maplabel", "arc", "crescent", "rings", "dust", "glow"), mk))
+        overlays.append((kind in ("maplabel", "arc", "crescent", "rings", "dust", "glow", "kite_live", "kites_far",
+                                  "birds", "wind", "stars"), mk))
         js += j
     in_cam = "".join(m for c, m in overlays if c)
     on_top = "".join(m for c, m in overlays if not c)
@@ -487,10 +631,12 @@ def write_scene(sc):
   <style>{SCENE_CSS}</style>
   <div id="root" data-composition-id="{sid}" data-width="{W}" data-height="{H}" data-layout-allow-overflow data-layout-allow-overlap>
     <div id="{sid}-fx" class="fx">
+     <div id="{sid}-shk" class="cam">
       <div id="{sid}-cam" class="cam">
-        <img id="{sid}-img" class="{img_cls}" src="assets/img/{sc['img']}.jpg" alt="" />
+        <img id="{sid}-img" class="{img_cls}" src="assets/img/{sc['plate'] or sc['img'] + '.jpg'}" alt="" />
         {in_cam}
       </div>
+     </div>
       {on_top}
     </div>
   </div>
@@ -642,14 +788,122 @@ bed("amb-empty", PADDY, S0("s16"), S1("s16"), 0.05, fi=0.8, fo=0.8, ms=60)
 bed("amb-night", CRICK, S0("s17"), S1("s17"), 0.3, fi=0.8, fo=0.8)
 bed("amb-morning-2", PADDY, S0("s18"), S1("s21"), 0.09, fi=0.8, fo=1.0, ms=5)
 fx("sfx-release", "assets/sfx/whoosh.mp3", S0("s19") + 0.25, 0.57, 0.22)
-fx("sfx-riser", "assets/sfx/riser.mp3", S1("s19") - 2.4, 2.4, 0.07)
-fx("sfx-impact", "assets/sfx/impact-bass-1.mp3", S0("s20"), 2.12, 0.08)
+fx("sfx-riser", "assets/sfx/riser.mp3", S1("s19") - 2.4, 2.4, 0.12)
+fx("sfx-impact", "assets/sfx/impact-bass-1.mp3", S0("s20"), 2.12, 0.14)
 # Klip 19: hum at -12 dB, swelling with the climax; then distant under Klip 20
 bed("hum-k19", HUM, S0("s20"), S1("s20"), 0.17, fi=0.3, fo=0.8, ms=40)
 bed("hum-k20", HUM, S0("s21"), S1("s21"), 0.05, fi=0.6, fo=0.8, ms=52)
 fx("sfx-kids", "assets/sfx/kids_laugh.mp3", S0("s22") + 1.0, 1.04, 0.13)
 # Closing: the hum returns and fades out with the moon
 bed("hum-close", HUM, S0("s23"), S1("s23") + 0.5, 0.12, fi=1.0, fo=3.0, ms=25)
+
+# Gongs mark the three structural beats: title lands, climax, closing line.
+GONG = "assets/sfx/gong.mp3"
+fx("gong-title", GONG, S0("s05") + 1.0, 5.0, 0.5)
+fx("gong-climax", GONG, S0("s20"), 5.0, 0.42)
+fx("gong-close", GONG, S0("s23") + 1.2, 5.0, 0.5)
+
+# Music: three loudness-matched beds (-20 LUFS each), placed by mood, ducked under every VO line.
+VO_WIN = sorted((sc["vo_start"], sc["vo_start"] + cuts[sc["vo"]]["duration"]) for sc in S if sc["vo"])
+WINS = []
+for va, vb in VO_WIN:                       # lines closer than 1.8 s stay under one duck
+    if WINS and va - WINS[-1][1] < 1.8:
+        WINS[-1][1] = vb
+    else:
+        WINS.append([va, vb])
+AUTO = {}
+
+
+def music(id, src, a, b, up, duck, fi, fo, ms=0.0, pre=None):
+    """Bed from a to b. `up` between lines, `duck` under the voice, `pre`=(until, level) for a no-voice intro."""
+    def outside(t):
+        return pre[1] if pre and t < pre[0] else up
+    inwin = lambda t: any(wa - 0.4 <= t <= wb + 0.6 for wa, wb in WINS)
+    pts = [(0.0, duck if inwin(a) else outside(a))]
+    if pre and a < pre[0] < b:
+        pts += [(pre[0] - a - 0.8, pre[1]), (pre[0] - a, up)]
+    for wa, wb in WINS:
+        if wb + 0.6 < a or wa - 0.4 > b:
+            continue
+        pts += [(wa - a - 0.4, outside(wa - 0.4)), (wa - a, duck), (wb - a, duck), (wb - a + 0.6, outside(wb + 0.6))]
+    d = b - a
+    pts = sorted((round(min(max(t, 0.0), d), 3), round(v, 3)) for t, v in pts)
+    clean = []
+    for t, v in pts:
+        if clean and t <= clean[-1][0]:
+            if t == clean[-1][0] and clean[-1][0] > 0:
+                clean[-1] = (t, v)
+            continue
+        clean.append((t, v))
+    AUTO[id] = {"version": 1, "lanes": [{"target": "volume", "points": [{"t": t, "v": v} for t, v in clean]}]}
+    audio.append((id, src, round(a, 3), round(d, 3), 1.0, fi, fo, ms, 4))
+
+
+LOFI, CALM, FEST = "assets/music/lofi_gamelan_bed.mp3", "assets/music/calm_gamelan_bed.mp3", "assets/music/festive_bed.mp3"
+music("mus-calm-a", CALM, S0("s02") - 0.6, S0("s05") + 0.6, up=0.38, duck=0.2, fi=2.5, fo=0.8)
+music("mus-lofi", LOFI, S0("s05"), S0("s14") + 1.0, up=0.36, duck=0.2, fi=0.3, fo=1.4, pre=(S1("s05"), 0.75))
+music("mus-fest-a", FEST, S0("s15"), S0("s16") + 0.8, up=0.5, duck=0.24, fi=0.5, fo=0.9)
+music("mus-calm-b", CALM, S0("s16"), S0("s20") + 0.3, up=0.36, duck=0.2, fi=1.2, fo=1.0, ms=31)
+music("mus-fest-b", FEST, S0("s20"), S1("s22") + 0.6, up=0.62, duck=0.25, fi=0.05, fo=1.8, ms=12)
+music("mus-calm-c", CALM, S0("s23") - 0.4, TOTAL, up=0.75, duck=0.75, fi=1.6, fo=4.0, ms=64)
+
+# ----------------------------------------------------------------------------
+# 6b. Craft steps tracker (s10–s13) + registry overlays (light leaks, climax flash)
+# ----------------------------------------------------------------------------
+STEPS = [("s10", "Meraut buluh"), ("s11", "Menebuk motif"), ("s12", "Menampal kertas"), ("s13", "Memasang busur")]
+st0 = S0("s10") + 0.2
+st_dur = round(S1("s13") - st0 - 0.05, 3)
+dots = "".join(f'<div id="st-d{i}" class="sd">{i + 1}</div>' for i in range(4))
+labels = "".join(f'<div id="st-l{i}" class="sl">{esc(t)}</div>' for i, (_, t) in enumerate(STEPS))
+st_js = ['tl.fromTo("#st-card", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.5, ease:"expo.out"}, 0);']
+for i, (sid, _) in enumerate(STEPS):
+    t = max(0.15, S0(sid) - st0)
+    st_js.append(f'tl.fromTo("#st-d{i}", {{backgroundColor:"rgba(255,244,220,0.12)", color:"#FFF4DC", scale:1}}, '
+                 f'{{backgroundColor:"{GOLD}", color:"{INK}", scale:1.18, duration:0.25, ease:"back.out(2)"}}, {t:.3f});')
+    st_js.append(f'tl.to("#st-d{i}", {{scale:1, duration:0.2, ease:"power1.out"}}, {t + 0.25:.3f});')
+    st_js.append(f'tl.fromTo("#st-l{i}", {{opacity:0, x:12}}, {{opacity:1, x:0, duration:0.35, ease:"power2.out"}}, {t + 0.05:.3f});')
+    if i < 3:
+        nt = S0(STEPS[i + 1][0]) - st0
+        st_js.append(f'tl.to("#st-l{i}", {{opacity:0, duration:0.15, ease:"power1.in"}}, {nt - 0.15:.3f});')
+st_js.append(f'tl.to("#st-card", {{opacity:0, duration:0.3, ease:"power1.in"}}, {st_dur - 0.35:.3f});')
+(COMP / "steps.html").write_text(f"""<template>
+  <style>
+    #root {{ position:absolute; inset:0; pointer-events:none; }}
+    #st-card {{ position:absolute; right:110px; top:96px; width:430px; background:rgba(20,10,6,0.62);
+               border:1.5px solid rgba(226,176,74,0.85); border-radius:10px; padding:14px 22px 16px;
+               box-shadow:0 10px 30px rgba(0,0,0,0.35); opacity:0; }}
+    .kk {{ font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.2em; font-size:26px; color:{GOLD}; }}
+    .row {{ display:flex; align-items:center; gap:14px; margin-top:12px; }}
+    .sd {{ width:44px; height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+          font-family:'Lato',sans-serif; font-weight:700; font-size:22px; color:{CREAM};
+          background:rgba(255,244,220,0.12); border:1.5px solid rgba(226,176,74,0.7); }}
+    .lab {{ position:relative; height:46px; margin-top:10px; }}
+    .sl {{ position:absolute; left:0; top:0; font-family:'Playfair Display',serif; font-style:italic; font-size:36px;
+          color:{CREAM}; opacity:0; white-space:nowrap; text-shadow:0 3px 12px rgba(0,0,0,0.7); }}
+  </style>
+  <div id="root" data-composition-id="steps" data-width="{W}" data-height="{H}">
+    <div id="st-card"><div class="kk">SENI PEMBUATAN</div><div class="row">{dots}</div><div class="lab">{labels}</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({{ paused: true }});
+    {chr(10).join('    ' + l for l in st_js).strip()}
+    window.__timelines["steps"] = tl;
+  </script>
+</template>
+""", encoding="utf-8")
+
+EXTRA_HOSTS = "\n".join([
+    f'      <div id="steps" data-composition-id="steps" data-composition-src="compositions/steps.html" data-start="{st0:.3f}" '
+    f'data-duration="{st_dur}" data-track-index="11" data-width="{W}" data-height="{H}" style="z-index:60"></div>',
+    # warm leak as the story slips into the sepia past, and again at the dawn of the return
+    f'      <div id="leak-a" data-composition-id="organic-light-leak-overlay" data-composition-src="compositions/organic-light-leak-overlay.html" '
+    f'data-start="{S0("s06") - 1.3:.3f}" data-duration="2.8" data-track-index="12" data-width="{W}" data-height="{H}" style="z-index:61;opacity:0.5"></div>',
+    f'      <div id="leak-b" data-composition-id="organic-light-leak-b" data-composition-src="compositions/organic-light-leak-b.html" '
+    f'data-start="{S0("s18") - 0.2:.3f}" data-duration="3.2" data-track-index="12" data-width="{W}" data-height="{H}" style="z-index:61;opacity:0.45"></div>',
+    # one flash on the cut into the climax (block peaks at 58% of its duration)
+    f'      <div id="flash-climax" data-composition-id="editorial-flash-overlay" data-composition-src="compositions/editorial-flash-overlay.html" '
+    f'data-start="{S0("s20") - 0.58:.3f}" data-duration="1.0" data-track-index="13" data-width="{W}" data-height="{H}" style="z-index:62"></div>',
+])
 
 # ----------------------------------------------------------------------------
 # 7. index.html
@@ -661,7 +915,7 @@ hosts = "\n".join(
     for i, sc in enumerate(S))
 lanes = {}
 def alloc(kind, a0, a1):
-    base = {1: 4, 2: 5, 3: 8}[kind]
+    base = {1: 4, 2: 5, 3: 8, 4: 14}[kind]
     k = 0
     while any(not (a1 <= b0 or a0 >= b1) for b0, b1 in lanes.get((kind, k), [])):
         k += 1
@@ -671,7 +925,9 @@ audio = [a[:8] + (alloc(a[8], a[2], a[2] + a[3]),) for a in audio]
 audio_tags = "\n".join(
     f'      <audio id="{a[0]}" class="clip" src="{a[1]}" data-start="{a[2]}" data-duration="{a[3]}" '
     f'data-volume="{a[4]}"' + (f' data-fade-in="{a[5]}"' if a[5] else "") + (f' data-fade-out="{a[6]}"' if a[6] else "")
-    + (f' data-media-start="{a[7]}"' if a[7] else "") + f' data-track-index="{a[8]}"></audio>'
+    + (f' data-media-start="{a[7]}"' if a[7] else "")
+    + (f' data-automation="{esc(json.dumps(AUTO[a[0]], separators=(",", ":")))}"' if a[0] in AUTO else "")
+    + f' data-track-index="{a[8]}"></audio>'
     for a in audio)
 
 import os
@@ -698,12 +954,9 @@ index = f"""<!doctype html>
 {hosts}
       <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0"
            data-duration="{TOTAL}" data-track-index="3" data-track-kind="captions" data-width="{W}" data-height="{H}" style="z-index:100"></div>
+{EXTRA_HOSTS}
 {audio_tags}
 {PREVIEW_MARK}
-      <!-- MUZIK: tambah trek di sini bila ada, contoh:
-      <audio id="music" class="clip" src="assets/music/muzik.mp3" data-start="0" data-duration="{TOTAL}"
-             data-volume="0.063" data-fade-in="1" data-fade-out="3" data-track-index="9"></audio>
-           0.063 = -24 dB di bawah suara; naikkan ke 0.2 (-14 dB) semasa Tajuk ({S0('s05'):.1f}s) dan Penutup ({S0('s23'):.1f}s). -->
     </div>
     <script>
       window.__timelines = window.__timelines || {{}};

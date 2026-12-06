@@ -9,17 +9,19 @@
   .label { position:absolute; font-family:'Lato',sans-serif; color:#FFF4DC; white-space:nowrap; }
   .card { background:rgba(20,10,6,0.62); border:1.5px solid rgba(226,176,74,0.85); border-radius:10px;
            padding:14px 24px 16px; box-shadow:0 10px 30px rgba(0,0,0,0.35); }
-  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.22em; font-size:20px; color:#E2B04A; }
+  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.2em; font-size:26px; color:#E2B04A; }
   .big { font-family:'Playfair Display',serif; font-weight:700; font-size:44px; color:#FFF4DC; margin-top:4px; }
   .chip { font-family:'Lato',sans-serif; font-weight:700; font-size:34px; letter-spacing:0.04em; color:#1A0F0A;
           background:#E2B04A; border-radius:999px; padding:10px 28px; box-shadow:0 6px 18px rgba(0,0,0,0.35); }
 </style>
   <div id="root" data-composition-id="s02" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
     <div id="s02-fx" class="fx">
+     <div id="s02-shk" class="cam">
       <div id="s02-cam" class="cam">
         <img id="s02-img" class="plate" src="assets/img/img01.jpg" alt="" />
-        
+        <div class="ov" data-layout-ignore><div id="s02-o0-b0" style="position:absolute;left:1777px;top:211px;width:28px;height:14px"><svg id="s02-o0-b0-w" width="28" height="14" viewBox="-20 -10 40 20" style="overflow:visible"><path d="M -19 -1 Q -10 -10 0 2 Q 10 -10 19 -1" fill="none" stroke="rgba(40,28,20,0.8)" stroke-width="2.6" stroke-linecap="round"/></svg></div><div id="s02-o0-b1" style="position:absolute;left:1842px;top:191px;width:26px;height:13px"><svg id="s02-o0-b1-w" width="26" height="13" viewBox="-20 -10 40 20" style="overflow:visible"><path d="M -19 -1 Q -10 -10 0 2 Q 10 -10 19 -1" fill="none" stroke="rgba(40,28,20,0.8)" stroke-width="2.6" stroke-linecap="round"/></svg></div><div id="s02-o0-b2" style="position:absolute;left:1724px;top:102px;width:27px;height:14px"><svg id="s02-o0-b2-w" width="27" height="14" viewBox="-20 -10 40 20" style="overflow:visible"><path d="M -19 -1 Q -10 -10 0 2 Q 10 -10 19 -1" fill="none" stroke="rgba(40,28,20,0.8)" stroke-width="2.6" stroke-linecap="round"/></svg></div><div id="s02-o0-b3" style="position:absolute;left:1795px;top:119px;width:22px;height:11px"><svg id="s02-o0-b3-w" width="22" height="11" viewBox="-20 -10 40 20" style="overflow:visible"><path d="M -19 -1 Q -10 -10 0 2 Q 10 -10 19 -1" fill="none" stroke="rgba(40,28,20,0.8)" stroke-width="2.6" stroke-linecap="round"/></svg></div><div id="s02-o0-b4" style="position:absolute;left:1609px;top:238px;width:23px;height:11px"><svg id="s02-o0-b4-w" width="23" height="11" viewBox="-20 -10 40 20" style="overflow:visible"><path d="M -19 -1 Q -10 -10 0 2 Q 10 -10 19 -1" fill="none" stroke="rgba(40,28,20,0.8)" stroke-width="2.6" stroke-linecap="round"/></svg></div><div id="s02-o0-b5" style="position:absolute;left:1606px;top:232px;width:29px;height:15px"><svg id="s02-o0-b5-w" width="29" height="15" viewBox="-20 -10 40 20" style="overflow:visible"><path d="M -19 -1 Q -10 -10 0 2 Q 10 -10 19 -1" fill="none" stroke="rgba(40,28,20,0.8)" stroke-width="2.6" stroke-linecap="round"/></svg></div><div id="s02-o0-b6" style="position:absolute;left:1593px;top:120px;width:25px;height:12px"><svg id="s02-o0-b6-w" width="25" height="12" viewBox="-20 -10 40 20" style="overflow:visible"><path d="M -19 -1 Q -10 -10 0 2 Q 10 -10 19 -1" fill="none" stroke="rgba(40,28,20,0.8)" stroke-width="2.6" stroke-linecap="round"/></svg></div></div>
       </div>
+     </div>
       
     </div>
   </div>
@@ -29,7 +31,20 @@
     tl.fromTo("#s02-cam", {scale:1.0, x:0, y:0, transformOrigin:"1060px 520px"},
               {scale:1.12, x:0, y:0, duration:5.020, ease:"none"}, 0);
     tl.fromTo("#s02-fx", {opacity:0}, {opacity:1, duration:0.9, ease:"power1.inOut"}, 0);
-    
+    tl.fromTo("#s02-o0-b0", {x:0, y:0}, {x:-1950, y:-41, duration:4.82, ease:"none"}, 0.20);
+    tl.fromTo("#s02-o0-b0-w", {scaleY:-0.500}, {scaleY:1.000, duration:0.225, ease:"sine.inOut", repeat:19, yoyo:true}, 0.206);
+    tl.fromTo("#s02-o0-b1", {x:0, y:0}, {x:-1950, y:-91, duration:4.82, ease:"none"}, 0.20);
+    tl.fromTo("#s02-o0-b1-w", {scaleY:-0.500}, {scaleY:1.000, duration:0.193, ease:"sine.inOut", repeat:22, yoyo:true}, 0.249);
+    tl.fromTo("#s02-o0-b2", {x:0, y:0}, {x:-1950, y:-78, duration:4.82, ease:"none"}, 0.20);
+    tl.fromTo("#s02-o0-b2-w", {scaleY:-0.500}, {scaleY:1.000, duration:0.224, ease:"sine.inOut", repeat:18, yoyo:true}, 0.353);
+    tl.fromTo("#s02-o0-b3", {x:0, y:0}, {x:-1950, y:-90, duration:4.82, ease:"none"}, 0.20);
+    tl.fromTo("#s02-o0-b3-w", {scaleY:-0.500}, {scaleY:1.000, duration:0.160, ease:"sine.inOut", repeat:26, yoyo:true}, 0.374);
+    tl.fromTo("#s02-o0-b4", {x:0, y:0}, {x:-1950, y:-77, duration:4.82, ease:"none"}, 0.20);
+    tl.fromTo("#s02-o0-b4-w", {scaleY:-0.500}, {scaleY:1.000, duration:0.227, ease:"sine.inOut", repeat:18, yoyo:true}, 0.308);
+    tl.fromTo("#s02-o0-b5", {x:0, y:0}, {x:-1950, y:-23, duration:4.82, ease:"none"}, 0.20);
+    tl.fromTo("#s02-o0-b5-w", {scaleY:-0.500}, {scaleY:1.000, duration:0.223, ease:"sine.inOut", repeat:19, yoyo:true}, 0.260);
+    tl.fromTo("#s02-o0-b6", {x:0, y:0}, {x:-1950, y:-76, duration:4.82, ease:"none"}, 0.20);
+    tl.fromTo("#s02-o0-b6-w", {scaleY:-0.500}, {scaleY:1.000, duration:0.202, ease:"sine.inOut", repeat:21, yoyo:true}, 0.201);
     window.__timelines["s02"] = tl;
   </script>
 </template>

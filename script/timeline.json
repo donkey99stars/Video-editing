@@ -1128,7 +1128,7 @@
    "src": "assets/sfx/riser.mp3",
    "start": 144.73,
    "dur": 2.4,
-   "vol": 0.07,
+   "vol": 0.12,
    "fade_in": 0,
    "fade_out": 0.15,
    "media_start": 0,
@@ -1139,7 +1139,7 @@
    "src": "assets/sfx/impact-bass-1.mp3",
    "start": 147.13,
    "dur": 2.12,
-   "vol": 0.08,
+   "vol": 0.14,
    "fade_in": 0,
    "fade_out": 0.15,
    "media_start": 0,
@@ -1188,6 +1188,105 @@
    "fade_out": 3.0,
    "media_start": 25,
    "lane": 5
+  },
+  {
+   "id": "gong-title",
+   "src": "assets/sfx/gong.mp3",
+   "start": 28.91,
+   "dur": 5.0,
+   "vol": 0.5,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 9
+  },
+  {
+   "id": "gong-climax",
+   "src": "assets/sfx/gong.mp3",
+   "start": 147.13,
+   "dur": 5.0,
+   "vol": 0.42,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 9
+  },
+  {
+   "id": "gong-close",
+   "src": "assets/sfx/gong.mp3",
+   "start": 169.85,
+   "dur": 5.0,
+   "vol": 0.5,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "mus-calm-a",
+   "src": "assets/music/calm_gamelan_bed.mp3",
+   "start": 11.05,
+   "dur": 17.46,
+   "vol": 1.0,
+   "fade_in": 2.5,
+   "fade_out": 0.8,
+   "media_start": 0.0,
+   "lane": 14
+  },
+  {
+   "id": "mus-lofi",
+   "src": "assets/music/lofi_gamelan_bed.mp3",
+   "start": 27.91,
+   "dur": 72.66,
+   "vol": 1.0,
+   "fade_in": 0.3,
+   "fade_out": 1.4,
+   "media_start": 0.0,
+   "lane": 15
+  },
+  {
+   "id": "mus-fest-a",
+   "src": "assets/music/festive_bed.mp3",
+   "start": 109.52,
+   "dur": 10.42,
+   "vol": 1.0,
+   "fade_in": 0.5,
+   "fade_out": 0.9,
+   "media_start": 0.0,
+   "lane": 14
+  },
+  {
+   "id": "mus-calm-b",
+   "src": "assets/music/calm_gamelan_bed.mp3",
+   "start": 119.14,
+   "dur": 28.29,
+   "vol": 1.0,
+   "fade_in": 1.2,
+   "fade_out": 1.0,
+   "media_start": 31,
+   "lane": 15
+  },
+  {
+   "id": "mus-fest-b",
+   "src": "assets/music/festive_bed.mp3",
+   "start": 147.13,
+   "dur": 23.12,
+   "vol": 1.0,
+   "fade_in": 0.05,
+   "fade_out": 1.8,
+   "media_start": 12,
+   "lane": 14
+  },
+  {
+   "id": "mus-calm-c",
+   "src": "assets/music/calm_gamelan_bed.mp3",
+   "start": 168.25,
+   "dur": 16.6,
+   "vol": 1.0,
+   "fade_in": 1.6,
+   "fade_out": 4.0,
+   "media_start": 64,
+   "lane": 15
   }
  ]
 }

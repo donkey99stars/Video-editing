@@ -9,21 +9,23 @@
   .label { position:absolute; font-family:'Lato',sans-serif; color:#FFF4DC; white-space:nowrap; }
   .card { background:rgba(20,10,6,0.62); border:1.5px solid rgba(226,176,74,0.85); border-radius:10px;
            padding:14px 24px 16px; box-shadow:0 10px 30px rgba(0,0,0,0.35); }
-  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.22em; font-size:20px; color:#E2B04A; }
+  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.2em; font-size:26px; color:#E2B04A; }
   .big { font-family:'Playfair Display',serif; font-weight:700; font-size:44px; color:#FFF4DC; margin-top:4px; }
   .chip { font-family:'Lato',sans-serif; font-weight:700; font-size:34px; letter-spacing:0.04em; color:#1A0F0A;
           background:#E2B04A; border-radius:999px; padding:10px 28px; box-shadow:0 6px 18px rgba(0,0,0,0.35); }
 </style>
   <div id="root" data-composition-id="s15" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
     <div id="s15-fx" class="fx">
+     <div id="s15-shk" class="cam">
       <div id="s15-cam" class="cam">
         <img id="s15-img" class="plate" src="assets/img/img14.jpg" alt="" />
-        
+        <div class="ov" data-layout-ignore><div id="s15-o0-0" style="position:absolute;left:255px;top:289px;width:150px;height:142px;opacity:0"><div id="s15-o0-0-m" style="position:absolute;inset:0"><svg width="600" height="900" viewBox="0 0 600 900" style="position:absolute;left:68px;top:88px;overflow:visible"><path d="M 0 0 Q -75 360 -240 900" fill="none" stroke="rgba(255,240,210,0.35)" stroke-width="1.4"/></svg><img id="s15-o0-0-k" src="assets/img/cut/far_19.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;filter:saturate(0.8) brightness(1.04) contrast(0.9) blur(0px);transform:none"/></div></div><div id="s15-o0-1" style="position:absolute;left:1425px;top:151px;width:110px;height:118px;opacity:0"><div id="s15-o0-1-m" style="position:absolute;inset:0"><svg width="440" height="660" viewBox="0 0 440 660" style="position:absolute;left:50px;top:73px;overflow:visible"><path d="M 0 0 Q -55 264 176 660" fill="none" stroke="rgba(255,240,210,0.35)" stroke-width="1.0"/></svg><img id="s15-o0-1-k" src="assets/img/cut/far_04.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;filter:saturate(0.8) brightness(1.04) contrast(0.9) blur(0.2px);transform:scaleX(-1)"/></div></div><div id="s15-o0-2" style="position:absolute;left:977px;top:74px;width:66px;height:72px;opacity:0"><div id="s15-o0-2-m" style="position:absolute;inset:0"><svg width="264" height="396" viewBox="0 0 264 396" style="position:absolute;left:30px;top:45px;overflow:visible"><path d="M 0 0 Q -33 158 -106 396" fill="none" stroke="rgba(255,240,210,0.35)" stroke-width="0.8"/></svg><img id="s15-o0-2-k" src="assets/img/cut/far_20.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;filter:saturate(0.8) brightness(1.04) contrast(0.9) blur(0.6px);transform:none"/></div></div></div>
       </div>
+     </div>
       
-<div id="s15-o0" class="label card" style="left:110px;top:90px;padding:14px 26px 14px 18px">
+<div id="s15-o1" class="label card" style="left:110px;top:90px;padding:14px 26px 14px 18px">
   <div style="display:flex;align-items:center;gap:16px">
-    <div id="s15-o0-bar" style="width:6px;height:64px;background:#E2B04A;border-radius:3px"></div>
+    <div id="s15-o1-bar" style="width:6px;height:64px;background:#E2B04A;border-radius:3px"></div>
     <div><div class="kicker">FESTIVAL WAU ANTARABANGSA</div>
          <div style="font-family:'Playfair Display',serif;font-style:italic;font-size:36px;color:#FFF4DC;
               text-shadow:0 3px 12px rgba(0,0,0,0.7)">Tumpat, Kelantan</div></div>
@@ -37,10 +39,19 @@
     tl.fromTo("#s15-cam", {scale:1.08, x:60, y:0, transformOrigin:"960px 540px"},
               {scale:1.08, x:-60, y:0, duration:10.420, ease:"none"}, 0);
     tl.fromTo("#s15-fx", {opacity:0}, {opacity:1, duration:0.5, ease:"power1.inOut"}, 0);
-    tl.fromTo("#s15-o0-bar", {scaleY:0, transformOrigin:"50% 0%"}, {scaleY:1, duration:0.5, ease:"power3.out"}, 0.4);
-    tl.fromTo("#s15-o0 .kicker", {opacity:0, x:-14}, {opacity:1, x:0, duration:0.5, ease:"expo.out"}, 0.55);
-    tl.fromTo("#s15-o0 .kicker + div", {opacity:0, filter:"blur(6px)"}, {opacity:1, filter:"blur(0px)", duration:0.4, ease:"power2.out"}, 0.75);
-    tl.to("#s15-o0", {opacity:0, duration:0.4, ease:"power2.in"}, 9.52);
+    tl.fromTo("#s15-o0-0", {opacity:0, y:0}, {opacity:0.92, y:0, duration:1.2, ease:"power2.out"}, 0.100);
+    tl.fromTo("#s15-o0-0-m", {x:0}, {x:160, duration:10.420, ease:"none"}, 0);
+    tl.fromTo("#s15-o0-0-k", {rotation:-6.000}, {rotation:6.000, duration:1.000, ease:"sine.inOut", repeat:9, yoyo:true}, 0.000);
+    tl.fromTo("#s15-o0-1", {opacity:0, y:0}, {opacity:0.92, y:0, duration:1.2, ease:"power2.out"}, 0.500);
+    tl.fromTo("#s15-o0-1-m", {x:0}, {x:-140, duration:10.420, ease:"none"}, 0);
+    tl.fromTo("#s15-o0-1-k", {rotation:-6.000}, {rotation:6.000, duration:1.185, ease:"sine.inOut", repeat:7, yoyo:true}, 0.210);
+    tl.fromTo("#s15-o0-2", {opacity:0, y:0}, {opacity:0.92, y:0, duration:1.2, ease:"power2.out"}, 0.900);
+    tl.fromTo("#s15-o0-2-m", {x:0}, {x:90, duration:10.420, ease:"none"}, 0);
+    tl.fromTo("#s15-o0-2-k", {rotation:-5.000}, {rotation:5.000, duration:1.370, ease:"sine.inOut", repeat:6, yoyo:true}, 0.420);
+    tl.fromTo("#s15-o1-bar", {scaleY:0, transformOrigin:"50% 0%"}, {scaleY:1, duration:0.5, ease:"power3.out"}, 0.4);
+    tl.fromTo("#s15-o1 .kicker", {opacity:0, x:-14}, {opacity:1, x:0, duration:0.5, ease:"expo.out"}, 0.55);
+    tl.fromTo("#s15-o1 .kicker + div", {opacity:0, filter:"blur(6px)"}, {opacity:1, filter:"blur(0px)", duration:0.4, ease:"power2.out"}, 0.75);
+    tl.to("#s15-o1", {opacity:0, duration:0.4, ease:"power2.in"}, 9.52);
     window.__timelines["s15"] = tl;
   </script>
 </template>

@@ -1,0 +1,40 @@
+<template>
+  <style>
+  #root { position:absolute; inset:0; overflow:hidden; background:transparent; }
+  .fx { position:absolute; inset:0; }
+  .cam { position:absolute; inset:0; will-change:transform; }
+  .plate { position:absolute; left:0; top:0; width:1920px; height:1080px; object-fit:cover; }
+  .plate.square { top:-640px; height:1920px; }
+  .ov { position:absolute; inset:0; pointer-events:none; }
+  .label { position:absolute; font-family:'Lato',sans-serif; color:#FFF4DC; white-space:nowrap; }
+  .card { background:rgba(20,10,6,0.62); border:1.5px solid rgba(226,176,74,0.85); border-radius:10px;
+           padding:14px 24px 16px; box-shadow:0 10px 30px rgba(0,0,0,0.35); }
+  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.22em; font-size:20px; color:#E2B04A; }
+  .big { font-family:'Playfair Display',serif; font-weight:700; font-size:44px; color:#FFF4DC; margin-top:4px; }
+  .chip { font-family:'Lato',sans-serif; font-weight:700; font-size:34px; letter-spacing:0.04em; color:#1A0F0A;
+          background:#E2B04A; border-radius:999px; padding:10px 28px; box-shadow:0 6px 18px rgba(0,0,0,0.35); }
+</style>
+  <div id="root" data-composition-id="s11" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s11-fx" class="fx">
+      <div id="s11-cam" class="cam">
+        <img id="s11-img" class="plate" src="assets/img/img10.jpg" alt="" />
+        
+      </div>
+      
+<div id="s11-o0" class="label card" style="left:120px;top:100px">
+  <div class="kicker">MOTIF TRADISIONAL</div>
+  <div class="big">Awan Larat &amp; Pucuk Rebung</div>
+</div>
+    </div>
+  </div>
+  <script>
+    // Klip 10: tebuk motif
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s11-cam", {scale:1.0, x:0, y:0, transformOrigin:"960px 600px"},
+              {scale:1.1, x:0, y:0, duration:7.560, ease:"none"}, 0);
+    
+    tl.fromTo("#s11-o0", {opacity:0, y:-18}, {opacity:1, y:0, duration:0.55, ease:"expo.out"}, 3.400);
+    tl.to("#s11-o0", {opacity:0, duration:0.3, ease:"power2.in"}, 6.86);
+    window.__timelines["s11"] = tl;
+  </script>
+</template>

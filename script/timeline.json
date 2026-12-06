@@ -1,0 +1,1193 @@
+{
+ "total": 184.85,
+ "scenes": [
+  {
+   "id": "s00",
+   "img": "img13",
+   "vo": "h1",
+   "start": 0.0,
+   "dur": 6.27,
+   "note": "Hook A: busur bergetar — 'ia menyanyi'",
+   "vo_start": 0.9
+  },
+  {
+   "id": "s01",
+   "img": "img15",
+   "vo": "h2",
+   "start": 6.27,
+   "dur": 5.38,
+   "note": "Hook B: langit kosong, remaja & telefon",
+   "vo_start": 6.62
+  },
+  {
+   "id": "s02",
+   "img": "img01",
+   "vo": "k01",
+   "start": 11.65,
+   "dur": 5.02,
+   "note": "Klip 1: pulang ke kampung",
+   "vo_start": 12.35
+  },
+  {
+   "id": "s03",
+   "img": "img02",
+   "vo": "k02",
+   "start": 16.07,
+   "dur": 5.7,
+   "note": "Klip 2: para rumah, kain lusuh",
+   "vo_start": 16.42
+  },
+  {
+   "id": "s04",
+   "img": "img07",
+   "vo": "k03",
+   "start": 21.77,
+   "dur": 6.94,
+   "note": "Klip 3: wau terserlah (petikan dari img07 — tiada gambar khas Klip 3)",
+   "vo_start": 22.02
+  },
+  {
+   "id": "s05",
+   "img": "img04",
+   "vo": null,
+   "start": 27.91,
+   "dur": 6.6,
+   "note": "Klip 4: TAJUK",
+   "vo_start": null
+  },
+  {
+   "id": "s06",
+   "img": "img05",
+   "vo": "k05",
+   "start": 34.51,
+   "dur": 7.58,
+   "note": "Klip 5: imbas kembali sepia",
+   "vo_start": 35.11
+  },
+  {
+   "id": "s07",
+   "img": "img06",
+   "vo": "k06",
+   "start": 41.29,
+   "dur": 10.28,
+   "note": "Klip 6: peta tiga negeri",
+   "vo_start": 41.69
+  },
+  {
+   "id": "s08",
+   "img": "img07",
+   "vo": "k07",
+   "start": 51.07,
+   "dur": 8.49,
+   "note": "Klip 7: ekor bulan sabit",
+   "vo_start": 51.37
+  },
+  {
+   "id": "s09",
+   "img": "img08",
+   "vo": "k08",
+   "start": 59.56,
+   "dur": 10.08,
+   "note": "Klip 8: syiling 50 sen",
+   "vo_start": 60.26
+  },
+  {
+   "id": "s10",
+   "img": "img09",
+   "vo": "k09",
+   "start": 69.14,
+   "dur": 9.46,
+   "note": "Klip 9: meraut buluh",
+   "vo_start": 69.54
+  },
+  {
+   "id": "s11",
+   "img": "img10",
+   "vo": "k10",
+   "start": 78.6,
+   "dur": 7.56,
+   "note": "Klip 10: tebuk motif",
+   "vo_start": 78.9
+  },
+  {
+   "id": "s12",
+   "img": "img11",
+   "vo": "k11",
+   "start": 86.16,
+   "dur": 9.24,
+   "note": "Klip 11: tampal kertas, saiz 3.5 m",
+   "vo_start": 86.46
+  },
+  {
+   "id": "s13",
+   "img": "img12",
+   "vo": "k12",
+   "start": 95.4,
+   "dur": 4.17,
+   "note": "Klip 12: pasang busur",
+   "vo_start": 95.7
+  },
+  {
+   "id": "s14",
+   "img": "img13",
+   "vo": "k13",
+   "start": 99.57,
+   "dur": 9.95,
+   "note": "Klip 13: busur berdengung",
+   "vo_start": 99.97
+  },
+  {
+   "id": "s15",
+   "img": "img14",
+   "vo": "k14",
+   "start": 109.52,
+   "dur": 10.42,
+   "note": "Klip 14: Festival Wau Tumpat",
+   "vo_start": 110.02
+  },
+  {
+   "id": "s16",
+   "img": "img15",
+   "vo": "k15",
+   "start": 119.14,
+   "dur": 6.48,
+   "note": "Klip 15: anak muda & dunia digital",
+   "vo_start": 119.54
+  },
+  {
+   "id": "s17",
+   "img": "img16",
+   "vo": "k16",
+   "start": 124.82,
+   "dur": 9.2,
+   "note": "Klip 16: malam, pelita",
+   "vo_start": 125.42
+  },
+  {
+   "id": "s18",
+   "img": "img17",
+   "vo": "k17",
+   "start": 134.02,
+   "dur": 7.52,
+   "note": "Klip 17: subuh ke sawah",
+   "vo_start": 134.72
+  },
+  {
+   "id": "s19",
+   "img": "img18",
+   "vo": "k18",
+   "start": 141.54,
+   "dur": 5.59,
+   "note": "Klip 18: lepaskan wau",
+   "vo_start": 141.84
+  },
+  {
+   "id": "s20",
+   "img": "img19",
+   "vo": "k19",
+   "start": 147.13,
+   "dur": 7.95,
+   "note": "Klip 19: KLIMAKS — wau megah",
+   "vo_start": 147.38
+  },
+  {
+   "id": "s21",
+   "img": "img20",
+   "vo": "k20",
+   "start": 154.58,
+   "dur": 9.3,
+   "note": "Klip 20: tali yang teguh",
+   "vo_start": 154.98
+  },
+  {
+   "id": "s22",
+   "img": "img21",
+   "vo": "k21",
+   "start": 163.08,
+   "dur": 6.57,
+   "note": "Klip 21: mewariskan",
+   "vo_start": 163.48
+  },
+  {
+   "id": "s23",
+   "img": "img37",
+   "vo": null,
+   "start": 168.65,
+   "dur": 7.2,
+   "note": "Klip 22A: penutup",
+   "vo_start": null
+  },
+  {
+   "id": "s24",
+   "img": "img38",
+   "vo": null,
+   "start": 174.85,
+   "dur": 10.0,
+   "note": "Klip 22B: kredit",
+   "vo_start": null
+  }
+ ],
+ "captions": [
+  {
+   "text": "Di Kelantan,",
+   "s": 0.82,
+   "e": 2.1
+  },
+  {
+   "text": "ada wau yang bukan sekadar terbang…",
+   "s": 2.12,
+   "e": 4.64
+  },
+  {
+   "text": "ia menyanyi.",
+   "s": 4.81,
+   "e": 6.0
+  },
+  {
+   "text": "Tapi hari ini,",
+   "s": 6.68,
+   "e": 8.18
+  },
+  {
+   "text": "nyanyian itu semakin jarang kedengaran.",
+   "s": 8.2,
+   "e": 11.0
+  },
+  {
+   "text": "Cuti semester lalu,",
+   "s": 12.43,
+   "e": 13.83
+  },
+  {
+   "text": "saya pulang ke kampung",
+   "s": 13.85,
+   "e": 14.95
+  },
+  {
+   "text": "Tok Wan di Kelantan.",
+   "s": 14.97,
+   "e": 16.4
+  },
+  {
+   "text": "Di para rumah lama itu,",
+   "s": 16.48,
+   "e": 18.28
+  },
+  {
+   "text": "saya terjumpa sesuatu yang",
+   "s": 18.36,
+   "e": 19.86
+  },
+  {
+   "text": "berbalut kain lusuh.",
+   "s": 19.88,
+   "e": 21.5
+  },
+  {
+   "text": "Rupa-rupanya,",
+   "s": 22.12,
+   "e": 23.28
+  },
+  {
+   "text": "ia sebuah Wau Bulan",
+   "s": 23.3,
+   "e": 24.58
+  },
+  {
+   "text": "lama milik Tok Wan,",
+   "s": 24.6,
+   "e": 26.14
+  },
+  {
+   "text": "sarat dengan nilai sejarah.",
+   "s": 26.52,
+   "e": 28.29
+  },
+  {
+   "text": "Sejak dahulu lagi,",
+   "s": 35.19,
+   "e": 36.87
+  },
+  {
+   "text": "bermain wau menjadi tradisi masyarakat",
+   "s": 36.89,
+   "e": 39.05
+  },
+  {
+   "text": "Melayu selepas musim menuai padi.",
+   "s": 39.07,
+   "e": 41.77
+  },
+  {
+   "text": "Jika Terengganu terkenal dengan Wau Burung,",
+   "s": 42.34,
+   "e": 44.97
+  },
+  {
+   "text": "dan Kedah dengan Wau Jala Budi,",
+   "s": 44.99,
+   "e": 47.96
+  },
+  {
+   "text": "Kelantan pula megah dengan Wau Bulan.",
+   "s": 47.98,
+   "e": 50.95
+  },
+  {
+   "text": "Namanya diambil daripada bahagian ekornya,",
+   "s": 51.45,
+   "e": 54.45
+  },
+  {
+   "text": "yang melengkung seperti bulan sabit",
+   "s": 54.53,
+   "e": 56.67
+  },
+  {
+   "text": "apabila melayang tinggi di langit.",
+   "s": 56.69,
+   "e": 59.14
+  },
+  {
+   "text": "Keunikan ini menjadikan Wau Bulan",
+   "s": 60.18,
+   "e": 62.6
+  },
+  {
+   "text": "diiktiraf sebagai Warisan Kebangsaan,",
+   "s": 62.62,
+   "e": 65.78
+  },
+  {
+   "text": "malah pernah menghiasi syiling",
+   "s": 65.84,
+   "e": 67.527
+  },
+  {
+   "text": "lima puluh sen Malaysia.",
+   "s": 67.547,
+   "e": 69.22
+  },
+  {
+   "text": "Pembuatannya memerlukan ketelitian tinggi.",
+   "s": 69.56,
+   "e": 72.92
+  },
+  {
+   "text": "Bermula dengan meraut buluh,",
+   "s": 72.96,
+   "e": 74.7
+  },
+  {
+   "text": "supaya ringan,",
+   "s": 74.72,
+   "e": 76.06
+  },
+  {
+   "text": "kuat dan lentur.",
+   "s": 76.08,
+   "e": 77.68
+  },
+  {
+   "text": "Kertas warna pula ditebuk halus,",
+   "s": 78.94,
+   "e": 81.28
+  },
+  {
+   "text": "mengikut motif alam seperti",
+   "s": 81.3,
+   "e": 83.48
+  },
+  {
+   "text": "awan larat dan pucuk rebung.",
+   "s": 83.5,
+   "e": 85.84
+  },
+  {
+   "text": "Lapis demi lapis ditampal",
+   "s": 87.08,
+   "e": 88.66
+  },
+  {
+   "text": "pada rangka buluh.",
+   "s": 88.68,
+   "e": 90.04
+  },
+  {
+   "text": "Sebuah Wau Bulan tradisional boleh",
+   "s": 90.15,
+   "e": 92.33
+  },
+  {
+   "text": "mencecah tiga setengah meter!",
+   "s": 92.35,
+   "e": 94.79
+  },
+  {
+   "text": "Akhir sekali,",
+   "s": 95.78,
+   "e": 96.68
+  },
+  {
+   "text": "busur dipasang pada leher wau.",
+   "s": 96.7,
+   "e": 99.35
+  },
+  {
+   "text": "Apabila ditiup angin,",
+   "s": 100.05,
+   "e": 101.75
+  },
+  {
+   "text": "busur ini bergetar,",
+   "s": 101.77,
+   "e": 103.31
+  },
+  {
+   "text": "menghasilkan dengungan merdu…",
+   "s": 103.33,
+   "e": 105.83
+  },
+  {
+   "text": "identiti sebenar Wau Bulan.",
+   "s": 106.09,
+   "e": 108.4
+  },
+  {
+   "text": "Festival Wau Antarabangsa di Tumpat",
+   "s": 110.11,
+   "e": 112.49
+  },
+  {
+   "text": "masih diraikan setiap tahun.",
+   "s": 112.51,
+   "e": 114.76
+  },
+  {
+   "text": "Namun, generasi pelapis",
+   "s": 114.78,
+   "e": 117.0
+  },
+  {
+   "text": "tukang wau semakin berkurangan.",
+   "s": 117.02,
+   "e": 119.52
+  },
+  {
+   "text": "Anak muda kini lebih akrab dengan",
+   "s": 119.66,
+   "e": 121.68
+  },
+  {
+   "text": "dunia digital berbanding permainan warisan.",
+   "s": 121.7,
+   "e": 124.92
+  },
+  {
+   "text": "Malam itu,",
+   "s": 125.44,
+   "e": 126.52
+  },
+  {
+   "text": "di sisi Tok Wan,",
+   "s": 126.54,
+   "e": 127.42
+  },
+  {
+   "text": "saya sedar.",
+   "s": 127.44,
+   "e": 129.09
+  },
+  {
+   "text": "Warisan ini tidak boleh",
+   "s": 129.17,
+   "e": 130.85
+  },
+  {
+   "text": "dibiarkan hilang begitu sahaja.",
+   "s": 130.87,
+   "e": 133.2
+  },
+  {
+   "text": "Keesokan paginya,",
+   "s": 134.81,
+   "e": 136.23
+  },
+  {
+   "text": "saya membawa wau",
+   "s": 136.33,
+   "e": 137.43
+  },
+  {
+   "text": "Tok Wan ke tengah sawah,",
+   "s": 137.45,
+   "e": 139.13
+  },
+  {
+   "text": "untuk diterbangkan semula.",
+   "s": 139.15,
+   "e": 141.32
+  },
+  {
+   "text": "Tok Wan melepaskannya,",
+   "s": 141.76,
+   "e": 143.19
+  },
+  {
+   "text": "dan saya menarik tali",
+   "s": 143.21,
+   "e": 145.13
+  },
+  {
+   "text": "melawan angin pagi.",
+   "s": 145.15,
+   "e": 146.96
+  },
+  {
+   "text": "Wau Bulan itu kembali",
+   "s": 147.58,
+   "e": 148.9
+  },
+  {
+   "text": "megah di angkasa…",
+   "s": 148.92,
+   "e": 150.24
+  },
+  {
+   "text": "dan nyanyiannya bergema semula.",
+   "s": 150.26,
+   "e": 153.26
+  },
+  {
+   "text": "Seperti wau yang perlukan tali",
+   "s": 155.15,
+   "e": 157.29
+  },
+  {
+   "text": "yang teguh di bumi,",
+   "s": 157.31,
+   "e": 158.79
+  },
+  {
+   "text": "warisan juga hanya hidup selagi",
+   "s": 158.81,
+   "e": 161.11
+  },
+  {
+   "text": "ada generasi yang menjaganya.",
+   "s": 161.13,
+   "e": 163.33
+  },
+  {
+   "text": "Kini,",
+   "s": 163.57,
+   "e": 164.39
+  },
+  {
+   "text": "giliran kita pula mewariskannya",
+   "s": 164.41,
+   "e": 166.55
+  },
+  {
+   "text": "kepada generasi seterusnya.",
+   "s": 166.57,
+   "e": 168.91
+  }
+ ],
+ "audio": [
+  {
+   "id": "vo-h1",
+   "src": "assets/vo/h1.wav",
+   "start": 0.9,
+   "dur": 4.92,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-h2",
+   "src": "assets/vo/h2.wav",
+   "start": 6.62,
+   "dur": 4.23,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k01",
+   "src": "assets/vo/k01.wav",
+   "start": 12.35,
+   "dur": 3.87,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k02",
+   "src": "assets/vo/k02.wav",
+   "start": 16.42,
+   "dur": 4.9,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k03",
+   "src": "assets/vo/k03.wav",
+   "start": 22.02,
+   "dur": 6.09,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k05",
+   "src": "assets/vo/k05.wav",
+   "start": 35.11,
+   "dur": 6.48,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k06",
+   "src": "assets/vo/k06.wav",
+   "start": 41.69,
+   "dur": 9.08,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k07",
+   "src": "assets/vo/k07.wav",
+   "start": 51.37,
+   "dur": 7.59,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k08",
+   "src": "assets/vo/k08.wav",
+   "start": 60.26,
+   "dur": 8.78,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k09",
+   "src": "assets/vo/k09.wav",
+   "start": 69.54,
+   "dur": 7.96,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k10",
+   "src": "assets/vo/k10.wav",
+   "start": 78.9,
+   "dur": 6.76,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k11",
+   "src": "assets/vo/k11.wav",
+   "start": 86.46,
+   "dur": 8.24,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k12",
+   "src": "assets/vo/k12.wav",
+   "start": 95.7,
+   "dur": 3.47,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k13",
+   "src": "assets/vo/k13.wav",
+   "start": 99.97,
+   "dur": 8.25,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k14",
+   "src": "assets/vo/k14.wav",
+   "start": 110.02,
+   "dur": 9.32,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k15",
+   "src": "assets/vo/k15.wav",
+   "start": 119.54,
+   "dur": 5.28,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k16",
+   "src": "assets/vo/k16.wav",
+   "start": 125.42,
+   "dur": 7.6,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k17",
+   "src": "assets/vo/k17.wav",
+   "start": 134.72,
+   "dur": 6.42,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k18",
+   "src": "assets/vo/k18.wav",
+   "start": 141.84,
+   "dur": 4.94,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k19",
+   "src": "assets/vo/k19.wav",
+   "start": 147.38,
+   "dur": 5.7,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k20",
+   "src": "assets/vo/k20.wav",
+   "start": 154.98,
+   "dur": 8.3,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "vo-k21",
+   "src": "assets/vo/k21.wav",
+   "start": 163.48,
+   "dur": 5.27,
+   "vol": 1.0,
+   "fade_in": 0,
+   "fade_out": 0,
+   "media_start": 0,
+   "lane": 4
+  },
+  {
+   "id": "hum-hook",
+   "src": "assets/sfx/kite_hum_bed.mp3",
+   "start": 0.0,
+   "dur": 6.27,
+   "vol": 0.11,
+   "fade_in": 0.9,
+   "fade_out": 0.05,
+   "media_start": 0.0,
+   "lane": 5
+  },
+  {
+   "id": "hum-hook-swell",
+   "src": "assets/sfx/kite_hum_bed.mp3",
+   "start": 4.19,
+   "dur": 2.08,
+   "vol": 0.12,
+   "fade_in": 0.6,
+   "fade_out": 0.05,
+   "media_start": 20,
+   "lane": 6
+  },
+  {
+   "id": "wind-hook",
+   "src": "assets/sfx/paddy_morning_bed.mp3",
+   "start": 6.27,
+   "dur": 5.38,
+   "vol": 0.05,
+   "fade_in": 0.3,
+   "fade_out": 0.6,
+   "media_start": 30,
+   "lane": 5
+  },
+  {
+   "id": "amb-morning-1",
+   "src": "assets/sfx/paddy_morning_bed.mp3",
+   "start": 11.65,
+   "dur": 5.32,
+   "vol": 0.09,
+   "fade_in": 0.9,
+   "fade_out": 0.6,
+   "media_start": 0.0,
+   "lane": 5
+  },
+  {
+   "id": "sfx-cloth",
+   "src": "assets/sfx/cloth_creak.mp3",
+   "start": 16.67,
+   "dur": 3.03,
+   "vol": 0.35,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "sfx-reveal",
+   "src": "assets/sfx/sparkle.mp3",
+   "start": 22.72,
+   "dur": 1.8,
+   "vol": 0.09,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "sfx-cloth2",
+   "src": "assets/sfx/cloth_creak.mp3",
+   "start": 21.77,
+   "dur": 1.2,
+   "vol": 0.28,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 9
+  },
+  {
+   "id": "hum-title",
+   "src": "assets/sfx/kite_hum_bed.mp3",
+   "start": 27.91,
+   "dur": 6.6,
+   "vol": 0.15,
+   "fade_in": 0.8,
+   "fade_out": 0.5,
+   "media_start": 5,
+   "lane": 5
+  },
+  {
+   "id": "sfx-title",
+   "src": "assets/sfx/whoosh-cinematic.mp3",
+   "start": 28.51,
+   "dur": 3.0,
+   "vol": 0.16,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "amb-sepia",
+   "src": "assets/sfx/paddy_morning_bed.mp3",
+   "start": 34.51,
+   "dur": 7.58,
+   "vol": 0.08,
+   "fade_in": 0.5,
+   "fade_out": 0.6,
+   "media_start": 40,
+   "lane": 5
+  },
+  {
+   "id": "sfx-pop0",
+   "src": "assets/sfx/pop.mp3",
+   "start": 44.49,
+   "dur": 0.72,
+   "vol": 0.3,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "sfx-pop1",
+   "src": "assets/sfx/pop.mp3",
+   "start": 46.67,
+   "dur": 0.72,
+   "vol": 0.3,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "sfx-pop2",
+   "src": "assets/sfx/pop.mp3",
+   "start": 50.31,
+   "dur": 0.72,
+   "vol": 0.4,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "sfx-coin",
+   "src": "assets/sfx/coin_ting.mp3",
+   "start": 59.61,
+   "dur": 3.03,
+   "vol": 0.5,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "sfx-bamboo1",
+   "src": "assets/sfx/bamboo_shave.mp3",
+   "start": 69.44,
+   "dur": 2.04,
+   "vol": 0.26,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "sfx-bamboo2",
+   "src": "assets/sfx/bamboo_shave.mp3",
+   "start": 73.74,
+   "dur": 2.04,
+   "vol": 0.2,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "sfx-measure",
+   "src": "assets/sfx/whoosh-short.mp3",
+   "start": 93.05,
+   "dur": 0.57,
+   "vol": 0.22,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "sfx-measure-pop",
+   "src": "assets/sfx/pop.mp3",
+   "start": 93.47,
+   "dur": 0.72,
+   "vol": 0.35,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 9
+  },
+  {
+   "id": "hum-k13",
+   "src": "assets/sfx/kite_hum_bed.mp3",
+   "start": 99.57,
+   "dur": 9.95,
+   "vol": 0.15,
+   "fade_in": 0.4,
+   "fade_out": 0.5,
+   "media_start": 12,
+   "lane": 5
+  },
+  {
+   "id": "amb-festival",
+   "src": "assets/sfx/paddy_morning_bed.mp3",
+   "start": 109.52,
+   "dur": 10.42,
+   "vol": 0.07,
+   "fade_in": 0.5,
+   "fade_out": 0.8,
+   "media_start": 50,
+   "lane": 5
+  },
+  {
+   "id": "sfx-beach",
+   "src": "assets/sfx/beach_festival.mp3",
+   "start": 109.72,
+   "dur": 1.04,
+   "vol": 0.1,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "hum-festival",
+   "src": "assets/sfx/kite_hum_bed.mp3",
+   "start": 109.52,
+   "dur": 10.42,
+   "vol": 0.05,
+   "fade_in": 0.8,
+   "fade_out": 0.8,
+   "media_start": 33,
+   "lane": 6
+  },
+  {
+   "id": "amb-empty",
+   "src": "assets/sfx/paddy_morning_bed.mp3",
+   "start": 119.14,
+   "dur": 6.48,
+   "vol": 0.05,
+   "fade_in": 0.8,
+   "fade_out": 0.8,
+   "media_start": 60,
+   "lane": 7
+  },
+  {
+   "id": "amb-night",
+   "src": "assets/sfx/night_crickets_bed.mp3",
+   "start": 124.82,
+   "dur": 9.2,
+   "vol": 0.3,
+   "fade_in": 0.8,
+   "fade_out": 0.8,
+   "media_start": 0.0,
+   "lane": 5
+  },
+  {
+   "id": "amb-morning-2",
+   "src": "assets/sfx/paddy_morning_bed.mp3",
+   "start": 134.02,
+   "dur": 29.86,
+   "vol": 0.09,
+   "fade_in": 0.8,
+   "fade_out": 1.0,
+   "media_start": 5,
+   "lane": 5
+  },
+  {
+   "id": "sfx-release",
+   "src": "assets/sfx/whoosh.mp3",
+   "start": 141.79,
+   "dur": 0.57,
+   "vol": 0.22,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "sfx-riser",
+   "src": "assets/sfx/riser.mp3",
+   "start": 144.73,
+   "dur": 2.4,
+   "vol": 0.07,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "sfx-impact",
+   "src": "assets/sfx/impact-bass-1.mp3",
+   "start": 147.13,
+   "dur": 2.12,
+   "vol": 0.08,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "hum-k19",
+   "src": "assets/sfx/kite_hum_bed.mp3",
+   "start": 147.13,
+   "dur": 7.95,
+   "vol": 0.17,
+   "fade_in": 0.3,
+   "fade_out": 0.8,
+   "media_start": 40,
+   "lane": 6
+  },
+  {
+   "id": "hum-k20",
+   "src": "assets/sfx/kite_hum_bed.mp3",
+   "start": 154.58,
+   "dur": 9.3,
+   "vol": 0.05,
+   "fade_in": 0.6,
+   "fade_out": 0.8,
+   "media_start": 52,
+   "lane": 7
+  },
+  {
+   "id": "sfx-kids",
+   "src": "assets/sfx/kids_laugh.mp3",
+   "start": 164.08,
+   "dur": 1.04,
+   "vol": 0.13,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "media_start": 0,
+   "lane": 8
+  },
+  {
+   "id": "hum-close",
+   "src": "assets/sfx/kite_hum_bed.mp3",
+   "start": 168.65,
+   "dur": 7.7,
+   "vol": 0.12,
+   "fade_in": 1.0,
+   "fade_out": 3.0,
+   "media_start": 25,
+   "lane": 5
+  }
+ ]
+}

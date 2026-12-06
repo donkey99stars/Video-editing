@@ -1,3 +1,5 @@
 node_modules/
-.hyperframes/cache/
+.hyperframes/
+wau-bulan/.hyperframes/
+preview/
 *.log

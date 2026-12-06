@@ -1,0 +1,39 @@
+<template>
+  <style>
+  #root { position:absolute; inset:0; overflow:hidden; background:transparent; }
+  .fx { position:absolute; inset:0; }
+  .cam { position:absolute; inset:0; will-change:transform; }
+  .plate { position:absolute; left:0; top:0; width:1920px; height:1080px; object-fit:cover; }
+  .plate.square { top:-640px; height:1920px; }
+  .ov { position:absolute; inset:0; pointer-events:none; }
+  .label { position:absolute; font-family:'Lato',sans-serif; color:#FFF4DC; white-space:nowrap; }
+  .card { background:rgba(20,10,6,0.62); border:1.5px solid rgba(226,176,74,0.85); border-radius:10px;
+           padding:14px 24px 16px; box-shadow:0 10px 30px rgba(0,0,0,0.35); }
+  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.22em; font-size:20px; color:#E2B04A; }
+  .big { font-family:'Playfair Display',serif; font-weight:700; font-size:44px; color:#FFF4DC; margin-top:4px; }
+  .chip { font-family:'Lato',sans-serif; font-weight:700; font-size:34px; letter-spacing:0.04em; color:#1A0F0A;
+          background:#E2B04A; border-radius:999px; padding:10px 28px; box-shadow:0 6px 18px rgba(0,0,0,0.35); }
+</style>
+  <div id="root" data-composition-id="s20" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s20-fx" class="fx">
+      <div id="s20-cam" class="cam">
+        <img id="s20-img" class="plate" src="assets/img/img19.jpg" alt="" />
+        <svg class="ov" width="1920" height="1080" viewBox="0 0 1920 1080" data-layout-ignore><ellipse id="s20-o0-r0" cx="1150" cy="330" rx="230" ry="95" fill="none" stroke="#FFF4DC" stroke-width="6" opacity="0" style="filter:drop-shadow(0 0 10px rgba(255,210,120,0.9))" transform="rotate(-17 1150 330)"/><ellipse id="s20-o0-r1" cx="1150" cy="330" rx="230" ry="95" fill="none" stroke="#FFF4DC" stroke-width="6" opacity="0" style="filter:drop-shadow(0 0 10px rgba(255,210,120,0.9))" transform="rotate(-17 1150 330)"/><ellipse id="s20-o0-r2" cx="1150" cy="330" rx="230" ry="95" fill="none" stroke="#FFF4DC" stroke-width="6" opacity="0" style="filter:drop-shadow(0 0 10px rgba(255,210,120,0.9))" transform="rotate(-17 1150 330)"/></svg>
+      </div>
+      
+    </div>
+  </div>
+  <script>
+    // Klip 19: KLIMAKS — wau megah
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s20-cam", {scale:1.12, x:0, y:60, transformOrigin:"1100px 300px"},
+              {scale:1.0, x:0, y:-10, duration:7.950, ease:"power2.out"}, 0);
+    
+    tl.fromTo("#s20-o0-r0", {scale:0.3, opacity:1, transformOrigin:"50% 50%"}, {scale:2.1, opacity:0, duration:1.6, ease:"sine.out"}, 3.870);
+    tl.fromTo("#s20-o0-r1", {scale:0.3, opacity:1, transformOrigin:"50% 50%"}, {scale:2.1, opacity:0, duration:1.6, ease:"sine.out"}, 4.420);
+    tl.fromTo("#s20-o0-r2", {scale:0.3, opacity:1, transformOrigin:"50% 50%"}, {scale:2.1, opacity:0, duration:1.6, ease:"sine.out"}, 4.970);
+    tl.fromTo("#s20-o0-r0", {scale:0.3, opacity:1, transformOrigin:"50% 50%"}, {scale:2.1, opacity:0, duration:1.6, ease:"sine.out", immediateRender:false}, 5.520);
+    tl.fromTo("#s20-o0-r1", {scale:0.3, opacity:1, transformOrigin:"50% 50%"}, {scale:2.1, opacity:0, duration:1.6, ease:"sine.out", immediateRender:false}, 6.070);
+    window.__timelines["s20"] = tl;
+  </script>
+</template>

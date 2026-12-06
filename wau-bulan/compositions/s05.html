@@ -1,0 +1,50 @@
+<template>
+  <style>
+  #root { position:absolute; inset:0; overflow:hidden; background:transparent; }
+  .fx { position:absolute; inset:0; }
+  .cam { position:absolute; inset:0; will-change:transform; }
+  .plate { position:absolute; left:0; top:0; width:1920px; height:1080px; object-fit:cover; }
+  .plate.square { top:-640px; height:1920px; }
+  .ov { position:absolute; inset:0; pointer-events:none; }
+  .label { position:absolute; font-family:'Lato',sans-serif; color:#FFF4DC; white-space:nowrap; }
+  .card { background:rgba(20,10,6,0.62); border:1.5px solid rgba(226,176,74,0.85); border-radius:10px;
+           padding:14px 24px 16px; box-shadow:0 10px 30px rgba(0,0,0,0.35); }
+  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.22em; font-size:20px; color:#E2B04A; }
+  .big { font-family:'Playfair Display',serif; font-weight:700; font-size:44px; color:#FFF4DC; margin-top:4px; }
+  .chip { font-family:'Lato',sans-serif; font-weight:700; font-size:34px; letter-spacing:0.04em; color:#1A0F0A;
+          background:#E2B04A; border-radius:999px; padding:10px 28px; box-shadow:0 6px 18px rgba(0,0,0,0.35); }
+</style>
+  <div id="root" data-composition-id="s05" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s05-fx" class="fx">
+      <div id="s05-cam" class="cam">
+        <img id="s05-img" class="plate" src="assets/img/img04.jpg" alt="" />
+        
+      </div>
+      <div class="ov" style="background:linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(25,12,4,0.55) 100%)"></div>
+<div class="ov" style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding-top:470px">
+  <div id="s05-o1-t" style="font-family:'Playfair Display',serif;font-weight:700;font-size:150px;letter-spacing:0.14em;
+       color:#E2B04A;text-shadow:0 6px 30px rgba(0,0,0,0.55);line-height:1">WAU BULAN</div>
+  <svg width="760" height="44" viewBox="0 0 760 44" style="margin:22px 0 14px;overflow:visible">
+    <line id="s05-o1-l1" x1="360" y1="22" x2="20" y2="22" stroke="#E2B04A" stroke-width="2.5" stroke-linecap="round"/>
+    <line id="s05-o1-l2" x1="400" y1="22" x2="740" y2="22" stroke="#E2B04A" stroke-width="2.5" stroke-linecap="round"/>
+    <path id="s05-o1-m" d="M 392 6 A 17 17 0 1 0 392 38 A 13 13 0 1 1 392 6 Z" fill="#E2B04A"/>
+  </svg>
+  <div id="s05-o1-s" style="font-family:'Playfair Display',serif;font-style:italic;font-size:50px;color:#FFF4DC;
+       text-shadow:0 4px 18px rgba(0,0,0,0.6)">Bulan Sabit di Langit Kelantan</div>
+</div>
+    </div>
+  </div>
+  <script>
+    // Klip 4: TAJUK
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s05-cam", {scale:1.18, x:0, y:80, transformOrigin:"960px 300px"},
+              {scale:1.04, x:0, y:-20, duration:6.600, ease:"power1.inOut"}, 0);
+    tl.fromTo("#s05-fx", {opacity:0}, {opacity:1, duration:0.8, ease:"power1.inOut"}, 0);
+    tl.to("#s05-fx", {opacity:0, duration:0.5, ease:"power1.in"}, 6.100);
+    tl.fromTo("#s05-o1-t", {opacity:0, scale:1.12, filter:"blur(10px)"}, {opacity:1, scale:1, filter:"blur(0px)", duration:1.4, ease:"expo.out"}, 1.0);
+    tl.fromTo("#s05-o1-m", {opacity:0, scale:0.4, transformOrigin:"50% 50%"}, {opacity:1, scale:1, duration:0.6, ease:"back.out(1.6)"}, 1.7);
+    tl.fromTo(["#s05-o1-l1","#s05-o1-l2"], {attr:{x2:(i)=>i?400:360}}, {attr:{x2:(i)=>i?740:20}, duration:0.9, ease:"power3.out"}, 1.8);
+    tl.fromTo("#s05-o1-s", {opacity:0, filter:"blur(8px)"}, {opacity:1, filter:"blur(0px)", duration:0.5, ease:"power2.out"}, 2.3);
+    window.__timelines["s05"] = tl;
+  </script>
+</template>

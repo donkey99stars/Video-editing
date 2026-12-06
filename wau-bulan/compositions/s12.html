@@ -1,0 +1,46 @@
+<template>
+  <style>
+  #root { position:absolute; inset:0; overflow:hidden; background:transparent; }
+  .fx { position:absolute; inset:0; }
+  .cam { position:absolute; inset:0; will-change:transform; }
+  .plate { position:absolute; left:0; top:0; width:1920px; height:1080px; object-fit:cover; }
+  .plate.square { top:-640px; height:1920px; }
+  .ov { position:absolute; inset:0; pointer-events:none; }
+  .label { position:absolute; font-family:'Lato',sans-serif; color:#FFF4DC; white-space:nowrap; }
+  .card { background:rgba(20,10,6,0.62); border:1.5px solid rgba(226,176,74,0.85); border-radius:10px;
+           padding:14px 24px 16px; box-shadow:0 10px 30px rgba(0,0,0,0.35); }
+  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.22em; font-size:20px; color:#E2B04A; }
+  .big { font-family:'Playfair Display',serif; font-weight:700; font-size:44px; color:#FFF4DC; margin-top:4px; }
+  .chip { font-family:'Lato',sans-serif; font-weight:700; font-size:34px; letter-spacing:0.04em; color:#1A0F0A;
+          background:#E2B04A; border-radius:999px; padding:10px 28px; box-shadow:0 6px 18px rgba(0,0,0,0.35); }
+</style>
+  <div id="root" data-composition-id="s12" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s12-fx" class="fx">
+      <div id="s12-cam" class="cam">
+        <img id="s12-img" class="plate" src="assets/img/img11.jpg" alt="" />
+        
+      </div>
+      
+<svg class="ov" width="1920" height="1080" viewBox="0 0 1920 1080" data-layout-ignore style="overflow:visible">
+  <line id="s12-o0-a" x1="812.0" y1="78" x2="812.0" y2="78" stroke="#E2B04A" stroke-width="4"/>
+  <line id="s12-o0-b" x1="812.0" y1="78" x2="812.0" y2="78" stroke="#E2B04A" stroke-width="4"/>
+  <line id="s12-o0-ta" x1="232" y1="60" x2="232" y2="96" stroke="#E2B04A" stroke-width="4" opacity="0"/>
+  <line id="s12-o0-tb" x1="1392" y1="60" x2="1392" y2="96" stroke="#E2B04A" stroke-width="4" opacity="0"/>
+</svg>
+<div id="s12-o0" class="label" style="left:612.0px;top:100px;width:400px;text-align:center">
+  <span class="chip" style="font-size:36px">hingga 3.5 meter</span></div>
+    </div>
+  </div>
+  <script>
+    // Klip 11: tampal kertas, saiz 3.5 m
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s12-cam", {scale:1.0, x:0, y:0, transformOrigin:"810px 520px"},
+              {scale:1.06, x:0, y:0, duration:9.240, ease:"none"}, 0);
+    
+    tl.fromTo("#s12-o0-a", {attr:{x2:812.0}}, {attr:{x2:232}, duration:0.6, ease:"power3.out"}, 6.910);
+    tl.fromTo("#s12-o0-b", {attr:{x2:812.0}}, {attr:{x2:1392}, duration:0.6, ease:"power3.out"}, 6.910);
+    tl.fromTo(["#s12-o0-ta","#s12-o0-tb"], {opacity:0}, {opacity:1, duration:0.1}, 7.460);
+    tl.fromTo("#s12-o0", {opacity:0, scale:0.6, transformOrigin:"50% 0%"}, {opacity:1, scale:1, duration:0.45, ease:"back.out(1.8)"}, 7.260);
+    window.__timelines["s12"] = tl;
+  </script>
+</template>

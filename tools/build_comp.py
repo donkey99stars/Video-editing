@@ -172,25 +172,25 @@ scene("s09", "img08", "k08", lead=0.7, tail=0.6, xin=("cut", 0),
           ("chip", dict(x=150, y=900, at=("k08", "syiling"), text="Syiling 50 sen · siri 1989")),
           ("glint", dict(name="coin08", at=[0.5, ("k08", "syiling"), ("k08", "diiktiraf")], dur=1.2))])
 # BABAK 3 ---------------------------------------------------------------------
-scene("s10", "img09", "k09", lead=0.4, tail=0.8, xin=("whip", 0.4), plate="cut/img09_parts_plate.jpg",
+scene("s10", "img09", "k09", lead=0.4, tail=0.8, xin=("whip", 0.4), plate="cut/img09_arm_plate.jpg",
       cam=(1.0, 1.12, 900, 640, 0, 0, 0, 0), note="Klip 9: meraut buluh",
-      ov=[("part", dict(name="hands09", pivot=(0.85, 0.3), motions=[("x", -11, 0.95), ("y", 8, 0.95, 0.0), ("rotation", 1.2, 1.9)])),
+      ov=[("part", dict(name="arm09", motions=[("rotation", 1.3, 0.95), ("rotation", 0.4, 2.3, 0.6)])),
           ("sparks", dict(style="shaving", x=900, y=640, n=16, seed=3, angle=(170, 300), dist=(50, 150), gravity=180)),
           ("chip", dict(x=150, y=300, at=("k09", "ringan"), text="Ringan")),
           ("chip", dict(x=150, y=392, at=("k09", "kuat"), text="Kuat")),
           ("chip", dict(x=150, y=484, at=("k09", "lentur"), text="Lentur"))])
-scene("s11", "img10", "k10", lead=0.3, tail=0.5, xin=("whip", 0.4), plate="cut/img10_parts_plate.jpg",
+scene("s11", "img10", "k10", lead=0.3, tail=0.5, xin=("whip", 0.4), plate="cut/img10_arm_plate.jpg",
       cam=(1.0, 1.10, 960, 600, 0, 0, 0, 0), note="Klip 10: tebuk motif",
       ov=[("glow", dict(x=1160, y=190, r=220, seed=5)),
-          ("part", dict(name="hand10", pivot=(1.0, 0.72), tip=(7, 285),
-                        motions=[("rotation", 2.4, 1.3), ("x", 9, 1.05, 0.3), ("y", 6, 0.75, 0.1)])),
+          ("part", dict(name="arm10", tip=(7, 286),
+                        motions=[("rotation", 1.0, 0.55), ("rotation", 0.7, 1.9, 0.4)])),
           ("sparks", dict(style="spark", x=964, y=617, n=22, seed=6, angle=(150, 330), dist=(30, 110), gravity=40)),
           ("sparks", dict(style="paper", x=960, y=620, n=12, seed=7, angle=(120, 240), dist=(40, 130), gravity=200)),
           ("fact", dict(at=("k10", "motif"), kicker="MOTIF TRADISIONAL", text="Awan Larat & Pucuk Rebung", pos="tl"))])
-scene("s12", "img11", "k11", lead=0.3, tail=0.7, xin=("whip", 0.4), plate="cut/img11_parts_plate.jpg",
+scene("s12", "img11", "k11", lead=0.3, tail=0.7, xin=("whip", 0.4), plate="cut/img11_arm_plate.jpg",
       cam=(1.0, 1.06, 810, 520, 0, 0, 0, 0), note="Klip 11: tampal kertas, saiz 3.5 m",
       ov=[("glow", dict(x=130, y=190, r=170, seed=8)),
-          ("part", dict(name="brush11", pivot=(1.0, 0.8), motions=[("rotation", 3.2, 1.25), ("x", 14, 1.25, 0.0), ("y", -6, 1.25, 0.0)])),
+          ("part", dict(name="arm11", motions=[("rotation", 2.3, 1.25), ("rotation", 0.5, 3.1, 0.5)])),
           ("measure", dict(at=("k11", "tiga"), x0=232, x1=1392, y=78, text="hingga 3.5 meter"))])
 scene("s13", "img12", "k12", lead=0.3, tail=0.4, xin=("whip", 0.4),
       cam=(1.0, 1.08, 1000, 560, 0, 0, 0, 0), note="Klip 12: pasang busur")
@@ -241,11 +241,11 @@ scene("s21", "img20", "k20", lead=0.4, tail=0.6, xin=("x", 0.5),
                                     dict(sp="04", x=800, y=95, w=40, at=0.8, dx=20, flip=True)])),
           ("kite_live", dict(name="img20", sway=4, bob=12, drift=14, ps=2.3, pivot=(0.5, 0.4)))])
 scene("s22", "img21", "k21", lead=0.4, tail=0.7, xin=("x", 0.8),
-      cam=(1.0, 1.08, 1000, 600, 0, 0, 0, 0), note="Klip 21: mewariskan", plate="cut/img21_parts_plate.jpg",
+      cam=(1.0, 1.08, 1000, 600, 0, 0, 0, 0), note="Klip 21: mewariskan", plate="cut/img21_arm_plate.jpg",
       ov=[("stars", dict(n=18, x0=1050, x1=1750, y0=10, y1=170, seed=31)),
           ("fireflies", dict(n=14, x0=1060, x1=1750, y0=160, y1=480, seed=23)),
           ("glow", dict(x=1673, y=380, r=210, seed=9)),
-          ("part", dict(name="hands21", pivot=(0.5, 0.5), motions=[("x", 3.5, 0.55), ("y", 2.5, 0.38, 0.1), ("rotation", 1.4, 0.75)]))])
+          ("part", dict(name="arm21", motions=[("rotation", 1.0, 0.7), ("rotation", 0.5, 1.9, 0.3)]))])
 scene("s23", "img37", None, dur=6.6, xin=("x", 1.0),
       cam=(1.0, 1.06, 960, 380, 0, 0, 0, 0), note="Klip 22A: penutup",
       ov=[("stars", dict(n=46, x0=0, x1=1920, y0=0, y1=520, seed=21, avoid=(930, 330, 300))),
@@ -560,7 +560,7 @@ def render_overlay(sc, k, kind, o, tl):
         # a cut-out hand / tool / figure moving on its own layer over the painted-out plate.
         # motions: list of (prop, amp, period[, phase]) — each on its own nested wrapper
         k = PARTS[o["name"]]
-        px, py = o.get("pivot", (0.5, 0.5))
+        px, py = o.get("pivot", k.get("pivot", (0.5, 0.5)))
         org = f"{px*100:.0f}% {py*100:.0f}%"
         mots = o.get("motions", [])
         opens = "".join(f'<div id="{pid}-m{i}" style="position:absolute;inset:0;transform-origin:{org}">' for i in range(len(mots)))
@@ -797,14 +797,7 @@ def render_overlay(sc, k, kind, o, tl):
         # assignment cover: logo strip, course, title, group + lecturer plaque
         t0 = o.get("at", 0.2)
         logos = [("ukm", None), ("logo/tekad57.png", 74), ("logo/citra.png", 84), ("logo/sdg.png", 74), ("logo/sdg4.png", 92)]
-        ukm = (f'<div id="{pid}-lg0" style="display:flex;align-items:center;gap:14px">'
-               f'<img src="assets/img/logo/ukm_crest.png" style="height:100px" alt=""/>'
-               f'<div style="font-family:\'Times New Roman\',\'Liberation Serif\',serif;color:#1a1a1a;line-height:1.0">'
-               f'<div style="font-size:27px;letter-spacing:0.02em"><span style="font-size:36px">U</span>NIVERSITI</div>'
-               f'<div style="font-size:27px;letter-spacing:0.02em"><span style="font-size:36px">K</span>EBANGSAAN</div>'
-               f'<div style="font-size:27px;letter-spacing:0.02em"><span style="font-size:36px">M</span>ALAYSIA</div>'
-               f'<div style="font-size:17px;font-style:italic;margin-top:4px;color:#333">The National University of Malaysia</div>'
-               f'</div></div>')
+        ukm = f'<img id="{pid}-lg0" src="assets/img/logo/ukm.png" style="height:112px" alt=""/>'
         strip = ukm + "".join(
             f'<div style="width:2px;height:70px;background:rgba(80,50,20,0.25)"></div>'
             f'<img id="{pid}-lg{i}" src="assets/img/{src}" style="height:{h}px" alt=""/>'
@@ -830,7 +823,7 @@ def render_overlay(sc, k, kind, o, tl):
      box-shadow:0 12px 34px rgba(0,0,0,0.35);white-space:nowrap">{strip}</div>
 <div style="position:absolute;left:90px;top:228px;width:1060px">
   <div id="{pid}-k" style="font-family:'Lato',sans-serif;font-weight:700;font-size:28px;letter-spacing:0.24em;color:{CREAM};
-       text-shadow:0 2px 10px rgba(0,0,0,0.8)">LMCR1212 &nbsp;·&nbsp; SASTERA SIBER</div>
+       text-shadow:0 2px 10px rgba(0,0,0,0.8)">LMCR1212 &nbsp;·&nbsp; SASTERA SIBER &nbsp;·&nbsp; SET 9</div>
   <div id="{pid}-t1" style="{title_css};font-size:74px;margin-top:10px">PROJEK VIDEO KREATIF:</div>
   <div id="{pid}-t2" style="{title_css};font-size:74px">WARISAN <span style="font-weight:400">×</span> AI</div>
   <svg width="620" height="40" viewBox="0 0 620 40" style="display:block;margin:12px 0 4px;overflow:visible">

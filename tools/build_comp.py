@@ -15,6 +15,7 @@ COMP.mkdir(exist_ok=True)
 
 W, H = 1920, 1080
 KITES = json.load(open(ROOT / "wau-bulan/assets/img/cut/kites.json"))   # in-place kite cutouts (tools/kite_cutout.py)
+PARTS = json.load(open(ROOT / "wau-bulan/assets/img/cut/parts.json"))   # hands, tools, figures (tools/cutout_parts.py)
 FAR = {"19": (320, 303), "20": (293, 320), "04": (298, 320), "20b": (293, 320), "04b": (298, 320)}               # small far-kite sprites, px
 GOLD, CREAM, RED, INK = "#E2B04A", "#FFF4DC", "#8E1B12", "#1A0F0A"
 
@@ -110,16 +111,21 @@ def scene(id, img, vo=None, lead=0.5, tail=0.5, dur=None, xin=("cut", 0), fout=0
 scene("s00", "img13", "h1", lead=0.9, tail=0.45, xin=("fade", 0.9),
       cam=(1.0, 1.16, 937, 473, 0, 0, 0, 0), note="Hook A: busur bergetar — 'ia menyanyi'",
       ov=[("rings", dict(x=937, y=473, at=("h1", "Ia"), n=4, color=GOLD)),
-          ("shake", dict(at=("h1", "Ia"), dur=1.5, amp=6, seed=11))])
+          ("shake", dict(at=("h1", "Ia"), dur=1.5, amp=6, seed=11)),
+          ("kinetic", dict(text="IA MENYANYI", at=("h1", "menyanyi"), x=1450, y=560, size=104, style="pop"))])
 scene("s01", "img15", "h2", lead=0.35, tail=0.8, xin=("cut", 0), fout=0.6,
       cam=(1.14, 1.0, 1500, 620, 0, 0, 0, 0), note="Hook B: langit kosong, remaja & telefon",
       ov=[("kites_far", dict(items=[dict(sp="20", x=560, y=210, w=64, at=0.0, rd=0.4, dx=60, sway=7,
                                          fall=300, fall_at=("h2", "semakin"), fd=2.6)])),
-          ("vignette", dict(strength=0.55))])
+          ("vignette", dict(strength=0.55)),
+          ("kinetic", dict(text="SEMAKIN JARANG", at=("h2", "semakin"), x=700, y=250, size=84, color=CREAM, style="rise",
+                           fall=True, out=("h2", "kedengaran")))])
 # BABAK 1 ---------------------------------------------------------------------
 scene("s02", "img01", "k01", lead=0.7, tail=0.45, xin=("fade", 0.9),
       cam=(1.0, 1.12, 1060, 520, 0, 0, 0, 0), note="Klip 1: pulang ke kampung",
-      ov=[("birds", dict(n=7, x0=1700, y0=170, x1=-250, y1=110, dur=8.5, at=0.2, seed=5, size=28))])
+      plate="cut/img01_parts_plate.jpg",
+      ov=[("birds", dict(n=7, x0=1700, y0=170, x1=-250, y1=110, dur=8.5, at=0.2, seed=5, size=28)),
+          ("part", dict(name="girl01", pivot=(0.5, 1.0), par=0.06, motions=[("y", 3, 1.1), ("rotation", 0.8, 2.2)]))])
 scene("s03", "img02", "k02", lead=0.35, tail=0.45, xin=("x", 0.6),
       cam=(1.0, 1.10, 1000, 470, 0, 0, 0, 0), note="Klip 2: para rumah, kain lusuh",
       ov=[("dust", dict(x0=1080, x1=1500, y0=0, y1=820, n=26, seed=7))])
@@ -127,7 +133,7 @@ scene("s04", "img07", "k03", lead=0.25, tail=0.6, xin=("cut", 0),
       cam=(2.55, 2.30, 1140, 760, 0, 0, 0, 0), ease="power2.out",
       note="Klip 3: wau terserlah (petikan dari img07 — tiada gambar khas Klip 3)",
       ov=[("cloth", dict(at=0.0, dur=1.1)), ("sweep", dict(at=0.9, dur=1.6))])
-scene("s05", "img04", None, dur=6.6, xin=("x", 0.8), fout=0.5,
+scene("s05", "img04", None, dur=6.2, xin=("x", 0.8), fout=0.5,
       cam=(1.18, 1.04, 960, 300, 0, 0, 40, -10), ease="power1.inOut", note="Klip 4: TAJUK",
       plate="cut/img04_plate.jpg",
       ov=[("kites_far", dict(items=[dict(sp="20", x=420, y=250, w=86, at=0.5, rise=60, dx=40),
@@ -141,7 +147,7 @@ scene("s06", "img05", "k05", lead=0.6, tail=0.5, xin=("fade", 0.6),
       ov=[("kites_far", dict(items=[dict(sp="19", x=1230, y=105, w=70, at=0.8, tint="sepia", dx=-30, op=0.8)])),
           ("kite_live", dict(name="img05", sway=4.5, bob=14, drift=18, ps=2.2, pivot=(0.45, 0.4))),
           ("tag", dict(at=0.4, text="IMBAS KEMBALI", sub="Kelantan · 1960-an"))])
-scene("s07", "img06", "k06", lead=0.4, tail=0.8, xin=("x", 0.8),
+scene("s07", "img06", "k06", lead=0.4, tail=0.6, xin=("x", 0.8),
       cam=(1.0, 1.12, 940, 300, 0, 0, 0, 0), ease="power1.inOut", note="Klip 6: peta tiga negeri",
       ov=[("maplabel", dict(x=1350, y=368, at=("k06", "Burung"), name="Wau Burung", state="Terengganu", side="r")),
           ("maplabel", dict(x=532, y=180, at=("k06", "Jala"), name="Wau Jala Budi", state="Kedah", side="bl")),
@@ -154,25 +160,36 @@ scene("s08", "img07", "k07", lead=0.3, tail=0.6, xin=("x", 0.5),
 scene("s09", "img08", "k08", lead=0.7, tail=0.6, xin=("cut", 0),
       cam=(1.0, 1.18, 960, 520, 0, 0, 0, 0), note="Klip 8: syiling 50 sen",
       ov=[("fact", dict(at=("k08", "diiktiraf"), kicker="DIIKTIRAF SEBAGAI", text="Warisan Kebangsaan Malaysia")),
-          ("chip", dict(x=150, y=900, at=("k08", "syiling"), text="Syiling 50 sen · siri 1989"))])
+          ("chip", dict(x=150, y=900, at=("k08", "syiling"), text="Syiling 50 sen · siri 1989")),
+          ("glint", dict(name="coin08", at=[0.5, ("k08", "syiling"), ("k08", "diiktiraf")], dur=1.2))])
 # BABAK 3 ---------------------------------------------------------------------
-scene("s10", "img09", "k09", lead=0.4, tail=1.1, xin=("x", 0.5),
+scene("s10", "img09", "k09", lead=0.4, tail=0.8, xin=("whip", 0.4), plate="cut/img09_parts_plate.jpg",
       cam=(1.0, 1.12, 900, 640, 0, 0, 0, 0), note="Klip 9: meraut buluh",
-      ov=[("chip", dict(x=150, y=300, at=("k09", "ringan"), text="Ringan")),
+      ov=[("part", dict(name="hands09", pivot=(0.85, 0.3), motions=[("x", -11, 0.95), ("y", 8, 0.95, 0.0), ("rotation", 1.2, 1.9)])),
+          ("sparks", dict(style="shaving", x=900, y=640, n=16, seed=3, angle=(170, 300), dist=(50, 150), gravity=180)),
+          ("chip", dict(x=150, y=300, at=("k09", "ringan"), text="Ringan")),
           ("chip", dict(x=150, y=392, at=("k09", "kuat"), text="Kuat")),
           ("chip", dict(x=150, y=484, at=("k09", "lentur"), text="Lentur"))])
-scene("s11", "img10", "k10", lead=0.3, tail=0.5, xin=("cut", 0),
+scene("s11", "img10", "k10", lead=0.3, tail=0.5, xin=("whip", 0.4), plate="cut/img10_parts_plate.jpg",
       cam=(1.0, 1.10, 960, 600, 0, 0, 0, 0), note="Klip 10: tebuk motif",
-      ov=[("fact", dict(at=("k10", "motif"), kicker="MOTIF TRADISIONAL", text="Awan Larat & Pucuk Rebung", pos="tl"))])
-scene("s12", "img11", "k11", lead=0.3, tail=0.7, xin=("cut", 0),
+      ov=[("glow", dict(x=1160, y=190, r=220, seed=5)),
+          ("part", dict(name="hand10", pivot=(1.0, 0.72), tip=(7, 285),
+                        motions=[("rotation", 2.4, 1.3), ("x", 9, 1.05, 0.3), ("y", 6, 0.75, 0.1)])),
+          ("sparks", dict(style="spark", x=964, y=617, n=22, seed=6, angle=(150, 330), dist=(30, 110), gravity=40)),
+          ("sparks", dict(style="paper", x=960, y=620, n=12, seed=7, angle=(120, 240), dist=(40, 130), gravity=200)),
+          ("fact", dict(at=("k10", "motif"), kicker="MOTIF TRADISIONAL", text="Awan Larat & Pucuk Rebung", pos="tl"))])
+scene("s12", "img11", "k11", lead=0.3, tail=0.7, xin=("whip", 0.4), plate="cut/img11_parts_plate.jpg",
       cam=(1.0, 1.06, 810, 520, 0, 0, 0, 0), note="Klip 11: tampal kertas, saiz 3.5 m",
-      ov=[("measure", dict(at=("k11", "tiga"), x0=232, x1=1392, y=78, text="hingga 3.5 meter"))])
-scene("s13", "img12", "k12", lead=0.3, tail=0.4, xin=("cut", 0),
+      ov=[("glow", dict(x=130, y=190, r=170, seed=8)),
+          ("part", dict(name="brush11", pivot=(1.0, 0.8), motions=[("rotation", 3.2, 1.25), ("x", 14, 1.25, 0.0), ("y", -6, 1.25, 0.0)])),
+          ("measure", dict(at=("k11", "tiga"), x0=232, x1=1392, y=78, text="hingga 3.5 meter"))])
+scene("s13", "img12", "k12", lead=0.3, tail=0.4, xin=("whip", 0.4),
       cam=(1.0, 1.08, 1000, 560, 0, 0, 0, 0), note="Klip 12: pasang busur")
-scene("s14", "img13", "k13", lead=0.4, tail=1.3, xin=("cut", 0), fout=0.5,
+scene("s14", "img13", "k13", lead=0.4, tail=0.9, xin=("cut", 0), fout=0.5,
       cam=(1.06, 1.0, 937, 473, 0, 0, 0, 0), note="Klip 13: busur berdengung",
       ov=[("rings", dict(x=937, y=473, at=("k13", "bergetar"), n=6, color=GOLD)),
-          ("shake", dict(at=("k13", "bergetar"), dur=1.8, amp=4, seed=13))])
+          ("shake", dict(at=("k13", "bergetar"), dur=1.8, amp=4, seed=13)),
+          ("kinetic", dict(text="DENGUNGAN MERDU", at=("k13", "dengungan"), x=1430, y=600, size=78, style="tremble"))])
 # BABAK 4 ---------------------------------------------------------------------
 scene("s15", "img14", "k14", lead=0.5, tail=0.6, xin=("fade", 0.5),
       cam=(1.08, 1.08, 960, 540, 60, -60, 0, 0), note="Klip 14: Festival Wau Tumpat",
@@ -180,12 +197,17 @@ scene("s15", "img14", "k14", lead=0.5, tail=0.6, xin=("fade", 0.5),
                                     dict(sp="04", x=1480, y=210, w=110, at=0.5, dx=-140, flip=True, sway=6, blur=0.2),
                                     dict(sp="20", x=1010, y=110, w=66, at=0.9, dx=90)])),
           ("tag", dict(at=0.4, text="FESTIVAL WAU ANTARABANGSA", sub="Tumpat, Kelantan"))])
-scene("s16", "img15", "k15", lead=0.4, tail=0.8, xin=("x", 0.8),
+scene("s16", "img15", "k15", lead=0.4, tail=0.6, xin=("x", 0.8),
       cam=(1.0, 1.12, 1500, 620, 0, 0, 0, 0), note="Klip 15: anak muda & dunia digital",
-      ov=[("vignette", dict(strength=0.45))])
-scene("s17", "img16", "k16", lead=0.6, tail=1.0, xin=("x", 0.8), fout=0.8,
+      ov=[("screens", dict(pts=[(1190, 745), (1272, 712), (1432, 722), (1612, 738)])),
+          ("notif", dict(items=[dict(x=1180, y=560, icon="heart", at=0.5, badge="99+"), dict(x=1330, y=520, icon="play", at=1.2),
+                                dict(x=1480, y=560, icon="chat", at=1.9, badge="12"), dict(x=1650, y=590, icon="bell", at=2.6, badge="3"),
+                                dict(x=1250, y=500, icon="heart", at=3.3), dict(x=1560, y=500, icon="play", at=4.0, badge="5")])),
+          ("vignette", dict(strength=0.45))])
+scene("s17", "img16", "k16", lead=0.6, tail=0.8, xin=("x", 0.8), fout=0.8,
       cam=(1.0, 1.08, 960, 560, 0, 0, 0, 0), note="Klip 16: malam, pelita",
-      img_style="square", ov=[("glow", dict(x=1653, y=352, r=260, seed=3))])
+      img_style="square", ov=[("glow", dict(x=1653, y=352, r=260, seed=3)),
+                              ("fireflies", dict(n=16, x0=1450, x1=1900, y0=120, y1=650, seed=17))])
 # BABAK 5 ---------------------------------------------------------------------
 scene("s18", "img17", "k17", lead=0.7, tail=0.4, xin=("fade", 0.8),
       cam=(1.0, 1.10, 900, 560, 0, 0, 0, 0), note="Klip 17: subuh ke sawah",
@@ -193,7 +215,7 @@ scene("s18", "img17", "k17", lead=0.7, tail=0.4, xin=("fade", 0.8),
 scene("s19", "img18", "k18", lead=0.3, tail=0.35, xin=("cut", 0),
       cam=(1.0, 1.07, 1000, 500, 0, 0, 0, 0), note="Klip 18: lepaskan wau",
       ov=[("wind", dict(n=7, y0=60, y1=430, at=0.1, gap=0.6, seed=4))])
-scene("s20", "img19", "k19", lead=0.25, tail=2.0, xin=("cut", 0),
+scene("s20", "img19", "k19", lead=0.25, tail=1.6, xin=("cut", 0),
       cam=(1.12, 1.03, 1100, 300, 0, 0, 20, -6), ease="power2.out", note="Klip 19: KLIMAKS — wau megah",
       plate="cut/img19_plate.jpg",
       ov=[("kites_far", dict(items=[dict(sp="20", x=300, y=300, w=84, at=("k19", "nyanyiannya"), off=0.0, rise=280, dx=30),
@@ -202,23 +224,28 @@ scene("s20", "img19", "k19", lead=0.25, tail=2.0, xin=("cut", 0),
                                     dict(sp="20b", x=760, y=400, w=44, at=("k19", "nyanyiannya"), off=1.8, rise=200, dx=20, flip=True),
                                     dict(sp="04b", x=1810, y=330, w=56, at=("k19", "nyanyiannya"), off=2.3, rise=280, dx=-20)])),
           ("kite_live", dict(name="img19", sway=3.5, bob=14, drift=18, rise=(90, 2.4), par=0.0, pivot=(0.55, 0.42))),
-          ("rings", dict(x=1150, y=330, at=("k19", "nyanyiannya"), n=5, color=CREAM))])
+          ("rings", dict(x=1150, y=330, at=("k19", "nyanyiannya"), n=5, color=CREAM)),
+          ("kinetic", dict(text="BERGEMA SEMULA", at=("k19", "bergema"), x=560, y=560, size=92, style="rise"))])
 scene("s21", "img20", "k20", lead=0.4, tail=0.6, xin=("x", 0.5),
       cam=(1.0, 1.08, 900, 400, 0, 0, 0, 0), note="Klip 20: tali yang teguh", plate="cut/img20_plate.jpg",
       ov=[("kites_far", dict(items=[dict(sp="19", x=430, y=150, w=58, at=0.3, dx=25),
                                     dict(sp="04", x=800, y=95, w=40, at=0.8, dx=20, flip=True)])),
           ("kite_live", dict(name="img20", sway=4, bob=12, drift=14, ps=2.3, pivot=(0.5, 0.4)))])
-scene("s22", "img21", "k21", lead=0.4, tail=0.9, xin=("x", 0.8),
-      cam=(1.0, 1.08, 1000, 600, 0, 0, 0, 0), note="Klip 21: mewariskan")
-scene("s23", "img37", None, dur=7.2, xin=("x", 1.0),
+scene("s22", "img21", "k21", lead=0.4, tail=0.7, xin=("x", 0.8),
+      cam=(1.0, 1.08, 1000, 600, 0, 0, 0, 0), note="Klip 21: mewariskan", plate="cut/img21_parts_plate.jpg",
+      ov=[("stars", dict(n=18, x0=1050, x1=1750, y0=10, y1=170, seed=31)),
+          ("fireflies", dict(n=14, x0=1060, x1=1750, y0=160, y1=480, seed=23)),
+          ("glow", dict(x=1673, y=380, r=210, seed=9)),
+          ("part", dict(name="hands21", pivot=(0.5, 0.5), motions=[("x", 3.5, 0.55), ("y", 2.5, 0.38, 0.1), ("rotation", 1.4, 0.75)]))])
+scene("s23", "img37", None, dur=6.6, xin=("x", 1.0),
       cam=(1.0, 1.06, 960, 380, 0, 0, 0, 0), note="Klip 22A: penutup",
       ov=[("stars", dict(n=46, x0=0, x1=1920, y0=0, y1=520, seed=21, avoid=(930, 330, 300))),
           ("kites_far", dict(items=[dict(sp="20", x=1470, y=220, w=66, at=0.4, tint="sil", dx=-40, op=0.85),
                                     dict(sp="04", x=360, y=300, w=48, at=1.0, tint="sil", dx=30, op=0.8, flip=True)])),
           ("closing", dict(at=1.2))])
-scene("s24", "img38", None, dur=10.0, xin=("x", 1.0), fout=1.0,
+scene("s24", "img38", None, dur=14.0, xin=("x", 1.0), fout=1.0,
       cam=(1.0, 1.03, 960, 540, 0, 0, 0, 0), note="Klip 22B: kredit",
-      ov=[("credits", dict(at=0.6))])
+      ov=[("credits", dict(at=0.6, flip=6.6))])
 
 # ----------------------------------------------------------------------------
 # 3. Timing
@@ -228,7 +255,7 @@ for sc in S:
     vo_d = cuts[sc["vo"]]["duration"] if sc["vo"] else 0
     sc["dur"] = round(sc["dur"] or (sc["lead"] + vo_d + sc["tail"]), 3)
     xin_kind, xin_s = sc["xin"]
-    overlap = xin_s if xin_kind == "x" else 0.0
+    overlap = xin_s if xin_kind in ("x", "whip") else 0.0
     sc["start"] = round(max(0.0, t - overlap), 3)
     t = sc["start"] + sc["dur"]
     if sc["vo"]:
@@ -257,7 +284,7 @@ SCENE_CSS = f"""
   .label {{ position:absolute; font-family:'Lato',sans-serif; color:{CREAM}; white-space:nowrap; }}
   .card {{ background:rgba(20,10,6,0.62); border:1.5px solid rgba(226,176,74,0.85); border-radius:10px;
            padding:14px 24px 16px; box-shadow:0 10px 30px rgba(0,0,0,0.35); }}
-  .kicker {{ font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.2em; font-size:26px; color:{GOLD}; }}
+  .kicker {{ font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.18em; font-size:28px; color:{GOLD}; }}
   .big {{ font-family:'Playfair Display',serif; font-weight:700; font-size:44px; color:{CREAM}; margin-top:4px; }}
   .chip {{ font-family:'Lato',sans-serif; font-weight:700; font-size:34px; letter-spacing:0.04em; color:{INK};
           background:{GOLD}; border-radius:999px; padding:10px 28px; box-shadow:0 6px 18px rgba(0,0,0,0.35); }}
@@ -475,35 +502,188 @@ def render_overlay(sc, k, kind, o, tl):
                f'tl.fromTo("#{pid}-b", {{opacity:0, filter:"blur(10px)"}}, {{opacity:1, filter:"blur(0px)", duration:0.9, ease:"power2.out"}}, {t0+1.1});']
         return mk, js
     if kind == "credits":
+        # two pages: (1) every AI / software tool and what it made, (2) licences + ethics note
         t0 = o["at"]
+        flip = o["flip"]
         rows = [
-            ("Skrip & Olahan Naratif", "Draf awal dijana oleh Claude (Anthropic) & Gemini (Google), disemak dan diolah oleh kumpulan"),
-            ("Ilustrasi & Visual", "Dijana oleh Gemini (Google)"),
-            ("Suara Latar", "ElevenLabs — suara “Aisyah”"),
-            ("Kesan Bunyi", "ElevenLabs Sound Effects & pustaka bunyi HyperFrames"),
-            ("Animasi & Suntingan Video", "HyperFrames (HTML → video)"),
-            ("Muzik", "Gamelan, lofi & rebana dijana dengan ElevenLabs Sound Effects (AI)"),
+            ("Skrip & Naratif", "Draf awal: Claude (Anthropic) & Gemini (Google) — disemak, diolah & disahkan faktanya oleh kumpulan"),
+            ("Ilustrasi", "Gemini (Google) — dijana mengikut arahan babak kumpulan"),
+            ("Suara Latar", "ElevenLabs v3 — suara “Aisyah”"),
+            ("Muzik", "ElevenLabs Sound Effects v3 — gamelan, lofi & rebana (dijana AI)"),
+            ("Kesan Bunyi", "ElevenLabs Sound Effects v3 & pustaka bunyi HyperFrames"),
+            ("Suntingan, Animasi & Miks", "Claude Code (Anthropic) dengan HyperFrames — atas arahan & semakan kumpulan"),
+            ("Transkripsi & Sari Kata", "Whisper (OpenAI) melalui faster-whisper"),
+            ("Pemotongan Imej", "BiRefNet — wau, tangan & watak dipisahkan untuk animasi"),
+            ("Perisian Sokongan", "FFmpeg, GSAP, OpenCV"),
         ]
         rows_html = "".join(
-            f'<div class="crow" style="display:flex;gap:28px;margin:7px 0"><div style="width:380px;text-align:right;'
-            f'font-family:Lato,sans-serif;font-weight:700;font-size:22px;letter-spacing:0.06em;color:{RED}">{esc(a)}</div>'
-            f'<div style="width:760px;font-family:Lato,sans-serif;font-size:22px;color:#3a2016;line-height:1.35">{esc(b)}</div></div>'
-            for a, b in rows)
+            f'<div class="crow" style="display:flex;gap:26px;margin:6px 0"><div style="width:400px;text-align:right;'
+            f'font-family:Lato,sans-serif;font-weight:700;font-size:28px;letter-spacing:0.03em;color:{RED}">{esc(x)}</div>'
+            f'<div style="width:820px;font-family:Lato,sans-serif;font-size:28px;color:#3a2016;line-height:1.25">{esc(y)}</div></div>'
+            for x, y in rows)
+        notes = [
+            ("LESEN", "Suara, muzik & kesan bunyi ElevenLabs dijana di bawah pelan percuma — untuk kegunaan pendidikan, bukan komersial, dengan atribusi kepada ElevenLabs. Bunyi HyperFrames mengikut lesen pustakanya."),
+            ("KETELUSAN AI & ETIKA", "Watak-watak dalam video ini adalah rekaan bagi tujuan penceritaan kreatif. Fakta sejarah, motif seni dan nilai budaya Wau Bulan telah disemak oleh kumpulan bagi menghormati keaslian warisan Melayu Kelantan."),
+        ]
+        notes_html = "".join(
+            f'<div class="nrow" style="width:1180px;margin:14px 0;text-align:center;font-family:Lato,sans-serif;font-size:29px;line-height:1.4;color:#3a2016">'
+            f'<b style="color:{RED};letter-spacing:0.08em">{esc(x)}</b><br/>{esc(y)}</div>' for x, y in notes)
+        head = (f'<div style="font-family:\'Playfair Display\',serif;font-weight:700;font-size:50px;color:{RED};letter-spacing:0.03em">'
+                f'WAU BULAN: <span style="font-style:italic;font-weight:400">Bulan Sabit di Langit Kelantan</span></div>'
+                f'<div style="width:560px;height:2px;background:{GOLD};margin:12px 0 14px"></div>')
         mk = f"""
-<div class="ov" style="display:flex;flex-direction:column;align-items:center;justify-content:center">
-  <div id="{pid}-h" style="font-family:'Playfair Display',serif;font-weight:700;font-size:46px;color:{RED};letter-spacing:0.04em">
-    WAU BULAN: <span style="font-style:italic;font-weight:400">Bulan Sabit di Langit Kelantan</span></div>
-  <div style="width:520px;height:2px;background:{GOLD};margin:16px 0 18px"></div>
+<div id="{pid}-p1" class="ov" style="display:flex;flex-direction:column;align-items:center;justify-content:center">
+  <div id="{pid}-h">{head}</div>
+  <div class="kicker" style="color:{RED};margin-bottom:8px">KREDIT ALAT AI & PERISIAN</div>
   <div id="{pid}-rows">{rows_html}</div>
-  <div id="{pid}-n" style="width:1140px;margin-top:18px;font-family:Lato,sans-serif;font-size:19px;line-height:1.45;color:#4a2a1c;text-align:center">
-    <b style="color:{RED};letter-spacing:0.06em">NOTA KETELUSAN AI & ETIKA</b> — Watak-watak dalam video ini adalah rekaan bagi tujuan penceritaan kreatif.
-    Semua fakta sejarah, motif seni, dan nilai budaya Wau Bulan dirujuk daripada sumber sahih bagi menghormati keaslian warisan Melayu Kelantan.</div>
+</div>
+<div id="{pid}-p2" class="ov" style="display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0">
+  {head}
+  <div id="{pid}-notes">{notes_html}</div>
 </div>"""
         js += [f'tl.fromTo("#{pid}-h", {{opacity:0, y:12}}, {{opacity:1, y:0, duration:0.6, ease:"expo.out"}}, {t0});',
-               f'tl.fromTo("#{pid}-rows .crow", {{opacity:0}}, {{opacity:1, duration:0.35, stagger:0.12, ease:"power1.out"}}, {t0+0.4});',
-               f'tl.fromTo("#{pid}-n", {{opacity:0}}, {{opacity:1, duration:0.5}}, {t0+0.9});']
+               f'tl.fromTo("#{pid}-rows .crow", {{opacity:0, x:-10}}, {{opacity:1, x:0, duration:0.35, stagger:0.1, ease:"power1.out"}}, {t0 + 0.3});',
+               f'tl.to("#{pid}-p1", {{opacity:0, duration:0.5, ease:"power1.in"}}, {flip:.2f});',
+               f'tl.to("#{pid}-p2", {{opacity:1, duration:0.6, ease:"power1.out"}}, {flip + 0.4:.2f});',
+               f'tl.fromTo("#{pid}-notes .nrow", {{opacity:0, y:10}}, {{opacity:1, y:0, duration:0.45, stagger:0.35, ease:"power2.out"}}, {flip + 0.5:.2f});']
         return mk, js
-
+    if kind == "part":
+        # a cut-out hand / tool / figure moving on its own layer over the painted-out plate.
+        # motions: list of (prop, amp, period[, phase]) — each on its own nested wrapper
+        k = PARTS[o["name"]]
+        px, py = o.get("pivot", (0.5, 0.5))
+        org = f"{px*100:.0f}% {py*100:.0f}%"
+        mots = o.get("motions", [])
+        opens = "".join(f'<div id="{pid}-m{i}" style="position:absolute;inset:0;transform-origin:{org}">' for i in range(len(mots)))
+        closes = "</div>" * len(mots)
+        kids = ""
+        if o.get("tip"):
+            tx, ty = o["tip"]
+            kids = (f'<div id="{pid}-tip" style="position:absolute;left:{tx - 22}px;top:{ty - 22}px;width:44px;height:44px;border-radius:50%;'
+                    f'background:radial-gradient(circle, #FFFFFF 0%, #FFE7A0 22%, rgba(255,214,120,0) 68%);mix-blend-mode:screen"></div>')
+            js += osc(f"#{pid}-tip", "scale", 0.35, 0.5, D, base=0.85)
+        mk = (f'<div id="{pid}" style="position:absolute;left:{k["x"]}px;top:{k["y"]}px;width:{k["w"]}px;height:{k["h"]}px;transform-origin:{org}">'
+              f'{opens}<img src="assets/img/cut/{o["name"]}.png" alt="" style="position:absolute;inset:0;width:100%;height:100%"/>{kids}{closes}</div>')
+        if o.get("par"):
+            js.append(f'tl.fromTo("#{pid}", {{scale:1}}, {{scale:{1 + o["par"]}, duration:{D:.3f}, ease:"none"}}, 0);')
+        for i, m in enumerate(mots):
+            prop, amp, per, *ph = m
+            js += osc(f"#{pid}-m{i}", prop, amp, per, D, ph=(ph[0] if ph else 0.1 * i))
+        return mk, js
+    if kind == "glint":
+        # a light sweep across one cut-out (masked by its own alpha), e.g. the coin
+        k = PARTS[o["name"]]
+        url = f'assets/img/cut/{o["name"]}.png'
+        mk = (f'<div class="label" style="left:{k["x"]}px;top:{k["y"]}px;width:{k["w"]}px;height:{k["h"]}px;overflow:hidden;'
+              f'-webkit-mask-image:url({url});mask-image:url({url});-webkit-mask-size:100% 100%;mask-size:100% 100%">'
+              f'<div id="{pid}" style="position:absolute;top:-20%;bottom:-20%;left:0;width:45%;mix-blend-mode:screen;'
+              f'background:linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,250,230,0.85) 50%, rgba(255,255,255,0) 100%)"></div></div>')
+        js.append(f'tl.set("#{pid}", {{x:{-0.5 * k["w"]:.0f}}}, 0);')
+        for t0 in o["at"]:
+            js.append(f'tl.fromTo("#{pid}", {{x:{-0.5 * k["w"]:.0f}}}, {{x:{1.2 * k["w"]:.0f}, duration:{o.get("dur", 1.1)}, ease:"power2.inOut", immediateRender:false}}, {at_time(sc, t0):.3f});')
+        return mk, js
+    if kind == "sparks":
+        # particles thrown from a point: gold specks, paper scraps or bamboo shavings
+        import math
+        rnd = random.Random(o["seed"])
+        parts = []
+        style = o.get("style", "spark")
+        cols = {"spark": ["#FFE7A0", "#FFD36A", "#FFF4DC"], "paper": ["#C8261B", "#E2B04A", "#B71C1C", "#F0C75E"],
+                "shaving": ["#E8D3A0", "#D9BE84", "#F2E2B8"]}[style]
+        t_a, t_b = at_time(sc, o.get("from", 0.3)), min(D - 1.0, at_time(sc, o.get("to", D)))
+        for i in range(o["n"]):
+            q = f"{pid}-p{i}"
+            c = rnd.choice(cols)
+            if style == "spark":
+                sz = rnd.uniform(3, 7)
+                shape = f'width:{sz:.1f}px;height:{sz:.1f}px;border-radius:50%;background:{c};box-shadow:0 0 {sz*2:.0f}px {c}'
+            elif style == "paper":
+                w, h = rnd.uniform(8, 16), rnd.uniform(5, 10)
+                shape = f'width:{w:.0f}px;height:{h:.0f}px;background:{c};clip-path:polygon(0 0,100% 20%,70% 100%)'
+            else:
+                w = rnd.uniform(14, 26)
+                shape = f'width:{w:.0f}px;height:{w*0.55:.0f}px;border:3px solid {c};border-color:{c} transparent transparent transparent;border-radius:50%'
+            parts.append(f'<div id="{q}" style="position:absolute;left:{o["x"]}px;top:{o["y"]}px;{shape};opacity:0"></div>')
+            t0 = t_a + (t_b - t_a) * (i + rnd.uniform(0, 0.8)) / o["n"]
+            dur = rnd.uniform(0.7, 1.2) if style == "spark" else rnd.uniform(1.0, 1.6)
+            ang = rnd.uniform(*o.get("angle", (200, 340)))
+            dist = rnd.uniform(*o.get("dist", (40, 120)))
+            dx, dy = math.cos(math.radians(ang)) * dist, math.sin(math.radians(ang)) * dist
+            g = o.get("gravity", 60 if style == "spark" else 160)
+            js.append(f'tl.fromTo("#{q}", {{x:0, y:0, opacity:1, rotation:0}}, {{x:{dx:.0f}, y:{dy + g:.0f}, opacity:0, '
+                      f'rotation:{rnd.uniform(-260, 260):.0f}, duration:{dur:.2f}, ease:"power1.out"}}, {t0:.3f});')
+        return f'<div class="ov" data-layout-ignore>{"".join(parts)}</div>', js
+    if kind == "fireflies":
+        rnd = random.Random(o["seed"])
+        dots = []
+        for i in range(o["n"]):
+            x, y = rnd.uniform(o["x0"], o["x1"]), rnd.uniform(o["y0"], o["y1"])
+            r = rnd.uniform(2.2, 4)
+            q = f"{pid}-f{i}"
+            dots.append(f'<div id="{q}" style="position:absolute;left:{x:.0f}px;top:{y:.0f}px;width:{2*r:.1f}px;height:{2*r:.1f}px">'
+                        f'<div id="{q}-g" style="width:100%;height:100%;border-radius:50%;background:#F4FF9A;'
+                        f'box-shadow:0 0 {4*r:.0f}px 2px rgba(220,255,120,0.9);opacity:0.2"></div></div>')
+            js.append(f'tl.fromTo("#{q}", {{x:0, y:0}}, {{x:{rnd.uniform(-90, 90):.0f}, y:{rnd.uniform(-70, 40):.0f}, duration:{D:.3f}, ease:"sine.inOut"}}, 0);')
+            js += osc(f"#{q}-g", "opacity", 0.45, rnd.uniform(0.8, 1.8), D, ph=rnd.uniform(0, 0.7), base=0.5)
+        return f'<div class="ov" data-layout-ignore>{"".join(dots)}</div>', js
+    if kind == "notif":
+        # small social-media style pop-ups over the phones (generic icons, no brands)
+        icons = {"heart": '<path d="M12 21 C 5 15, 2 11, 5 7 C 7 4, 11 5, 12 8 C 13 5, 17 4, 19 7 C 22 11, 19 15, 12 21 Z" fill="#FF4D6D"/>',
+                 "chat": '<path d="M4 5 H20 A2 2 0 0 1 22 7 V15 A2 2 0 0 1 20 17 H10 L5 21 V17 H4 A2 2 0 0 1 2 15 V7 A2 2 0 0 1 4 5 Z" fill="#3DA9FC"/>',
+                 "play": '<circle cx="12" cy="12" r="10" fill="#FF3B30"/><path d="M10 8 L16 12 L10 16 Z" fill="#fff"/>',
+                 "bell": '<path d="M12 3 C 8 3, 6 6, 6 10 V15 L4 17 H20 L18 15 V10 C 18 6, 16 3, 12 3 Z M10 19 A2 2 0 0 0 14 19 Z" fill="#FFB020"/>'}
+        parts = []
+        for i, it in enumerate(o["items"]):
+            q = f"{pid}-n{i}"
+            badge = (f'<div style="position:absolute;right:-8px;top:-8px;min-width:28px;height:28px;border-radius:14px;background:#FF3B30;color:#fff;'
+                     f'font:700 17px Lato,sans-serif;display:flex;align-items:center;justify-content:center;padding:0 6px">{it["badge"]}</div>') if it.get("badge") else ""
+            parts.append(f'<div id="{q}" style="position:absolute;left:{it["x"] - 34}px;top:{it["y"] - 34}px;width:68px;height:68px;border-radius:18px;'
+                         f'background:rgba(255,255,255,0.95);box-shadow:0 6px 18px rgba(0,0,0,0.35);display:flex;align-items:center;justify-content:center;opacity:0">'
+                         f'<svg width="42" height="42" viewBox="0 0 24 24">{icons[it["icon"]]}</svg>{badge}</div>')
+            t0 = at_time(sc, it["at"])
+            js.append(f'tl.fromTo("#{q}", {{opacity:0, scale:0.2, y:20}}, {{opacity:1, scale:1, y:0, duration:0.35, ease:"back.out(2.2)"}}, {t0:.3f});')
+            js.append(f'tl.to("#{q}", {{y:-70, opacity:0, duration:1.1, ease:"power1.in"}}, {t0 + 1.3:.3f});')
+        return f'<div class="ov" data-layout-ignore>{"".join(parts)}</div>', js
+    if kind == "screens":
+        # soft phone-screen glow on the faces
+        parts = []
+        for i, (x, y) in enumerate(o["pts"]):
+            q = f"{pid}-g{i}"
+            parts.append(f'<div id="{q}" style="position:absolute;left:{x - 60}px;top:{y - 60}px;width:120px;height:120px;border-radius:50%;'
+                         f'background:radial-gradient(circle, rgba(150,210,255,0.75) 0%, rgba(120,190,255,0.25) 40%, rgba(120,190,255,0) 70%);'
+                         f'mix-blend-mode:screen;opacity:0.6"></div>')
+            js += osc(f"#{q}", "opacity", 0.25, 1.3 + 0.21 * i, D, ph=0.17 * i, base=0.65)
+        return f'<div class="ov" data-layout-ignore>{"".join(parts)}</div>', js
+    if kind == "kinetic":
+        # a key phrase punched up big: letters pop / rise / tremble, then leave (or fall apart)
+        t0 = at_time(sc, o["at"])
+        out = at_time(sc, o["out"]) if "out" in o else D - 0.45
+        style = o.get("style", "pop")
+        spans, n = [], 0
+        for wd in o["text"].split(" "):
+            letters = "".join(f'<span id="{pid}-c{n + j}" style="display:inline-block">{esc(ch)}</span>' for j, ch in enumerate(wd))
+            n += len(wd)
+            spans.append(f'<span style="display:inline-block;white-space:nowrap">{letters}</span>')
+        mk = (f'<div id="{pid}" class="label" style="left:{o["x"] - 900}px;top:{o["y"] - o["size"] * 0.6:.0f}px;width:1800px;text-align:center;'
+              f'font-family:\'Playfair Display\',serif;font-weight:700;font-size:{o["size"]}px;letter-spacing:0.06em;color:{o.get("color", GOLD)};'
+              f'text-shadow:0 3px 0 rgba(70,28,6,0.75), 0 0 6px rgba(40,15,0,0.6), 0 10px 34px rgba(30,10,0,0.8);line-height:1.1">{"&nbsp;".join(spans)}</div>')
+        ids = [f"#{pid}-c{i}" for i in range(n)]
+        arr = "[" + ",".join(f'"{x}"' for x in ids) + "]"
+        if style == "pop":
+            js.append(f'tl.fromTo({arr}, {{opacity:0, scale:0.2, y:30}}, {{opacity:1, scale:1, y:0, duration:0.45, ease:"back.out(2.4)", stagger:0.045}}, {t0:.3f});')
+        elif style == "rise":
+            js.append(f'tl.fromTo({arr}, {{opacity:0, y:60, filter:"blur(8px)"}}, {{opacity:1, y:0, filter:"blur(0px)", duration:0.7, ease:"power3.out", stagger:0.05}}, {t0:.3f});')
+        else:  # tremble with the hum
+            js.append(f'tl.fromTo({arr}, {{opacity:0}}, {{opacity:1, duration:0.25, ease:"power1.out", stagger:0.03}}, {t0:.3f});')
+            js += osc(f"#{pid}", "x", 3, 0.09, out - 0.05, ph=t0 + 0.05)
+        if o.get("fall"):
+            rnd = random.Random(5)
+            for x in ids:
+                js.append(f'tl.to("{x}", {{y:{rnd.uniform(160, 320):.0f}, x:{rnd.uniform(-40, 40):.0f}, rotation:{rnd.uniform(-70, 70):.0f}, opacity:0, '
+                          f'duration:{rnd.uniform(0.9, 1.4):.2f}, ease:"power2.in"}}, {out + rnd.uniform(0, 0.35):.3f});')
+        else:
+            js.append(f'tl.to("#{pid}", {{opacity:0, scale:1.06, duration:0.4, ease:"power1.in"}}, {out:.3f});')
+        return mk, js
     if kind == "kite_live":
         # the kite cut out of this very picture, flying on its own layer over the clean plate
         k = KITES[o["name"]]
@@ -564,7 +744,7 @@ def render_overlay(sc, k, kind, o, tl):
             dur = o["dur"] * rnd.uniform(0.9, 1.1)
             js.append(f'tl.fromTo("#{q}", {{x:0, y:0}}, {{x:{o["x1"] - o["x0"]:.0f}, y:{o["y1"] - o["y0"] + rnd.uniform(-40, 40):.0f}, '
                       f'duration:{min(dur, D - t0):.2f}, ease:"none"}}, {t0:.2f});')
-            js += osc(f"#{q}-w", "scaleY", 0.75, rnd.uniform(0.32, 0.46), D - t0, ph=t0 + rnd.uniform(0, 0.2), base=0.25)
+            js += osc(f"#{q}-w", "scaleY", 0.75, rnd.uniform(0.32, 0.46), D, ph=t0 + rnd.uniform(0, 0.2), base=0.25)
         return f'<div class="ov" data-layout-ignore>{"".join(parts)}</div>', js
     if kind == "wind":
         rnd = random.Random(o["seed"])
@@ -616,7 +796,8 @@ def write_scene(sc):
         mk, j = render_overlay(sc, k, kind, o, None)
         # map labels ride with the camera; everything else sits on top of it
         overlays.append((kind in ("maplabel", "arc", "crescent", "rings", "dust", "glow", "kite_live", "kites_far",
-                                  "birds", "wind", "stars"), mk))
+                                  "birds", "wind", "stars", "part", "glint", "sparks", "fireflies",
+                                  "notif", "screens"), mk))
         js += j
     in_cam = "".join(m for c, m in overlays if c)
     on_top = "".join(m for c, m in overlays if not c)
@@ -624,6 +805,9 @@ def write_scene(sc):
     fx_js = []
     if kind in ("fade", "x"):
         fx_js.append(f'tl.fromTo("#{sid}-fx", {{opacity:0}}, {{opacity:1, duration:{xs}, ease:"power1.inOut"}}, 0);')
+    if kind == "whip":
+        fx_js.append(f'tl.fromTo("#{sid}-fx", {{opacity:0, x:420, filter:"blur(22px)"}}, '
+                     f'{{opacity:1, x:0, filter:"blur(0px)", duration:{xs}, ease:"power3.out"}}, 0);')
     if sc["fout"]:
         fx_js.append(f'tl.to("#{sid}-fx", {{opacity:0, duration:{sc["fout"]}, ease:"power1.in"}}, {D - sc["fout"]:.3f});')
     img_cls = "plate square" if sc["img_style"] == "square" else "plate"
@@ -775,6 +959,8 @@ bed("amb-sepia", PADDY, S0("s06"), S1("s06"), 0.08, fi=0.5, fo=0.6, ms=40)
 for i, (lid, w) in enumerate([("k06", "Burung"), ("k06", "Jala"), ("k06", "Bulan")]):
     fx(f"sfx-pop{i}", "assets/sfx/pop.mp3", T("s07", (lid, w)) + 0.03, 0.72, 0.3 if i < 2 else 0.4)
 fx("sfx-coin", "assets/sfx/coin_ting.mp3", S0("s09") + 0.05, 3.03, 0.5)
+for sid in ("s10", "s11", "s12", "s13"):
+    fx(f"sfx-whip-{sid}", "assets/sfx/whoosh-short.mp3", S0(sid) - 0.05, 0.57, 0.2)
 fx("sfx-bamboo1", "assets/sfx/bamboo_shave.mp3", S0("s10") + 0.3, 2.04, 0.26)
 fx("sfx-bamboo2", "assets/sfx/bamboo_shave.mp3", S0("s10") + 4.6, 2.04, 0.2)
 fx("sfx-measure", "assets/sfx/whoosh-short.mp3", T("s12", ("k11", "tiga")) - 0.02, 0.57, 0.22)
@@ -793,6 +979,10 @@ fx("sfx-impact", "assets/sfx/impact-bass-1.mp3", S0("s20"), 2.12, 0.14)
 # Klip 19: hum at -12 dB, swelling with the climax; then distant under Klip 20
 bed("hum-k19", HUM, S0("s20"), S1("s20"), 0.17, fi=0.3, fo=0.8, ms=40)
 bed("hum-k20", HUM, S0("s21"), S1("s21"), 0.05, fi=0.6, fo=0.8, ms=52)
+fx("sfx-kin-sing", "assets/sfx/sparkle.mp3", T("s00", ("h1", "menyanyi")), 1.8, 0.1)
+fx("sfx-kin-echo", "assets/sfx/whoosh-cinematic.mp3", T("s20", ("k19", "bergema")) - 0.3, 3.0, 0.12)
+fx("sfx-notif", "assets/sfx/pop.mp3", S0("s16") + 0.5, 0.72, 0.18)
+fx("sfx-notif2", "assets/sfx/pop.mp3", S0("s16") + 1.9, 0.72, 0.15)
 fx("sfx-kids", "assets/sfx/kids_laugh.mp3", S0("s22") + 1.0, 1.04, 0.13)
 # Closing: the hum returns and fades out with the moon
 bed("hum-close", HUM, S0("s23"), S1("s23") + 0.5, 0.12, fi=1.0, fo=3.0, ms=25)
@@ -872,10 +1062,10 @@ st_js.append(f'tl.to("#st-card", {{opacity:0, duration:0.3, ease:"power1.in"}}, 
     #st-card {{ position:absolute; right:110px; top:96px; width:430px; background:rgba(20,10,6,0.62);
                border:1.5px solid rgba(226,176,74,0.85); border-radius:10px; padding:14px 22px 16px;
                box-shadow:0 10px 30px rgba(0,0,0,0.35); opacity:0; }}
-    .kk {{ font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.2em; font-size:26px; color:{GOLD}; }}
+    .kk {{ font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.18em; font-size:28px; color:{GOLD}; }}
     .row {{ display:flex; align-items:center; gap:14px; margin-top:12px; }}
     .sd {{ width:44px; height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center;
-          font-family:'Lato',sans-serif; font-weight:700; font-size:22px; color:{CREAM};
+          font-family:'Lato',sans-serif; font-weight:700; font-size:26px; color:{CREAM};
           background:rgba(255,244,220,0.12); border:1.5px solid rgba(226,176,74,0.7); }}
     .lab {{ position:relative; height:46px; margin-top:10px; }}
     .sl {{ position:absolute; left:0; top:0; font-family:'Playfair Display',serif; font-style:italic; font-size:36px;

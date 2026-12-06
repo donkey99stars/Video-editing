@@ -1,6 +1,6 @@
 # Wau Bulan — Nota Suntingan (Pratonton Draf)
 
-**Durasi:** 3:04.9 · **Format:** 1920×1080, 30 fps · **Status:** PRATONTON v2 — belum render akhir
+**Durasi:** 3:04.9 · **Format:** 1920×1080, 30 fps · **Status:** PRATONTON v3 — belum render akhir
 
 ## 1. Hook baharu (0:00–0:11)
 Video kini dibuka dengan **soalan + taruhan** sebelum cerita bermula:
@@ -54,7 +54,20 @@ Video kini dibuka dengan **soalan + taruhan** sebelum cerita bermula:
 | 2:48.7 | 7.2s | `img37.jpg` | Klip 22A: penutup |
 | 2:54.8 | 10.0s | `img38.jpg` | Klip 22B: kredit |
 ## 5. Grafik bergerak
-### Baharu dalam v2 — elemen bergerak
+### Baharu dalam v3
+- **Aisyah menebuk motif (Klip 10):** tangan dan pisau dipisahkan daripada gambar, dan kini bergerak menebuk kertas. Hujung pisau berkilau, serpihan emas dan cebisan kertas merah gugur, dan cahaya pelita berkelip
+- **Aisyah bersama kanak-kanak (Klip 21):** tangan-tangan yang mengikat tali wau kini bergerak. Ada juga kunang-kunang, bintang dan cahaya pelita berkelip
+- **Tok Wan meraut buluh (Klip 9):** tangan menolak pisau, dan serpihan buluh melentik terbang. **Menampal kertas (Klip 11):** berus bergerak menyapu
+- **Peralihan "whip"** (luncur dan kabur, dengan bunyi whoosh) antara langkah pembuatan, Klip 9–12
+- **Tipografi kinetik:** "IA MENYANYI" (huruf melantun), "SEMAKIN JARANG" (huruf runtuh berguguran), "DENGUNGAN MERDU" (huruf bergetar), "BERGEMA SEMULA" (huruf naik bercahaya)
+- **Dunia digital (Klip 15):** notifikasi media sosial (ikon generik, tiada jenama) muncul di atas telefon remaja, dan skrin bercahaya
+- **Syiling 50 sen:** kilauan cahaya melintasi syiling pada setiap sebutan
+- **Aisyah pulang ke kampung (Klip 1):** kesan kedalaman 2.5D, iaitu watak bergerak berasingan daripada latar
+- **Kunang-kunang** pada babak malam (Klip 16)
+- **Slaid kredit 2 halaman:** halaman 1 menyenaraikan **semua alat AI dan perisian** (Claude, Gemini, ElevenLabs, **Claude Code**, HyperFrames, Whisper, BiRefNet, FFmpeg, GSAP, OpenCV) dan bahagian yang dihasilkan oleh setiap satu. Halaman 2 ialah **lesen** dan **nota ketelusan & etika**. Tulisan dibesarkan (28–29 px)
+- Durasi dikekalkan **3:04.9**: hujung beberapa babak diketatkan untuk memberi ruang kepada kredit yang lebih panjang
+
+### Dari v2 — elemen bergerak
 - **Wau sebenar dalam gambar kini terbang** — wau dipotong keluar daripada gambar (segmentasi BiRefNet, `tools/kite_cutout.py`) dan latar langit di belakangnya ditampal semula. Wau itu berayun, terapung dan hanyut ditiup angin di **Tajuk (img04), Imbas kembali (img05), Klimaks (img19, wau naik ke langit), Klip 20 (img20)**
 - **Wau-wau jauh** di langit: Tajuk, Imbas kembali (sepia), Festival (3 wau melayang melintas), Klip 20, Penutup (siluet di bawah bulan)
 - **Klimaks:** pada "nyanyiannya bergema semula", **5 wau naik satu demi satu dari kaki langit**: langit yang kosong di Hook kini penuh semula

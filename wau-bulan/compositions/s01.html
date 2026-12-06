@@ -9,7 +9,7 @@
   .label { position:absolute; font-family:'Lato',sans-serif; color:#FFF4DC; white-space:nowrap; }
   .card { background:rgba(20,10,6,0.62); border:1.5px solid rgba(226,176,74,0.85); border-radius:10px;
            padding:14px 24px 16px; box-shadow:0 10px 30px rgba(0,0,0,0.35); }
-  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.2em; font-size:26px; color:#E2B04A; }
+  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.18em; font-size:28px; color:#E2B04A; }
   .big { font-family:'Playfair Display',serif; font-weight:700; font-size:44px; color:#FFF4DC; margin-top:4px; }
   .chip { font-family:'Lato',sans-serif; font-weight:700; font-size:34px; letter-spacing:0.04em; color:#1A0F0A;
           background:#E2B04A; border-radius:999px; padding:10px 28px; box-shadow:0 6px 18px rgba(0,0,0,0.35); }
@@ -22,7 +22,7 @@
         <div class="ov" data-layout-ignore><div id="s01-o0-0" style="position:absolute;left:528px;top:175px;width:64px;height:70px;opacity:0"><div id="s01-o0-0-m" style="position:absolute;inset:0"><svg width="256" height="384" viewBox="0 0 256 384" style="position:absolute;left:29px;top:43px;overflow:visible"><path d="M 0 0 Q -32 154 -102 384" fill="none" stroke="rgba(255,240,210,0.35)" stroke-width="0.8"/></svg><img id="s01-o0-0-k" src="assets/img/cut/far_20.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;filter:saturate(0.8) brightness(1.04) contrast(0.9) blur(0.6px);transform:none"/></div></div></div>
       </div>
      </div>
-      <div class="ov" style="background:radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.55) 100%)"></div>
+      <div class="ov" style="background:radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.55) 100%)"></div><div id="s01-o2" class="label" style="left:-200px;top:200px;width:1800px;text-align:center;font-family:'Playfair Display',serif;font-weight:700;font-size:84px;letter-spacing:0.06em;color:#FFF4DC;text-shadow:0 3px 0 rgba(70,28,6,0.75), 0 0 6px rgba(40,15,0,0.6), 0 10px 34px rgba(30,10,0,0.8);line-height:1.1"><span style="display:inline-block;white-space:nowrap"><span id="s01-o2-c0" style="display:inline-block">S</span><span id="s01-o2-c1" style="display:inline-block">E</span><span id="s01-o2-c2" style="display:inline-block">M</span><span id="s01-o2-c3" style="display:inline-block">A</span><span id="s01-o2-c4" style="display:inline-block">K</span><span id="s01-o2-c5" style="display:inline-block">I</span><span id="s01-o2-c6" style="display:inline-block">N</span></span>&nbsp;<span style="display:inline-block;white-space:nowrap"><span id="s01-o2-c7" style="display:inline-block">J</span><span id="s01-o2-c8" style="display:inline-block">A</span><span id="s01-o2-c9" style="display:inline-block">R</span><span id="s01-o2-c10" style="display:inline-block">A</span><span id="s01-o2-c11" style="display:inline-block">N</span><span id="s01-o2-c12" style="display:inline-block">G</span></span></div>
     </div>
   </div>
   <script>
@@ -35,6 +35,20 @@
     tl.fromTo("#s01-o0-0-m", {x:0}, {x:60, duration:5.380, ease:"none"}, 0);
     tl.fromTo("#s01-o0-0-k", {rotation:-7.000}, {rotation:7.000, duration:1.000, ease:"sine.inOut", repeat:4, yoyo:true}, 0.000);
     tl.to("#s01-o0-0", {y:300, opacity:0, duration:2.6, ease:"power1.in"}, 2.610);
+    tl.fromTo(["#s01-o2-c0","#s01-o2-c1","#s01-o2-c2","#s01-o2-c3","#s01-o2-c4","#s01-o2-c5","#s01-o2-c6","#s01-o2-c7","#s01-o2-c8","#s01-o2-c9","#s01-o2-c10","#s01-o2-c11","#s01-o2-c12"], {opacity:0, y:60, filter:"blur(8px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.7, ease:"power3.out", stagger:0.05}, 2.610);
+    tl.to("#s01-o2-c0", {y:260, x:19, rotation:41, opacity:0, duration:1.37, ease:"power2.in"}, 4.029);
+    tl.to("#s01-o2-c1", {y:308, x:-38, rotation:-5, opacity:0, duration:1.37, ease:"power2.in"}, 3.997);
+    tl.to("#s01-o2-c2", {y:304, x:-31, rotation:-4, opacity:0, duration:1.02, ease:"power2.in"}, 3.960);
+    tl.to("#s01-o2-c3", {y:252, x:-39, rotation:-40, opacity:0, duration:1.04, ease:"power2.in"}, 4.091);
+    tl.to("#s01-o2-c4", {y:283, x:-27, rotation:42, opacity:0, duration:0.97, ease:"power2.in"}, 3.986);
+    tl.to("#s01-o2-c5", {y:180, x:-40, rotation:52, opacity:0, duration:1.00, ease:"power2.in"}, 3.845);
+    tl.to("#s01-o2-c6", {y:317, x:30, rotation:-29, opacity:0, duration:1.38, ease:"power2.in"}, 3.959);
+    tl.to("#s01-o2-c7", {y:268, x:-24, rotation:62, opacity:0, duration:1.25, ease:"power2.in"}, 4.108);
+    tl.to("#s01-o2-c8", {y:303, x:-16, rotation:-19, opacity:0, duration:0.98, ease:"power2.in"}, 3.821);
+    tl.to("#s01-o2-c9", {y:170, x:-16, rotation:14, opacity:0, duration:0.90, ease:"power2.in"}, 4.007);
+    tl.to("#s01-o2-c10", {y:214, x:-15, rotation:45, opacity:0, duration:1.14, ease:"power2.in"}, 3.881);
+    tl.to("#s01-o2-c11", {y:237, x:16, rotation:-62, opacity:0, duration:1.39, ease:"power2.in"}, 3.778);
+    tl.to("#s01-o2-c12", {y:280, x:28, rotation:-67, opacity:0, duration:1.29, ease:"power2.in"}, 3.898);
     window.__timelines["s01"] = tl;
   </script>
 </template>

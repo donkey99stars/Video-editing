@@ -9,7 +9,7 @@
   .label { position:absolute; font-family:'Lato',sans-serif; color:#FFF4DC; white-space:nowrap; }
   .card { background:rgba(20,10,6,0.62); border:1.5px solid rgba(226,176,74,0.85); border-radius:10px;
            padding:14px 24px 16px; box-shadow:0 10px 30px rgba(0,0,0,0.35); }
-  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.2em; font-size:26px; color:#E2B04A; }
+  .kicker { font-family:'Lato',sans-serif; font-weight:700; letter-spacing:0.18em; font-size:28px; color:#E2B04A; }
   .big { font-family:'Playfair Display',serif; font-weight:700; font-size:44px; color:#FFF4DC; margin-top:4px; }
   .chip { font-family:'Lato',sans-serif; font-weight:700; font-size:34px; letter-spacing:0.04em; color:#1A0F0A;
           background:#E2B04A; border-radius:999px; padding:10px 28px; box-shadow:0 6px 18px rgba(0,0,0,0.35); }
@@ -18,18 +18,18 @@
     <div id="s12-fx" class="fx">
      <div id="s12-shk" class="cam">
       <div id="s12-cam" class="cam">
-        <img id="s12-img" class="plate" src="assets/img/img11.jpg" alt="" />
-        
+        <img id="s12-img" class="plate" src="assets/img/cut/img11_parts_plate.jpg" alt="" />
+        <div id="s12-o0" class="ov" style="left:-40px;top:20px;width:340px;height:340px;inset:auto;border-radius:50%;background:radial-gradient(circle, rgba(255,190,90,0.55) 0%, rgba(255,160,60,0.18) 45%, rgba(255,150,50,0) 70%);mix-blend-mode:screen;opacity:0.7"></div><div id="s12-o1" style="position:absolute;left:773px;top:185px;width:514px;height:401px;transform-origin:100% 80%"><div id="s12-o1-m0" style="position:absolute;inset:0;transform-origin:100% 80%"><div id="s12-o1-m1" style="position:absolute;inset:0;transform-origin:100% 80%"><div id="s12-o1-m2" style="position:absolute;inset:0;transform-origin:100% 80%"><img src="assets/img/cut/brush11.png" alt="" style="position:absolute;inset:0;width:100%;height:100%"/></div></div></div></div>
       </div>
      </div>
       
 <svg class="ov" width="1920" height="1080" viewBox="0 0 1920 1080" data-layout-ignore style="overflow:visible">
-  <line id="s12-o0-a" x1="812.0" y1="78" x2="812.0" y2="78" stroke="#E2B04A" stroke-width="4"/>
-  <line id="s12-o0-b" x1="812.0" y1="78" x2="812.0" y2="78" stroke="#E2B04A" stroke-width="4"/>
-  <line id="s12-o0-ta" x1="232" y1="60" x2="232" y2="96" stroke="#E2B04A" stroke-width="4" opacity="0"/>
-  <line id="s12-o0-tb" x1="1392" y1="60" x2="1392" y2="96" stroke="#E2B04A" stroke-width="4" opacity="0"/>
+  <line id="s12-o2-a" x1="812.0" y1="78" x2="812.0" y2="78" stroke="#E2B04A" stroke-width="4"/>
+  <line id="s12-o2-b" x1="812.0" y1="78" x2="812.0" y2="78" stroke="#E2B04A" stroke-width="4"/>
+  <line id="s12-o2-ta" x1="232" y1="60" x2="232" y2="96" stroke="#E2B04A" stroke-width="4" opacity="0"/>
+  <line id="s12-o2-tb" x1="1392" y1="60" x2="1392" y2="96" stroke="#E2B04A" stroke-width="4" opacity="0"/>
 </svg>
-<div id="s12-o0" class="label" style="left:612.0px;top:100px;width:400px;text-align:center">
+<div id="s12-o2" class="label" style="left:612.0px;top:100px;width:400px;text-align:center">
   <span class="chip" style="font-size:36px">hingga 3.5 meter</span></div>
     </div>
   </div>
@@ -38,11 +38,54 @@
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#s12-cam", {scale:1.0, x:0, y:0, transformOrigin:"810px 520px"},
               {scale:1.06, x:0, y:0, duration:9.240, ease:"none"}, 0);
-    
-    tl.fromTo("#s12-o0-a", {attr:{x2:812.0}}, {attr:{x2:232}, duration:0.6, ease:"power3.out"}, 6.910);
-    tl.fromTo("#s12-o0-b", {attr:{x2:812.0}}, {attr:{x2:1392}, duration:0.6, ease:"power3.out"}, 6.910);
-    tl.fromTo(["#s12-o0-ta","#s12-o0-tb"], {opacity:0}, {opacity:1, duration:0.1}, 7.460);
-    tl.fromTo("#s12-o0", {opacity:0, scale:0.6, transformOrigin:"50% 0%"}, {opacity:1, scale:1, duration:0.45, ease:"back.out(1.8)"}, 7.260);
+    tl.fromTo("#s12-fx", {opacity:0, x:420, filter:"blur(22px)"}, {opacity:1, x:0, filter:"blur(0px)", duration:0.4, ease:"power3.out"}, 0);
+    tl.to("#s12-o0", {opacity:0.98, scale:0.955, duration:0.17, ease:"sine.inOut"}, 0.00);
+    tl.to("#s12-o0", {opacity:0.50, scale:0.970, duration:0.28, ease:"sine.inOut"}, 0.17);
+    tl.to("#s12-o0", {opacity:0.57, scale:1.017, duration:0.35, ease:"sine.inOut"}, 0.45);
+    tl.to("#s12-o0", {opacity:0.70, scale:0.999, duration:0.23, ease:"sine.inOut"}, 0.80);
+    tl.to("#s12-o0", {opacity:0.91, scale:0.951, duration:0.16, ease:"sine.inOut"}, 1.03);
+    tl.to("#s12-o0", {opacity:0.46, scale:0.972, duration:0.17, ease:"sine.inOut"}, 1.19);
+    tl.to("#s12-o0", {opacity:0.95, scale:0.985, duration:0.21, ease:"sine.inOut"}, 1.36);
+    tl.to("#s12-o0", {opacity:0.59, scale:1.059, duration:0.15, ease:"sine.inOut"}, 1.57);
+    tl.to("#s12-o0", {opacity:0.79, scale:0.985, duration:0.13, ease:"sine.inOut"}, 1.72);
+    tl.to("#s12-o0", {opacity:0.64, scale:1.023, duration:0.27, ease:"sine.inOut"}, 1.85);
+    tl.to("#s12-o0", {opacity:0.81, scale:1.048, duration:0.23, ease:"sine.inOut"}, 2.12);
+    tl.to("#s12-o0", {opacity:0.53, scale:0.948, duration:0.25, ease:"sine.inOut"}, 2.35);
+    tl.to("#s12-o0", {opacity:0.72, scale:0.963, duration:0.34, ease:"sine.inOut"}, 2.60);
+    tl.to("#s12-o0", {opacity:0.77, scale:1.027, duration:0.34, ease:"sine.inOut"}, 2.94);
+    tl.to("#s12-o0", {opacity:0.61, scale:0.983, duration:0.32, ease:"sine.inOut"}, 3.28);
+    tl.to("#s12-o0", {opacity:0.52, scale:1.032, duration:0.32, ease:"sine.inOut"}, 3.60);
+    tl.to("#s12-o0", {opacity:0.83, scale:1.024, duration:0.14, ease:"sine.inOut"}, 3.92);
+    tl.to("#s12-o0", {opacity:0.91, scale:1.000, duration:0.34, ease:"sine.inOut"}, 4.06);
+    tl.to("#s12-o0", {opacity:0.53, scale:1.003, duration:0.17, ease:"sine.inOut"}, 4.40);
+    tl.to("#s12-o0", {opacity:0.49, scale:1.048, duration:0.24, ease:"sine.inOut"}, 4.57);
+    tl.to("#s12-o0", {opacity:0.84, scale:0.966, duration:0.24, ease:"sine.inOut"}, 4.81);
+    tl.to("#s12-o0", {opacity:0.46, scale:0.981, duration:0.18, ease:"sine.inOut"}, 5.05);
+    tl.to("#s12-o0", {opacity:0.68, scale:0.985, duration:0.18, ease:"sine.inOut"}, 5.23);
+    tl.to("#s12-o0", {opacity:0.94, scale:0.961, duration:0.31, ease:"sine.inOut"}, 5.41);
+    tl.to("#s12-o0", {opacity:0.54, scale:1.020, duration:0.21, ease:"sine.inOut"}, 5.72);
+    tl.to("#s12-o0", {opacity:0.56, scale:1.032, duration:0.34, ease:"sine.inOut"}, 5.93);
+    tl.to("#s12-o0", {opacity:0.46, scale:1.032, duration:0.19, ease:"sine.inOut"}, 6.27);
+    tl.to("#s12-o0", {opacity:0.54, scale:0.992, duration:0.20, ease:"sine.inOut"}, 6.46);
+    tl.to("#s12-o0", {opacity:0.68, scale:0.994, duration:0.17, ease:"sine.inOut"}, 6.66);
+    tl.to("#s12-o0", {opacity:0.77, scale:0.975, duration:0.22, ease:"sine.inOut"}, 6.83);
+    tl.to("#s12-o0", {opacity:0.50, scale:0.953, duration:0.14, ease:"sine.inOut"}, 7.05);
+    tl.to("#s12-o0", {opacity:0.65, scale:1.037, duration:0.24, ease:"sine.inOut"}, 7.19);
+    tl.to("#s12-o0", {opacity:0.84, scale:1.058, duration:0.24, ease:"sine.inOut"}, 7.43);
+    tl.to("#s12-o0", {opacity:0.46, scale:0.957, duration:0.13, ease:"sine.inOut"}, 7.67);
+    tl.to("#s12-o0", {opacity:0.77, scale:1.029, duration:0.21, ease:"sine.inOut"}, 7.80);
+    tl.to("#s12-o0", {opacity:0.98, scale:0.940, duration:0.20, ease:"sine.inOut"}, 8.01);
+    tl.to("#s12-o0", {opacity:0.57, scale:1.045, duration:0.31, ease:"sine.inOut"}, 8.21);
+    tl.to("#s12-o0", {opacity:0.98, scale:1.031, duration:0.13, ease:"sine.inOut"}, 8.52);
+    tl.to("#s12-o0", {opacity:0.77, scale:0.961, duration:0.35, ease:"sine.inOut"}, 8.65);
+    tl.to("#s12-o0", {opacity:0.69, scale:0.950, duration:0.34, ease:"sine.inOut"}, 9.00);
+    tl.fromTo("#s12-o1-m0", {rotation:-3.200}, {rotation:3.200, duration:0.625, ease:"sine.inOut", repeat:13, yoyo:true}, 0.000);
+    tl.fromTo("#s12-o1-m1", {x:-14.000}, {x:14.000, duration:0.625, ease:"sine.inOut", repeat:13, yoyo:true}, 0.000);
+    tl.fromTo("#s12-o1-m2", {y:6.000}, {y:-6.000, duration:0.625, ease:"sine.inOut", repeat:13, yoyo:true}, 0.000);
+    tl.fromTo("#s12-o2-a", {attr:{x2:812.0}}, {attr:{x2:232}, duration:0.6, ease:"power3.out"}, 6.910);
+    tl.fromTo("#s12-o2-b", {attr:{x2:812.0}}, {attr:{x2:1392}, duration:0.6, ease:"power3.out"}, 6.910);
+    tl.fromTo(["#s12-o2-ta","#s12-o2-tb"], {opacity:0}, {opacity:1, duration:0.1}, 7.460);
+    tl.fromTo("#s12-o2", {opacity:0, scale:0.6, transformOrigin:"50% 0%"}, {opacity:1, scale:1, duration:0.45, ease:"back.out(1.8)"}, 7.260);
     window.__timelines["s12"] = tl;
   </script>
 </template>

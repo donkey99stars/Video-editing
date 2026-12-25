@@ -108,7 +108,7 @@ const RF=at('Senarai rujukan');panel('A',RF,at('Jadi jumpa')-.1,t=>title(t,414,R
 // ---------- stingers
 const ST=[['b1','Bahagian 1','Batik bertemu AI'],['b2','Bahagian 2','Pereka lwn<br>pengguna AI'],['b3','Bahagian 3','Suara yang<br>selalu dilupakan'],['b4','Bahagian 4','Kenapa penting<br>untuk Malaysia?'],['b5','Bahagian 5','Satu cadangan']].map(([l,k,h])=>({a:E[l].start-2.15,b:E[l].start,k,h}));
 ST.forEach(s=>sf(s.a,'whoosh-short',-19,0,1));
-[[CAST-.36,'whoosh-short',-17,0,1],[HIT-.05,'whoosh',-18,0,1],[TALK+.2,'whoosh',-19,0,1],[TALK+9,'sparkle',-20,0,1.8]].forEach(x=>sf(...x));
+[[HIT-.05,'whoosh',-18,0,1],[TALK+.2,'whoosh',-19,0,1],[TALK+9,'sparkle',-20,0,1.8]].forEach(x=>sf(...x));
 // ---------- layouts
 const OFF={L:[1330,60,452,254],M:[1330,330,452,254],A:[-340,28,300,520]};
 const LAY={mei:{M:[0,0,1280,720],L:[1290,0,1280,720],A:OFF.A},ameera:{L:[0,0,1280,720],M:[-1290,0,1280,720],A:OFF.A},aq:{A:[90,36,312,540],L:[-1300,0,1280,720],M:[-1300,0,1280,720]},
@@ -142,10 +142,10 @@ let ca;{const c=document.createElement('canvas');c.width=1920;c.height=1080;c.st
 let fx2;{const c=document.createElement('canvas');c.width=1280;c.height=720;c.style.cssText='position:absolute;inset:0;z-index:4';ui.after(c);fx2=c.getContext('2d')}
 // every part gets its own ground colour, all taken from batik dyes
 const SEC=[{bg:'#427A9F',panel:'#17405A',ring:'#FFD84D'},{bg:'#EFA92B',panel:'#17405A',ring:'#D3182B'},{bg:'#D94A3D',panel:'#3A1638',ring:'#FFD84D'},{bg:'#3E8456',panel:'#123A34',ring:'#FFD84D'},{bg:'#A23C78',panel:'#3A1638',ring:'#FFD84D'},{bg:'#1F8C94',panel:'#123F52',ring:'#FFD84D'}];
-const secAt=t=>{let i=0;ST.forEach((s,k)=>{if(t>=s.a+.75)i=k+1});return t>=TALK?0:i};let _sec=-1,_cast;
+const secAt=t=>{let i=0;ST.forEach((s,k)=>{if(t>=s.a+.75)i=k+1});return t>=TALK?0:i};let _sec=-1;
 function setSec(i){if(i==_sec)return;_sec=i;const c=SEC[i],r=document.documentElement.style;C.nila=c.bg;TH.panel=c.panel;r.setProperty('--bg',c.bg);r.setProperty('--panel',c.panel);r.setProperty('--sb',c.panel);r.setProperty('--capbg',c.panel);r.setProperty('--ring',c.ring)}
 async function render(t){
- if(!_cast)_cast=loadCast(CUT);await _cast;setSec(secAt(t));ca.clearRect(0,0,1280,720);
+ setSec(secAt(t));ca.clearRect(0,0,1280,720);
  bg.fillStyle=C.nila;bg.fillRect(0,0,1280,720);lattice(bg,.62);border(bg);fx.globalAlpha=1;fx.clearRect(0,0,1280,720);fx2.clearRect(0,0,1280,720);let h='';const st=srcTime(t);let act=null;for(const c of CAPS)if(t>=c.a&&t<c.b)act=SPK[c.ws[0].spk];
  const all=t>at('Terima kasih semua')-.05&&t<TALK;
  for(const p of PAN)if(t>=p.a&&t<p.b){const a=io((t-p.a)/.4)*cl((p.b-t)/.2),r=RG[p.spk];bg.globalAlpha=a;bg.fillStyle=TH.panel;bg.beginPath();bg.roundRect(...r,16);bg.fill();bg.globalAlpha=1;fx.globalAlpha=1;$('#fx').style.opacity=1;h+=`<div style="opacity:${a}">${p.draw(t,a)}</div>`;fx.globalAlpha=1;if(a<1&&t>p.a+.5){fx.save();fx.globalCompositeOperation='destination-in';fx.globalAlpha=a;fx.fillStyle='#000';fx.fillRect(0,0,1280,720);fx.restore()}fx2.canvas.style.opacity=a}
@@ -155,7 +155,7 @@ async function render(t){
   const vis=r[0]<1280&&r[0]+r[2]>0&&t<TALK+.8;e.style.display=vis?'':'none';im.style.objectPosition=id=='A'&&r[2]/r[3]>.8?'50% 42%':id=='A'?'50% 60%':r[2]/r[3]<1.7?'46% 50%':'50% 50%';
   let z=1;if(full){const s=0;z=1.02+.05*io((t-s)/7);}else if(id==main)z=1+.13*pk;else z=1;im.style.transform=`scale(${z})`;im.style.transformOrigin='46% 38%';
   if(vis){const f=FR+id+'/'+String(Math.floor(st*16+.001)).padStart(6,'0')+'.jpg';if(im.dataset.f!=f){im.dataset.f=f;im.src=f;jobs.push(im.decode().catch(()=>console.log('missing '+f)))}}}
- const cv=$('#cv');if(t<CAST+.12){cv.style.display='';coverDraw(t)}else{cv.style.display='none';$('#tv').style.display='none'}castDraw(ca,t);ca.canvas.style.display=t>CAST-.4&&t<HIT+1?'':'none';
+ const cv=$('#cv');if(t<HIT+.95){cv.style.display='';coverDraw(t);openTalk(ca,t)}else{cv.style.display='none';$('#tv').style.display='none'}ca.canvas.style.display=t>HIT-.2&&t<HIT+1?'':'none';
  for(const l of LT)if(t>l.a&&t<l.b)h+=`<div class=abs id=lt style="${l.m?'left:40px;':''}clip-path:inset(0 ${100-100*ez((t-l.a)/.4)*ez((l.b-t)/.25)}% 0 0)"><div style="font:800 32px var(--disp)">${l.n}</div><div style="font:700 20px PJ">${l.r}</div></div>`;
  for(const s of ST)if(t>s.a&&t<s.b+.35){const k=io((t-s.a)/.7),o=1-io((t-s.b+.1)/.4),z0=s.a;fx2.canvas.style.opacity=1;const g=fx2;[[0,K.mari],[.09,K.red],[.18,K.cream]].forEach(([q,f])=>{const r=1500*io((t-s.a-q+.12)/.7);if(r>0&&k<1){g.fillStyle=f;blob(g,640,360,r);g.fill()}});g.save();g.beginPath();const Q=1500*io((t-s.a-.15)/.6);for(let i=0;i<=72;i++){const an=i/72*6.2832,r=Q*(1+.05*Math.sin(an*7+1)+.03*Math.sin(an*13));g[i?'lineTo':'moveTo'](640+r*Math.cos(an),360+r*Math.sin(an))}g.clip();if(o<1){g.beginPath();g.rect(0,0,1280,720*o);g.clip()}
   const SI=ST.indexOf(s)+1,yl=SI==1;g.fillStyle=SEC[SI].bg;rays(g,1010,360,t*.12,SEC[SI].bg,['','#F7C04E','#E5695A','#54996B','#B85690','#36A2A8'][SI]);g.fillStyle=yl?K.red:K.mari;blob(g,1010,360,250*back((t-z0-.4)/.4));g.fill();mic(g,1010,330+(1-back((t-z0-.47)/.4))*600,.86*(1+.04*Math.exp(-5*((t-z0-.47+9*BEAT)%BEAT)/BEAT)),.1);g.globalAlpha=.28;drawMotif(g,'larat',300,610,1.7,cl((t-z0-.2)/1),0,{r:3.1});g.restore();

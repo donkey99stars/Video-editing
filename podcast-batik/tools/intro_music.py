@@ -1,5 +1,5 @@
 """Original intro music, synthesised from scratch (no samples, no licence needed). 112 BPM, D minor pentatonic, upbeat funk kit + gamelan-style bronze plucks.
-usage: intro_music.py out_dir -> intro.wav (TV switch-on, 5 bars, final hit), sting.wav (section card, ~2.2 s), outro.wav (loop for the closing cards)"""
+usage: intro_music.py out_dir -> intro.wav (TV switch-on, 3 bars, final hit), sting.wav (section card, ~2.2 s), outro.wav (loop for the closing cards)"""
 import sys,numpy as np,soundfile as sf
 SR=48000; B=60/112; rng=np.random.default_rng(7); out=sys.argv[1]
 T=lambda d:np.arange(int(d*SR))/SR
@@ -55,18 +55,17 @@ def bar(tr,t0,i,full=1,fill=0,mel=1,vol=1):
 def crash(d=1.8): t=T(d); return filt(rng.normal(size=len(t)),3200)*np.exp(-2.6*t)*.4
 def riser(d): t=T(d); return filt(rng.normal(size=len(t)),1200,9000)*(t/d)**2.4*.35+np.sin(2*np.pi*(180*t+700*t**2/(2*d)))*(t/d)**2*.12
 # ---- intro
-B0=2*B; dur=B0+20*B+2.2; tr=Tr(dur)
+B0=2*B; dur=B0+12*B+2.2; tr=Tr(dur)
 t=T(.03); tr.add(.10,filt(rng.normal(size=len(t)),700,5000)*np.exp(-190*t),1.6)                                   # switch
 t=T(.55); tr.add(.16,np.sin(2*np.pi*(60*t+900*(1-np.exp(-7*t))/7))*np.exp(-3*t)*.30,1,0,.3)                       # tube powering up
 t=T(B0-.22); tr.add(.20,filt(rng.normal(size=len(t)),1500,8000)*.16*np.minimum(1,t/.05)*(1-(t/t[-1])**6)*(1+.5*np.sign(np.sin(2*np.pi*13*t))),1)     # static
 tr.add(B0-.75,riser(.75),1.1)
-for i in range(5): bar(tr,B0+i*4*B,i,full=1,fill=i in(2,4),mel=1)
+for i in range(3): bar(tr,B0+i*4*B,i,full=1,fill=i==2,mel=1)
 tr.add(B0,crash(),.9,0,.3); tr.add(B0,brass((50,57,62,65,69)),1,0,.5)
-tr.add(B0+12*B,crash(),.8,0,.3); tr.add(B0+12*B,brass((50,57,62,65,69)),1,0,.5)
 for k,q in enumerate((14,15.5)): tr.add(B0+12*B-(16-q)*B/4*1.0,brass((48,55,60,64),.18),.8)
-E=B0+20*B; tr.add(E,kick(),1.1); tr.add(E,crash(2),1,0,.4); tr.add(E,brass((50,57,62,65,69,74),1.0),1.25,0,.7); tr.add(E,bass(38,.9),1); 
+E=B0+12*B; tr.add(E,kick(),1.1); tr.add(E,crash(2),1,0,.4); tr.add(E,brass((50,57,62,65,69,74),1.0),1.25,0,.7); tr.add(E,bass(38,.9),1); 
 for k,n in enumerate((74,77,81,86)): tr.add(E+k*.07,bronze(n,1.6),.8,0,.9)
-o=tr.done(); f=int(1.0*SR); o[-f:]*=np.linspace(1,0,f)[:,None]; sf.write(out+"/intro.wav",o,SR); print("intro",dur,"beat start",B0,"cast",B0+12*B,"end hit",E)
+o=tr.done(); f=int(1.0*SR); o[-f:]*=np.linspace(1,0,f)[:,None]; sf.write(out+"/intro.wav",o,SR); print("intro",dur,"beat start",B0,"end hit",E)
 # ---- section sting: pickup fill, hit, short lick
 tr=Tr(2.6); tr.add(0,riser(.42),.9)
 for k,q in enumerate((0,.5,1,1.5)): tr.add(.2+k*B/8,snare(),.3+.1*k,0,.3)

@@ -1,6 +1,6 @@
 // Frontpage intro, cut to audio/intro.wav (112 BPM). t = seconds from the start; about t=6.9 is the finished still.
 const LOGO=['ukm','tekad57','citra','sdg','sdg4'],LH=[70,46,53,47,58];
-const BEAT=60/112,B0=2*BEAT,CAST=B0+12*BEAT,HIT=B0+20*BEAT;                 // TV switches on, beat drops, cast scene, final hit
+const BEAT=60/112,B0=2*BEAT,HIT=B0+12*BEAT;                 // TV switches on, beat drops, final hit
 const K={nav:'#12303F',mari:'#F6B52E',mari2:'#FBC95A',red:'#D3182B',blue:'#1F6E9E',grn:'#2F6B34',mint:'#8FE3CF',pink:'#E8558A',cream:'#FFFDF7'};
 const letters=(w,c)=>`<span class=wd>${[...w].map(x=>`<i class=lt style="color:${c}">${x}</i>`).join('')}</span>`;
 function coverHTML(){return `<div id=tv></div><div id=cv><canvas id=cvc width=1920 height=1080></canvas>
@@ -41,22 +41,9 @@ function coverDraw(t){const g=document.getElementById('cvc').getContext('2d');g.
   const h=no.getContext('2d'),I=h.createImageData(320,180),n=Math.floor(t*25);let sd=n*7919+13;for(let i=0;i<I.data.length;i+=4){sd=(sd*1103515245+12345)&0x7fffffff;const y=(i/4/320|0),l=((sd>>16)&255)*.75+((y+n*9)%60<10?70:0);I.data[i]=l;I.data[i+1]=l*1.04;I.data[i+2]=l*1.12;I.data[i+3]=255}h.putImageData(I,0,0);no.style.opacity=t<B0?1:0;
   const f=cl(1-(t-B0)/.12);no.style.display='';if(t>=B0){no.style.opacity=f;h.fillStyle='#fff';h.fillRect(0,0,320,180)}}
  else{tv.style.display='none';no.style.display='none';cv.style.transform='';cv.style.borderRadius='';cv.style.boxShadow=''}}
-// cast scene, all on one canvas so the talk can be revealed through a hole in it
-const CAS=[['A','Pengacara',['Nur Aina Safia','binti Jelatulah'],K.blue,'#2F86BC'],['L','Pereka batik',['Nur Ameera Nadia','binti Mohd Ali'],K.red,'#E8434F'],['M','Pengguna AI',['Mei Lisya','a/p Malitou'],K.grn,'#458A49']],CIM={};
-const loadCast=dir=>Promise.all(CAS.map(([k])=>{const i=CIM[k]=new Image();i.src=dir+k+'.png';return i.decode()}));
 function blob(g,x,y,r,rev){g.beginPath();for(let i=0;i<=80;i++){const a=(rev?-1:1)*i/80*6.2832,q=r*(1+.06*Math.sin(a*7+1)+.03*Math.sin(a*13));g[i?'lineTo':'moveTo'](x+q*Math.cos(a),y+q*Math.sin(a))}}
-function castDraw(g,t){const c=t-CAST,p=bpm(t),out=(t-HIT)/.75;if(c<-.36||out>1.05)return;g.save();
- const inn=q=>-1700+2500*Math.pow(cl((c+.36-q)/.4),.8);                      // three colour bands sweep across, then the scene
- [[0,K.pink],[.07,K.blue],[.14,K.mari]].forEach(([q,f])=>{const x=inn(q);g.fillStyle=f;g.beginPath();g.moveTo(-600,0);g.lineTo(x+900,0);g.lineTo(x+660,720);g.lineTo(-600,720);g.fill()});
- if(c>.0||inn(.14)>600){g.save();const x=inn(.14);g.beginPath();g.moveTo(-600,0);g.lineTo(x+900,0);g.lineTo(x+660,720);g.lineTo(-600,720);g.clip();rays(g,640,380,t*.12,K.mari,K.mari2);
-  g.font='800 92px BG';g.lineWidth=2.5;g.textBaseline='middle';for(let j=0;j<8;j++){const on=Math.floor((t-CAST)/BEAT)%8==j,dx=((j%2?1:-1)*t*90)%620;g.strokeStyle=K.red;g.fillStyle=K.red;for(let i=-1;i<4;i++){const X=i*620+dx;on?g.fillText('MOTIF SIAPA?',X,48+j*92):g.strokeText('MOTIF SIAPA?',X,48+j*92)}}
-  CAS.forEach(([k,role,nm,f,f2],i)=>{const a=c-i*2*BEAT;if(a<-.05)return;const e=back((a+.05)/.42),X=34+i*410,W=392,Y=52+(1-e)*760,H=616;g.save();g.translate(X+W/2,Y+H/2);g.rotate((1-e)*.12+[-.012,.01,-.008][i]);g.translate(-W/2,-H/2);
-   g.fillStyle=K.nav;g.beginPath();g.roundRect(10,12,W,H,22);g.fill();g.fillStyle=f;g.beginPath();g.roundRect(0,0,W,H,22);g.fill();g.save();g.beginPath();g.roundRect(0,0,W,H,22);g.clip();
-   g.fillStyle=f2;for(let q=0;q<14;q++){const z=t*.25+q*.4488;g.beginPath();g.moveTo(W/2,250);g.lineTo(W/2+700*Math.cos(z),250+700*Math.sin(z));g.lineTo(W/2+700*Math.cos(z+.2244),250+700*Math.sin(z+.2244));g.fill()}g.globalAlpha=1;
-   drawMotif(g,['cengkih','raya','rebung'][i],W-58,74,.42,cl(a/.8),cl((a-.2)/.6));
-   const im=CIM[k];if(im){const s=back((a-.12)/.38),h0=[500,520,455][i]*(1+.012*p),w0=im.width*h0/im.height,bx=[0,0,0][i];g.save();g.translate(W/2+bx,H-96+(1-s)*420);g.rotate(Math.sin(t*3+i)*.012);g.drawImage(im,-w0/2,-h0,w0,h0);g.restore()}
-   g.fillStyle=K.nav;g.fillRect(0,H-150,W,150);g.restore();
-   g.textBaseline='alphabetic';g.textAlign='left';const n=cl((a-.25)/.3);g.save();g.beginPath();g.rect(0,H-190,W*ez(n),200);g.clip();g.fillStyle='#FFD84D';g.font='800 25px PJ';const rw=g.measureText(role).width+34;g.beginPath();g.roundRect(20,H-176,rw,46,10);g.fill();g.fillStyle=K.nav;g.fillText(role,37,H-144);g.fillStyle='#fff';g.font='800 39px BG';g.fillText(nm[0],22,H-80);g.fillText(nm[1],22,H-34);g.restore();g.restore()});
-  g.restore()}
- if(out>-.12){[[-.12,K.red],[-.05,K.blue],[.02,K.cream]].forEach(([q,f])=>{const r=1150*io(out-q);if(r>0){g.fillStyle=f;blob(g,640,340,r);g.fill()}});const r=1250*io(out-.12);if(r>0){g.globalCompositeOperation='destination-out';blob(g,640,340,r);g.fill()}}
- g.restore()}
+// on the final hit the frontpage opens like a dyed flower: colour rings on canvas g, a hole cut through #cv
+function openTalk(g,t){const o=(t-HIT)/.75,cv=document.getElementById('cv');if(o<-.12){cv.style.clipPath='';return}
+ [[-.12,K.pink],[-.06,K.red],[0,K.blue],[.06,K.cream]].forEach(([q,f])=>{const r=1150*io(o-q);if(r>0){g.fillStyle=f;blob(g,640,340,r);g.fill()}});
+ const r=1250*io(o-.16);if(r>0){g.globalCompositeOperation='destination-out';blob(g,640,340,r);g.fill();g.globalCompositeOperation='source-over';
+  let d='M0 0H1280V720H0Z';for(let i=0;i<=80;i++){const a=i/80*6.2832,q=r*(1+.06*Math.sin(a*7+1)+.03*Math.sin(a*13));d+=(i?'L':'M')+(640+q*Math.cos(a)).toFixed(1)+' '+(340+q*Math.sin(a)).toFixed(1)}cv.style.clipPath=`path(evenodd,"${d}Z")`}else cv.style.clipPath=''}

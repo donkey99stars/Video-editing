@@ -16,7 +16,7 @@ def put(f,at,gain,fo=None):
     y=load(R/f"audio/{f}.wav")
     if fo: q=np.arange(len(y))/SR; y*=np.clip((fo[1]-q)/(fo[1]-fo[0]),0,1)[:,None]
     i=int(at*SR); y=y[:N-i]; mix[i:i+len(y)]+=y*gain
-put("intro",0,.80,(12.3,13.6))
+put("intro",0,.80,(8.0,9.3))
 for a,b in D["ST"]: put("sting",a,.5,(1.7,2.6))
 put("outro",D["TALK"]+.15,.36,(11.5,14.7))
 E={p["label"]:p for p in json.load(open(R/"plan/edl_final.json"))}

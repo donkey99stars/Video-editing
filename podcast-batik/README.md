@@ -4,7 +4,8 @@
 - `plan/` perbandingan skrip, hook, blueprint, senarai potongan (`edl_*.json`)
 - `graphics/` tema, motif dan frontpage (`cover.html`), komposisi pratonton (`preview.html`)
 - `audio/` senarai SFX pratonton
-- `previews/` pratonton (video tidak dimasukkan ke git), `exports/` kosong sehingga diluluskan
+- `previews/` pratonton, `exports/` video akhir (video tidak dimasukkan ke git) dan sari kata .srt
+- Video akhir: `graphics/final.html` > `tools/render_all.sh`, audio: `tools/mix_final.py`
 - `tools/` urutan: `asr_*.py` > `align.py` > `edl.py` > `cutaudio.py` > `render.js` + `mix.py`
 
 Rakaman asal tidak disimpan di sini dan tidak pernah diubah. `graphics/data.js` dijana: `FR` (folder bingkai 16 fps bagi L/M/A), `EDL_PV` dan `EDL_BA`.

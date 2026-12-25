@@ -1,0 +1,3 @@
+// writes captions of graphics/final.html as .srt : srt.js out.srt
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');(async()=>{const b=await chromium.launch(),p=await b.newPage();await p.goto('file://'+path.resolve(__dirname,'../graphics/final.html'));const c=await p.evaluate(()=>CAPS.map(c=>[c.a,c.b,c.ws.map(w=>w.w).join(' ')]));await b.close();
+const f=t=>{t=Math.max(0,Math.round(t*1000));const z=(n,l=2)=>String(n).padStart(l,'0');return`${z(t/3600000|0)}:${z((t/60000|0)%60)}:${z((t/1000|0)%60)},${z(t%1000,3)}`};fs.writeFileSync(process.argv[2],c.map((x,i)=>`${i+1}\n${f(x[0])} --> ${f(x[1])}\n${x[2]}\n`).join('\n'))})()

@@ -75,3 +75,12 @@ hook=[("hook_mei",sel(F("Manakala"),"AI")+sel(F("Sama seperti"),None,"seni"),dic
 P,t=prog("preview",hook)
 for p in P: print(p["label"],p["start"],p["end"],[(c["s"],c["e"]) for c in p["clips"]])
 P2,t2=prog("beforeafter",[("after",sel(F("Okey, yang"))+sel(F("yang mana"))+sel(F("Kalau keaslian")),{})]); print("after",t2,[(c["s"],c["e"]) for c in P2[0]["clips"]])
+# ---- final programme: hook, cover, five parts, outro
+def rng(a,b): return [w for i in range(F(a),F(b)+1) for w in sel(i)]
+final=[(l,w,dict(k)) for l,w,k in [("hook_mei",hook[0][1],dict(keep=.22)),("hook_ameera",hook[1][1],dict(keep=.25)),("hook_aina",hook[2][1],dict(keep=.25,lead=.15)),
+ ("b0",rng("Assalam","Jadi, jom"),dict(lead=7.0)),("b1",rng("Untuk permulaan","Jadi hari ni"),dict(lead=2.4)),("b2",rng("(um) Baiklah","Jadi proses"),dict(lead=2.4)),
+ ("b3",rng("(um) Jadi sekarang","Jadi karya"),dict(lead=2.4)),("b4",rng("Jadi mari","Namun, komuniti"),dict(lead=2.4)),("b5",rng("Baik, jadi kita","Yang pasti"),dict(lead=2.4)),("b6",rng("Jadi terima","Terima kasih semua"),dict(lead=.35))]]
+P3,t3=prog("final",final)
+c=P3[-1]["clips"][-1]; d=660.95-c["e"]; c["e"]=660.95; P3[-1]["end"]=round(P3[-1]["end"]+d,3)   # keep the panel's reply
+json.dump(P3,open(R/"plan/edl_final.json","w"),ensure_ascii=False,indent=0)
+print("FINAL",[(p["label"],round(p["start"],1),round(p["end"],1),len(p["clips"])) for p in P3])

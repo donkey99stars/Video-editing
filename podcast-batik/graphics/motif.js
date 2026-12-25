@@ -1,5 +1,12 @@
 // Batik motifs drawn the way canting works: wax line first, dye after, and pixels when AI takes over.
-const C={nila:'#17164A',nila2:'#23216B',lilin:'#FFF7E6',kunyit:'#FFB52E',mengkudu:'#E23B6D',daun:'#17A398',langit:'#6FA8FF'};
+const THEMES={ // bg, ink = wax line + text on bg, acc = highlight, onacc = text on highlight, sting = section card
+ nila:{bg:'#17164A',ink:'#FFF7E6',acc:'#FFB52E',onacc:'#17164A',mid:'#23216B',f1:'#E23B6D',f1b:'#F0567F',f2:'#17A398',f2b:'#1FBBAE',f3:'#FFB52E',f4:'#6FA8FF',t1:'#3A2FA0',t2:'#7A2E8E',lab:'#B0214F',sting:'#E23B6D',stl:'#FFE3A8'},
+ soga:{bg:'#35170E',ink:'#FBEBCB',acc:'#E9AE45',onacc:'#35170E',mid:'#5A2A17',f1:'#B4441F',f1b:'#CB5B2B',f2:'#5E7340',f2b:'#738A4E',f3:'#E9AE45',f4:'#C98B4B',t1:'#7A3B1D',t2:'#8A2F1B',lab:'#963517',sting:'#A23A1A',stl:'#FBD48A',disp:'FR',h1:'100px',gap:158},
+ cerah:{bg:'#FFF8EA',ink:'#1E2A78',acc:'#D93A2B',onacc:'#FFF8EA',mid:'#FFE9BF',f1:'#F2604D',f1b:'#FF8069',f2:'#1BA39C',f2b:'#3DBDB4',f3:'#FFC43D',f4:'#7DB4F0',t1:'#FFD879',t2:'#BFE3DF',lab:'#FFC43D',sting:'#FFC43D',stl:'#B52A1E',edge:'#1E2A78'},
+ pantai:{bg:'#05474C',ink:'#FFF9EC',acc:'#FFD34E',onacc:'#05474C',mid:'#0B6066',f1:'#FF7A3D',f1b:'#FF965F',f2:'#F2709C',f2b:'#F78DB1',f3:'#FFD34E',f4:'#7FE0D3',t1:'#0E8088',t2:'#B8456F',lab:'#B8431A',sting:'#E8602A',stl:'#FFF0BD'}};
+const TN=new URLSearchParams(location.search).get('theme')||'nila',TH=THEMES[TN];
+const C={nila:TH.bg,nila2:TH.mid,lilin:TH.ink,kunyit:TH.f3,mengkudu:TH.f1,mengkudu2:TH.f1b,daun:TH.f2,daun2:TH.f2b,langit:TH.f4};
+for(const k in TH)document.documentElement.style.setProperty('--'+k,TH[k]);document.documentElement.style.setProperty('--disp',TH.disp||'BG');document.documentElement.style.setProperty('--edge',TH.edge||'transparent');
 const NS='http://www.w3.org/2000/svg',_m=document.createElementNS(NS,'path');
 const P=(d,fill,delay=0,dur=1,w=3)=>{_m.setAttribute('d',d);return{d,p:new Path2D(d),len:_m.getTotalLength(),fill,delay,dur,w}};
 const rot=(d,a)=>{ // rotate absolute-coordinate path about 0,0
@@ -8,13 +15,13 @@ const circ=(x,y,r)=>`M${x-r},${y} A${r},${r} 0 1 1 ${x+r},${y} A${r},${r} 0 1 1 
 const MOTIF={};
 {const L=[];const pet='M0,0 C-22,-20 -60,-52 -50,-92 C-44,-112 -26,-104 -16,-114 C-6,-122 8,-110 20,-112 C36,-114 50,-100 50,-84 C54,-50 20,-22 0,0 Z';
  const vs=['M0,-14 C-4,-44 -6,-70 -8,-94','M0,-14 C-12,-40 -26,-62 -34,-80','M0,-14 C10,-40 22,-62 32,-82'];
- for(let k=0;k<5;k++){const a=k*Math.PI*2/5;L.push(P(rot(pet,a),k%2?C.mengkudu:'#F0567F',k*.1,.45,3.4))}
+ for(let k=0;k<5;k++){const a=k*Math.PI*2/5;L.push(P(rot(pet,a),k%2?C.mengkudu:C.mengkudu2,k*.1,.45,3.4))}
  for(let k=0;k<5;k++)vs.forEach((v,j)=>L.push(P(rot(v,k*Math.PI*2/5),null,.4+k*.05+j*.02,.3,2)));
  L.push(P(circ(0,0,13),C.nila2,.55,.2,3));L.push(P('M0,0 C18,-14 38,-26 66,-34',null,.6,.25,5));
  [[70,-36],[62,-42],[60,-27],[50,-36],[72,-26],[48,-22]].forEach(([x,y],i)=>L.push(P(circ(x,y,4),C.kunyit,.7+i*.03,.12,2)));
  MOTIF.raya=L;}
 {const L=[];const pet='M0,-10 C-34,-28 -38,-70 0,-100 C38,-70 34,-28 0,-10 Z',inn='M0,-24 C-14,-38 -16,-58 0,-74 C16,-58 14,-38 0,-24 Z',st='M0,-14 C0,-40 0,-60 0,-72';
- for(let k=0;k<4;k++)L.push(P(rot(pet,k*Math.PI/2),k%2?C.daun:'#1FBBAE',k*.12,.4,3.4));
+ for(let k=0;k<4;k++)L.push(P(rot(pet,k*Math.PI/2),k%2?C.daun:C.daun2,k*.12,.4,3.4));
  for(let k=0;k<4;k++)L.push(P(rot(inn,k*Math.PI/2),C.kunyit,.4+k*.05,.25,2.2));
  for(let k=0;k<4;k++){const a=Math.PI/4+k*Math.PI/2;L.push(P(rot(st,a),null,.5+k*.04,.2,3));L.push(P(circ(80*Math.sin(a),-80*Math.cos(a),8),C.mengkudu,.62+k*.04,.15,2.5))}
  L.push(P(circ(0,0,14),C.mengkudu,.7,.2,3));MOTIF.cengkih=L;}

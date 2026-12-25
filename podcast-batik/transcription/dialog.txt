@@ -1,0 +1,93 @@
+# SPEAKER|teks sebenar|nota suntingan   ( (um) = filler, [?] = kurang pasti )
+AINA|Assalamualaikum dan salam sejahtera kepada semua pendengar.|
+AINA|Selamat datang ke podcast Motif Siapa?|Paparkan tajuk
+AINA|Satu inisiatif kursus LMCR 1211- 1212 Seni Siber, Universiti Kebangsaan Malaysia.|Tersilap sebut kod ("1211"), kemudian dibetulkan: potong yang silap
+AINA|Saya Aina, pengacara anda untuk episod hari ini.|Lower-third Aina
+AINA|Hari ini kita akan bincangkan satu isu yang dekat dengan identiti kita sebagai rakyat Malaysia, iaitu batik,|
+AINA|dan macam mana kecerdasan buatan atau AI mula ubah cara batik direka dan dipasarkan.|
+AINA|Soalan besar kita, kalau motif batik dijana oleh AI, siapa sebenarnya pemiliknya?|HOOK. Jangan potong
+AINA|Bersama saya hari ini adalah (um) terdapat dua panel.|Buang "um"
+AINA|Yang pertama ialah Ameera, yang akan bawa pandangan seorang pereka dan usahawan batik muda.|Lower-third Ameera
+AMEERA|Terima kasih, Aina. Gembira dapat bersama dalam podcast kali ini.|
+AINA|Baik, dan yang kedua, Mei, yang akan kongsi pandangan dari sudut pengguna teknologi AI.|Lower-third Mei
+MEI|Hai semua, terima kasih kerana menjemput saya.|
+AINA|Baiklah, podcast ini dihasilkan di bawah bimbingan pensyarah kami iaitu Dr. Afifuddin.|Kad nama penuh pensyarah
+AINA|Jadi, jom kita mulakan.|Stinger ke Bahagian 2
+AINA|Untuk permulaan, saya nak kongsi sedikit latar belakang (um) tentang batik ni.|Buang "um"
+AINA|Jadi pada 21 Julai 2026, Kementerian Perdagangan Dalam Negeri dan Kos Sara Hidup, atau kita boleh panggil KPDN,|
+AINA|melalui Perbadanan Harta Intelek Malaysia atau MyIPO, telah lancarkan program IP Accelerator, atau kita boleh panggil sebagai IPX,|
+AINA|yang bertajuk Evolusi Batik, iaitu Memelihara Tradisi, Memperkasa Nilai.|
+AINA|Program ini menghimpunkan lebih 500 peserta, termasuklah pengusaha batik, artisan, pereka fesyen, mahasiswa dan wakil agensi kerajaan.|Angka: 500+
+AINA|Jadi seramai 100 pengusaha batik muda juga dipilih menyertai Klinik Pengurusan Harta Intelek, hasil kerjasama MyIPO dengan Pertubuhan Harta Intelek Sedunia, iaitu WIPO.|Angka: 100
+AINA|Yang menariknya, program ni galakkan penggunaan teknologi digital termasuk AI untuk reka bentuk dan pemasaran, tapi tanpa jejaskan keaslian batik Malaysia.|
+MEI|Oh, maksudnya kerajaan sendiri ni memang terbuka dengan penggunaan AI dalam industri batik, ya?|Reaksi semula jadi, kekalkan
+AINA|Betul, tapi kat situlah timbulnya persoalan.|
+AINA|Bila AI dah terlibat dalam hasilkan motif, garis antara pencipta, alat dan warisan jadi kabur.|HOOK sokongan
+AINA|Jadi hari ni kita tengok isu ni dari tiga sudut, iaitu dari pandangan pereka, pengguna AI dan juga komuniti warisan.|Tiga ikon
+AINA|(um) Baiklah, jadi Ameera, saya mulakan dengan awak.|Buang "um" dan jeda 1.1 s
+AINA|Sebagai pereka batik muda, apa pandangan awak tentang penggunaan AI dalam kerja reka bentuk?|
+AMEERA|Okey, secara jujurnya, saya nampak aplikasi AI sebagai satu peluang yang sangat besar.|
+AMEERA|Kalau kita tengok dulu, (um) untuk nak hasilkan satu siri motif baru, boleh ambil masa berminggu-minggu.|Buang "um". Kontras DULU
+AMEERA|Tapi sekarang dengan aplikasi AI generatif ni, dia boleh beri kita berpuluh-puluh idea dalam hanya masa beberapa minit.|HOOK sokongan. Kontras SEKARANG
+AMEERA|Dan saya boleh pilih, (um) untuk nak ubah suai dan gabungkan sentuhan saya sendiri.|Buang "um"
+AMEERA|Dari segi pemasaran pula, AI memang sangat-sangat membantu kami dalam nak membuat kandungan promosi dan untuk mencapai pasaran luar negara dengan lebih mudah.|
+AMEERA|Tetapi masalahnya kat sini timbul apabila saya nak lindungi reka bentuk tu.|Titik pusing
+AMEERA|Kalau sebahagian motif dijana AI, adakah saya masih dikira sebagai pencipta?|HOOK
+AMEERA|Dan kalau orang lain guna AI yang sama dan dapat hasil yang hampir serupa, jadi siapa yang ada hak terhadap reka bentuk tersebut?|HOOK
+AINA|Hmm, soalan yang sangat penting. Jadi Mei, dari sudut pengguna AI, macam mana awak lihat perkara ni?|
+MEI|Okey, so pada pandangan saya sebagai pengguna AI, penggunaan kecerdasan buatan AI dalam kerja reka bentuk merupakan satu perkembangan yang sangat positif|Tambahan, tiada dalam skrip
+MEI|dan juga banyak membantu terutamanya dari segi menjana idea dan juga menjimatkan masa dalam proses penghasilan sesuatu reka bentuk.|Tambahan
+MEI|Namun bagi saya, kreativiti sebenarnya bermula daripada individu yang memberikan arahan ataupun prompt kepada AI.|
+MEI|Contohnya, apabila kita menentukan motif, warna dan gaya reka bentuk yang diinginkan, idea tersebut datang daripada kita.|
+MEI|Manakala AI hanya bertindak sebagai alat untuk merealisasikannya.|
+MEI|Sama seperti berus atau canting dalam seni, AI membantu menghasilkan karya, tetapi kreativiti tetap datang daripada manusia.|Petikan kuat: canting vs AI
+MEI|Oleh itu, pengguna AI juga perlu bijak menilai hasil yang dijana, kerana tak semua cadangan AI tepat ataupun sesuai.|Tambahan
+MEI|Jadi aspek keaslian idea dan juga etika penggunaan AI juga perlu diberikan perhatian.|Tambahan
+AMEERA|Tapi Mei, setahu saya berus dan canting tak buat keputusan sendiri.|HOOK: sanggahan. Jangan rapatkan terlalu ketat
+AMEERA|AI yang tentukan bentuk akhir garisan dan susunan motif.|
+AMEERA|Usaha kita sebagai pengguna juga mungkin cuma (um) beberapa saat untuk menaip.|Buang "um"
+MEI|Saya setuju dengan perkara tersebut.|
+MEI|Pada saya, terdapat perbezaan antara individu yang hanya memberikan arahan ringkas kepada AI dengan individu yang benar-benar mengolah hasil AI berulang kali sehingga menghasilkan sebuah karya yang lengkap.|
+MEI|Jadi proses kreativiti bukan sekadar memberikan arahan, tetapi juga melibatkan usaha, idea dan juga pertimbangan manusia untuk mendapatkan hasil yang terbaik.|Ayat kedua ialah tambahan
+AINA|(um) Jadi sekarang saya nak bawa satu lagi suara yang selalu dilupakan, iaitu komuniti warisan.|Buang "um" dan jeda 1.7 s. Stinger ringan
+AINA|Motif batik macam pucuk rebung, awan larat dan bunga cengkih bukan dicipta oleh seorang individu.|Tiga motif dilukis
+AINA|Motif-motif ni diwarisi oleh turun-temurun oleh komuniti tukang batik.|
+AINA|Persoalannya, AI belajar daripada mana?|HOOK
+AINA|Daripada ribuan imej batik yang ada di internet, termasuk karya tukang-tukang tempatan, mungkin tanpa izin dan tanpa sebarang pengiktirafan.|HOOK sokongan
+AMEERA|Saya setuju tu. Kalau AI hasilkan motif berasaskan warisan kita, kemudian pihak luar pula daftar dan jual sebagai reka bentuk mereka, dan komuniti asal langsung tak dapat apa-apa.|HOOK
+MEI|Hmm, saya juga setuju. Pada saya, isu sebenar bukan sekadar penggunaan AI, tapi juga dari mana AI memperoleh data untuk menghasilkan sesuatu karya dan siapa yang mendapat keuntungan daripadanya.|
+MEI|Jadi karya asal komuniti perlulah juga dihargai dan penghasilan juga perlulah diberikan pengiktirafan, bukannya hanya sebagai sumber rujukan tanpa penghargaan.|Tambahan
+AINA|Jadi mari kita bawa perbincangan ni lebih dekat dengan Malaysia.|Jeda 2.3 s sebelum ini: potong. Stinger
+AINA|Kenapa isu ni penting untuk negara kita secara khusus?|
+AMEERA|Okey, yang pertama sekali, batik, kita kena tahu, batik adalah identiti negara kita,|Label 1/3
+AMEERA|yang mana ianya dipakai di majlis- (er) di majlis rasmi, di pejabat kerajaan, malah menjadi simbol Malaysia di mata dunia.|Ulangan "di majlis": buang yang pertama
+AMEERA|Kalau keaslian batik terhakis kerana (um) lambakan motif AI yang tak- yang tidak berakar pada tradisi, dekat sini kita boleh hilang sesuatu yang sangat bernilai.|Ulangan "yang tak": buang
+MEI|Yang kedua, pada pandangan saya, perkara ini sangat penting terutamanya bagi usahawan batik kecil yang mungkin kurang memahami cara melindungi hasil reka bentuk mereka.|Label 2/3
+MEI|Tanpa perlindungan harta intelek, karya mereka mudah ditiru oleh pihak lain, termasuk penggunaan AI.|
+MEI|Jadi inisiatif seperti Klinik Harta Intelek MyIPO sangat membantu dalam memberikan pendedahan dan juga kesedaran tentang cara melindungi hak serta hasil karya mereka.|
+AINA|Dan ketiga, dari sudut undang-undang. Undang-undang harta intelek kita, macam di kebanyakan negara, dibina dengan andaian bahawa pencipta ialah manusia.|Label 3/3
+AINA|Bila AI terlibat, persoalan pemilikan dan tanggungjawab jadi tak jelas. Ini cabaran yang perlu ditangani oleh pembuat dasar.|
+AMEERA|Tapi (um) saya rasa ini juga satu peluang yang besar untuk kita.|Buang "um"
+AMEERA|Kalau kita jelas tentang peraturan di mana, jadi AI boleh bantu memperkenalkan batik Malaysia ke pasaran antarabangsa tanpa mengorbankan keasliannya.|"di mana, jadi" janggal tetapi bersambung: kekalkan
+MEI|Saya setuju, dan AI juga boleh dimanfaatkan untuk memelihara warisan budaya, contohnya dengan mendokumentasikan motif batik tradisional dalam bentuk digital supaya dapat disimpan dan juga diwarisi oleh generasi akan datang.|
+MEI|Namun, komuniti asal juga perlulah dilibatkan dalam proses tersebut dan diberikan pengiktirafan sewajarnya.|
+AINA|Baik, jadi kita pun dah sampai di penghujung perbincangan. Jadi saya nak minta setiap panel bagi satu cadangan.|Stinger. Jeda 1.7 s sebelum ini: potong
+AINA|So Ameera, boleh bagi cadangan?|
+AMEERA|Cadangan saya agak ringkas tapi inilah, untuk pereka-pereka muda pada hari ini.|
+AMEERA|Saya nak minta untuk mereka daftarkan reka bentuk mereka dan simpan rekod proses kreatif,|
+AMEERA|termasuk bahagian mana yang dibantu oleh AI dan bahagian mana yang (aa) dibuat oleh hasil air tangan sendiri.|"air tangan", BUKAN "AI tangan"
+AMEERA|Di mana rekod-rekod ni sangat penting kalau timbul pertikaian pemilikan di masa akan datang.|
+AINA|(um) Baik, (um) Mei pula, apa cadangan Mei?|Buang "um"
+MEI|(um) Pada pandangan saya pula sebagai pengguna AI, kita kenalah ada sikap jujur dan juga bertanggungjawab.|Buang "um"
+MEI|Contohnya kita perlulah nyatakan dengan jelas kalau ada sesuatu reka bentuk dihasilkan dengan bantuan AI.|
+MEI|Selain itu, kita juga kenalah hormat hasil karya orang lain dengan tak gunakan AI untuk meniru motif ataupun reka bentuk khusus milik tukang batik dan juga jenama tertentu tanpa kebenaran,|
+MEI|sebab ini sangatlah penting bagi menjaga keaslian karya dan juga menghargai kreativiti penghasil orang asal.|[?] "penghasil orang asal" atau "penghasil yang asal": perlu pengesahan
+AINA|Dan cadangan saya bagi pihak komuniti warisan, pembuat dasar perlu libatkan komuniti tukang batik dalam rangka garis panduan penggunaan AI, supaya motif tradisional dilindungi dan komuniti asal dapat pengiktirafan yang sewajarnya.|
+AINA|Sebagai rumusan, AI sebenarnya bukan musuh kepada batik.|HOOK/petikan
+AINA|Dia boleh jadi alat yang percepatkan reka bentuk dan buka pasaran baru.|
+AINA|Tapi persoalan siapa pemilik motif yang dijana AI masih belum ada jawapan mudah.|
+AINA|Yang pasti, keseimbangan antara inovasi, hak pencipta dan penghormatan terhadap warisan mesti dijaga.|Petikan penutup
+AINA|Jadi terima kasih kepada Ameera dan Mei atas perkongsian yang bernas, dan terima kasih kepada semua pendengar.|
+AINA|Senarai rujukan dan alat AI yang digunakan dalam penghasilan podcast ini dipaparkan di skrin.|Kad rujukan mesti muncul di sini
+AINA|Jadi jumpa lagi dalam episod akan datang. Assalamualaikum dan salam sejahtera.|
+SEMUA|Terima kasih semua.|Potong selepas ini

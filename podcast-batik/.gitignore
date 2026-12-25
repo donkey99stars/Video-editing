@@ -1,0 +1,3 @@
+previews/*.mp4
+exports/*
+!exports/.gitkeep

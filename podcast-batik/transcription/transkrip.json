@@ -1,0 +1,7735 @@
+[
+{
+"spk": "AINA",
+"text": "Assalamualaikum dan salam sejahtera kepada semua pendengar.",
+"note": "",
+"words": [
+{
+"w": "Assalamualaikum",
+"s": 11.06,
+"e": 11.79
+},
+{
+"w": "dan",
+"s": 11.8,
+"e": 11.99
+},
+{
+"w": "salam",
+"s": 12.0,
+"e": 12.22
+},
+{
+"w": "sejahtera",
+"s": 12.22,
+"e": 12.71
+},
+{
+"w": "kepada",
+"s": 12.76,
+"e": 13.11
+},
+{
+"w": "semua",
+"s": 13.16,
+"e": 13.44
+},
+{
+"w": "pendengar.",
+"s": 13.44,
+"e": 13.87
+}
+],
+"s": 11.06,
+"e": 13.87
+},
+{
+"spk": "AINA",
+"text": "Selamat datang ke podcast Motif Siapa?",
+"note": "Paparkan tajuk",
+"words": [
+{
+"w": "Selamat",
+"s": 13.98,
+"e": 14.34
+},
+{
+"w": "datang",
+"s": 14.34,
+"e": 14.71
+},
+{
+"w": "ke",
+"s": 14.74,
+"e": 14.86
+},
+{
+"w": "podcast",
+"s": 14.86,
+"e": 15.35
+},
+{
+"w": "Motif",
+"s": 15.68,
+"e": 16.06
+},
+{
+"w": "Siapa?",
+"s": 16.06,
+"e": 16.43
+}
+],
+"s": 13.98,
+"e": 16.43
+},
+{
+"spk": "AINA",
+"text": "Satu inisiatif kursus LMCR 1211- 1212 Seni Siber, Universiti Kebangsaan Malaysia.",
+"note": "Tersilap sebut kod (\"1211\"), kemudian dibetulkan: potong yang silap",
+"words": [
+{
+"w": "Satu",
+"s": 16.82,
+"e": 17.13
+},
+{
+"w": "inisiatif",
+"s": 17.18,
+"e": 17.67
+},
+{
+"w": "kursus",
+"s": 17.68,
+"e": 18.11
+},
+{
+"w": "LMCR",
+"s": 18.28,
+"e": 18.96
+},
+{
+"w": "1211-",
+"s": 19.05,
+"e": 20.33
+},
+{
+"w": "1212",
+"s": 20.56,
+"e": 21.62
+},
+{
+"w": "Seni",
+"s": 21.92,
+"e": 22.17
+},
+{
+"w": "Siber,",
+"s": 22.18,
+"e": 22.55
+},
+{
+"w": "Universiti",
+"s": 22.78,
+"e": 23.37
+},
+{
+"w": "Kebangsaan",
+"s": 23.4,
+"e": 23.88
+},
+{
+"w": "Malaysia.",
+"s": 23.88,
+"e": 24.23
+}
+],
+"s": 16.82,
+"e": 24.23
+},
+{
+"spk": "AINA",
+"text": "Saya Aina, pengacara anda untuk episod hari ini.",
+"note": "Lower-third Aina",
+"words": [
+{
+"w": "Saya",
+"s": 24.44,
+"e": 24.75
+},
+{
+"w": "Aina,",
+"s": 24.82,
+"e": 25.15
+},
+{
+"w": "pengacara",
+"s": 25.4,
+"e": 25.87
+},
+{
+"w": "anda",
+"s": 25.88,
+"e": 26.17
+},
+{
+"w": "untuk",
+"s": 26.28,
+"e": 26.57
+},
+{
+"w": "episod",
+"s": 26.58,
+"e": 26.92
+},
+{
+"w": "hari",
+"s": 26.92,
+"e": 27.15
+},
+{
+"w": "ini.",
+"s": 27.16,
+"e": 27.35
+}
+],
+"s": 24.44,
+"e": 27.35
+},
+{
+"spk": "AINA",
+"text": "Hari ini kita akan bincangkan satu isu yang dekat dengan identiti kita sebagai rakyat Malaysia, iaitu batik,",
+"note": "",
+"words": [
+{
+"w": "Hari",
+"s": 27.72,
+"e": 27.95
+},
+{
+"w": "ini",
+"s": 27.96,
+"e": 28.17
+},
+{
+"w": "kita",
+"s": 28.2,
+"e": 28.42
+},
+{
+"w": "akan",
+"s": 28.42,
+"e": 28.58
+},
+{
+"w": "bincangkan",
+"s": 28.58,
+"e": 29.01
+},
+{
+"w": "satu",
+"s": 29.04,
+"e": 29.41
+},
+{
+"w": "isu",
+"s": 29.54,
+"e": 29.87
+},
+{
+"w": "yang",
+"s": 30.1,
+"e": 30.27
+},
+{
+"w": "dekat",
+"s": 30.28,
+"e": 30.74
+},
+{
+"w": "dengan",
+"s": 30.74,
+"e": 31.08
+},
+{
+"w": "identiti",
+"s": 31.08,
+"e": 31.41
+},
+{
+"w": "kita",
+"s": 31.42,
+"e": 31.69
+},
+{
+"w": "sebagai",
+"s": 31.8,
+"e": 32.17
+},
+{
+"w": "rakyat",
+"s": 32.2,
+"e": 32.42
+},
+{
+"w": "Malaysia,",
+"s": 32.42,
+"e": 32.77
+},
+{
+"w": "iaitu",
+"s": 32.92,
+"e": 33.29
+},
+{
+"w": "batik,",
+"s": 33.58,
+"e": 33.97
+}
+],
+"s": 27.72,
+"e": 33.97
+},
+{
+"spk": "AINA",
+"text": "dan macam mana kecerdasan buatan atau AI mula ubah cara batik direka dan dipasarkan.",
+"note": "",
+"words": [
+{
+"w": "dan",
+"s": 34.34,
+"e": 34.65
+},
+{
+"w": "macam",
+"s": 34.74,
+"e": 35.12
+},
+{
+"w": "mana",
+"s": 35.12,
+"e": 35.43
+},
+{
+"w": "kecerdasan",
+"s": 35.44,
+"e": 36.15
+},
+{
+"w": "buatan",
+"s": 36.16,
+"e": 36.57
+},
+{
+"w": "atau",
+"s": 36.6,
+"e": 36.81
+},
+{
+"w": "AI",
+"s": 36.84,
+"e": 37.19
+},
+{
+"w": "mula",
+"s": 37.46,
+"e": 37.79
+},
+{
+"w": "ubah",
+"s": 37.9,
+"e": 38.29
+},
+{
+"w": "cara",
+"s": 38.38,
+"e": 38.65
+},
+{
+"w": "batik",
+"s": 38.68,
+"e": 38.93
+},
+{
+"w": "direka",
+"s": 39.02,
+"e": 39.49
+},
+{
+"w": "dan",
+"s": 39.76,
+"e": 39.93
+},
+{
+"w": "dipasarkan.",
+"s": 40.5,
+"e": 41.31
+}
+],
+"s": 34.34,
+"e": 41.31
+},
+{
+"spk": "AINA",
+"text": "Soalan besar kita, kalau motif batik dijana oleh AI, siapa sebenarnya pemiliknya?",
+"note": "HOOK. Jangan potong",
+"words": [
+{
+"w": "Soalan",
+"s": 41.7,
+"e": 42.08
+},
+{
+"w": "besar",
+"s": 42.08,
+"e": 42.33
+},
+{
+"w": "kita,",
+"s": 42.36,
+"e": 42.63
+},
+{
+"w": "kalau",
+"s": 42.94,
+"e": 43.41
+},
+{
+"w": "motif",
+"s": 43.44,
+"e": 43.75
+},
+{
+"w": "batik",
+"s": 43.78,
+"e": 44.17
+},
+{
+"w": "dijana",
+"s": 44.18,
+"e": 44.67
+},
+{
+"w": "oleh",
+"s": 44.76,
+"e": 45.05
+},
+{
+"w": "AI,",
+"s": 45.14,
+"e": 45.73
+},
+{
+"w": "siapa",
+"s": 46.06,
+"e": 46.43
+},
+{
+"w": "sebenarnya",
+"s": 46.44,
+"e": 47.01
+},
+{
+"w": "pemiliknya?",
+"s": 47.08,
+"e": 47.61
+}
+],
+"s": 41.7,
+"e": 47.61
+},
+{
+"spk": "AINA",
+"text": "Bersama saya hari ini adalah (um) terdapat dua panel.",
+"note": "Buang \"um\"",
+"words": [
+{
+"w": "Bersama",
+"s": 48.08,
+"e": 48.47
+},
+{
+"w": "saya",
+"s": 48.48,
+"e": 48.77
+},
+{
+"w": "hari",
+"s": 48.82,
+"e": 49.0
+},
+{
+"w": "ini",
+"s": 49.0,
+"e": 49.19
+},
+{
+"w": "adalah",
+"s": 49.34,
+"e": 49.79
+},
+{
+"w": "(um)",
+"s": 50.36,
+"e": 50.61
+},
+{
+"w": "terdapat",
+"s": 50.64,
+"e": 50.98
+},
+{
+"w": "dua",
+"s": 50.98,
+"e": 51.14
+},
+{
+"w": "panel.",
+"s": 51.14,
+"e": 51.29
+}
+],
+"s": 48.08,
+"e": 51.29
+},
+{
+"spk": "AINA",
+"text": "Yang pertama ialah Ameera, yang akan bawa pandangan seorang pereka dan usahawan batik muda.",
+"note": "Lower-third Ameera",
+"words": [
+{
+"w": "Yang",
+"s": 51.74,
+"e": 51.86
+},
+{
+"w": "pertama",
+"s": 51.86,
+"e": 52.27
+},
+{
+"w": "ialah",
+"s": 52.3,
+"e": 52.52
+},
+{
+"w": "Ameera,",
+"s": 52.52,
+"e": 52.91
+},
+{
+"w": "yang",
+"s": 53.36,
+"e": 53.53
+},
+{
+"w": "akan",
+"s": 53.54,
+"e": 53.79
+},
+{
+"w": "bawa",
+"s": 53.8,
+"e": 54.09
+},
+{
+"w": "pandangan",
+"s": 54.14,
+"e": 54.61
+},
+{
+"w": "seorang",
+"s": 55.14,
+"e": 55.48
+},
+{
+"w": "pereka",
+"s": 55.48,
+"e": 55.85
+},
+{
+"w": "dan",
+"s": 56.06,
+"e": 56.25
+},
+{
+"w": "usahawan",
+"s": 56.28,
+"e": 56.68
+},
+{
+"w": "batik",
+"s": 56.68,
+"e": 56.96
+},
+{
+"w": "muda.",
+"s": 56.96,
+"e": 57.21
+}
+],
+"s": 51.74,
+"e": 57.21
+},
+{
+"spk": "AMEERA",
+"text": "Terima kasih, Aina. Gembira dapat bersama dalam podcast kali ini.",
+"note": "",
+"words": [
+{
+"w": "Terima",
+"s": 58.64,
+"e": 58.81
+},
+{
+"w": "kasih,",
+"s": 58.82,
+"e": 59.04
+},
+{
+"w": "Aina.",
+"s": 59.04,
+"e": 59.39
+},
+{
+"w": "Gembira",
+"s": 59.82,
+"e": 60.05
+},
+{
+"w": "dapat",
+"s": 60.2,
+"e": 60.44
+},
+{
+"w": "bersama",
+"s": 60.44,
+"e": 60.93
+},
+{
+"w": "dalam",
+"s": 61.52,
+"e": 61.76
+},
+{
+"w": "podcast",
+"s": 61.76,
+"e": 61.92
+},
+{
+"w": "kali",
+"s": 61.92,
+"e": 62.05
+},
+{
+"w": "ini.",
+"s": 62.28,
+"e": 62.53
+}
+],
+"s": 58.64,
+"e": 62.53
+},
+{
+"spk": "AINA",
+"text": "Baik, dan yang kedua, Mei, yang akan kongsi pandangan dari sudut pengguna teknologi AI.",
+"note": "Lower-third Mei",
+"words": [
+{
+"w": "Baik,",
+"s": 63.84,
+"e": 64.13
+},
+{
+"w": "dan",
+"s": 64.44,
+"e": 64.6
+},
+{
+"w": "yang",
+"s": 64.6,
+"e": 64.74
+},
+{
+"w": "kedua,",
+"s": 64.74,
+"e": 65.13
+},
+{
+"w": "Mei,",
+"s": 65.34,
+"e": 65.43
+},
+{
+"w": "yang",
+"s": 65.88,
+"e": 66.07
+},
+{
+"w": "akan",
+"s": 66.08,
+"e": 66.49
+},
+{
+"w": "kongsi",
+"s": 66.58,
+"e": 67.01
+},
+{
+"w": "pandangan",
+"s": 67.06,
+"e": 67.59
+},
+{
+"w": "dari",
+"s": 67.66,
+"e": 67.89
+},
+{
+"w": "sudut",
+"s": 67.92,
+"e": 68.23
+},
+{
+"w": "pengguna",
+"s": 68.26,
+"e": 68.75
+},
+{
+"w": "teknologi",
+"s": 68.86,
+"e": 69.37
+},
+{
+"w": "AI.",
+"s": 69.64,
+"e": 69.73
+}
+],
+"s": 63.84,
+"e": 69.73
+},
+{
+"spk": "MEI",
+"text": "Hai semua, terima kasih kerana menjemput saya.",
+"note": "",
+"words": [
+{
+"w": "Hai",
+"s": 70.82,
+"e": 71.05
+},
+{
+"w": "semua,",
+"s": 71.1,
+"e": 71.45
+},
+{
+"w": "terima",
+"s": 71.64,
+"e": 71.85
+},
+{
+"w": "kasih",
+"s": 71.88,
+"e": 72.21
+},
+{
+"w": "kerana",
+"s": 72.22,
+"e": 72.48
+},
+{
+"w": "menjemput",
+"s": 72.48,
+"e": 72.84
+},
+{
+"w": "saya.",
+"s": 72.84,
+"e": 73.23
+}
+],
+"s": 70.82,
+"e": 73.23
+},
+{
+"spk": "AINA",
+"text": "Baiklah, podcast ini dihasilkan di bawah bimbingan pensyarah kami iaitu Dr. Afifuddin.",
+"note": "Kad nama penuh pensyarah",
+"words": [
+{
+"w": "Baiklah,",
+"s": 74.54,
+"e": 74.97
+},
+{
+"w": "podcast",
+"s": 75.24,
+"e": 75.63
+},
+{
+"w": "ini",
+"s": 75.68,
+"e": 75.93
+},
+{
+"w": "dihasilkan",
+"s": 75.98,
+"e": 76.69
+},
+{
+"w": "di",
+"s": 76.7,
+"e": 76.83
+},
+{
+"w": "bawah",
+"s": 76.84,
+"e": 77.17
+},
+{
+"w": "bimbingan",
+"s": 77.26,
+"e": 77.71
+},
+{
+"w": "pensyarah",
+"s": 77.74,
+"e": 78.15
+},
+{
+"w": "kami",
+"s": 78.18,
+"e": 78.49
+},
+{
+"w": "iaitu",
+"s": 78.68,
+"e": 79.17
+},
+{
+"w": "Dr.",
+"s": 79.24,
+"e": 79.63
+},
+{
+"w": "Afifuddin.",
+"s": 79.64,
+"e": 80.31
+}
+],
+"s": 74.54,
+"e": 80.31
+},
+{
+"spk": "AINA",
+"text": "Jadi, jom kita mulakan.",
+"note": "Stinger ke Bahagian 2",
+"words": [
+{
+"w": "Jadi,",
+"s": 80.66,
+"e": 80.95
+},
+{
+"w": "jom",
+"s": 81.1,
+"e": 81.19
+},
+{
+"w": "kita",
+"s": 81.26,
+"e": 81.49
+},
+{
+"w": "mulakan.",
+"s": 81.5,
+"e": 81.89
+}
+],
+"s": 80.66,
+"e": 81.89
+},
+{
+"spk": "AINA",
+"text": "Untuk permulaan, saya nak kongsi sedikit latar belakang (um) tentang batik ni.",
+"note": "Buang \"um\"",
+"words": [
+{
+"w": "Untuk",
+"s": 82.88,
+"e": 83.16
+},
+{
+"w": "permulaan,",
+"s": 83.16,
+"e": 83.85
+},
+{
+"w": "saya",
+"s": 84.08,
+"e": 84.49
+},
+{
+"w": "nak",
+"s": 84.58,
+"e": 84.75
+},
+{
+"w": "kongsi",
+"s": 84.76,
+"e": 85.17
+},
+{
+"w": "sedikit",
+"s": 85.2,
+"e": 85.6
+},
+{
+"w": "latar",
+"s": 85.6,
+"e": 85.81
+},
+{
+"w": "belakang",
+"s": 85.82,
+"e": 86.29
+},
+{
+"w": "(um)",
+"s": 86.88,
+"e": 87.05
+},
+{
+"w": "tentang",
+"s": 87.08,
+"e": 87.38
+},
+{
+"w": "batik",
+"s": 87.38,
+"e": 87.66
+},
+{
+"w": "ni.",
+"s": 87.66,
+"e": 87.81
+}
+],
+"s": 82.88,
+"e": 87.81
+},
+{
+"spk": "AINA",
+"text": "Jadi pada 21 Julai 2026, Kementerian Perdagangan Dalam Negeri dan Kos Sara Hidup, atau kita boleh panggil KPDN,",
+"note": "",
+"words": [
+{
+"w": "Jadi",
+"s": 88.22,
+"e": 88.51
+},
+{
+"w": "pada",
+"s": 88.74,
+"e": 89.07
+},
+{
+"w": "21",
+"s": 89.12,
+"e": 89.61
+},
+{
+"w": "Julai",
+"s": 89.62,
+"e": 89.99
+},
+{
+"w": "2026,",
+"s": 90.0,
+"e": 90.77
+},
+{
+"w": "Kementerian",
+"s": 91.0,
+"e": 91.6
+},
+{
+"w": "Perdagangan",
+"s": 91.6,
+"e": 92.15
+},
+{
+"w": "Dalam",
+"s": 92.16,
+"e": 92.41
+},
+{
+"w": "Negeri",
+"s": 92.44,
+"e": 92.79
+},
+{
+"w": "dan",
+"s": 92.86,
+"e": 93.07
+},
+{
+"w": "Kos",
+"s": 93.3,
+"e": 93.6
+},
+{
+"w": "Sara",
+"s": 93.6,
+"e": 93.77
+},
+{
+"w": "Hidup,",
+"s": 93.82,
+"e": 94.15
+},
+{
+"w": "atau",
+"s": 94.24,
+"e": 94.57
+},
+{
+"w": "kita",
+"s": 94.6,
+"e": 94.81
+},
+{
+"w": "boleh",
+"s": 94.82,
+"e": 95.02
+},
+{
+"w": "panggil",
+"s": 95.02,
+"e": 95.25
+},
+{
+"w": "KPDN,",
+"s": 95.28,
+"e": 95.89
+}
+],
+"s": 88.22,
+"e": 95.89
+},
+{
+"spk": "AINA",
+"text": "melalui Perbadanan Harta Intelek Malaysia atau MyIPO, telah lancarkan program IP Accelerator, atau kita boleh panggil sebagai IPX,",
+"note": "",
+"words": [
+{
+"w": "melalui",
+"s": 96.2,
+"e": 96.65
+},
+{
+"w": "Perbadanan",
+"s": 96.72,
+"e": 97.31
+},
+{
+"w": "Harta",
+"s": 97.36,
+"e": 97.73
+},
+{
+"w": "Intelek",
+"s": 97.82,
+"e": 98.18
+},
+{
+"w": "Malaysia",
+"s": 98.18,
+"e": 98.57
+},
+{
+"w": "atau",
+"s": 98.72,
+"e": 99.05
+},
+{
+"w": "MyIPO,",
+"s": 99.1,
+"e": 99.85
+},
+{
+"w": "telah",
+"s": 100.18,
+"e": 100.53
+},
+{
+"w": "lancarkan",
+"s": 100.56,
+"e": 101.11
+},
+{
+"w": "program",
+"s": 101.14,
+"e": 101.49
+},
+{
+"w": "IP",
+"s": 101.56,
+"e": 101.79
+},
+{
+"w": "Accelerator,",
+"s": 102.16,
+"e": 102.53
+},
+{
+"w": "atau",
+"s": 102.78,
+"e": 103.27
+},
+{
+"w": "kita",
+"s": 103.32,
+"e": 103.5
+},
+{
+"w": "boleh",
+"s": 103.5,
+"e": 103.7
+},
+{
+"w": "panggil",
+"s": 103.7,
+"e": 103.93
+},
+{
+"w": "sebagai",
+"s": 103.94,
+"e": 104.41
+},
+{
+"w": "IPX,",
+"s": 104.42,
+"e": 104.51
+}
+],
+"s": 96.2,
+"e": 104.51
+},
+{
+"spk": "AINA",
+"text": "yang bertajuk Evolusi Batik, iaitu Memelihara Tradisi, Memperkasa Nilai.",
+"note": "",
+"words": [
+{
+"w": "yang",
+"s": 104.98,
+"e": 105.12
+},
+{
+"w": "bertajuk",
+"s": 105.12,
+"e": 105.63
+},
+{
+"w": "Evolusi",
+"s": 105.9,
+"e": 106.37
+},
+{
+"w": "Batik,",
+"s": 106.38,
+"e": 106.81
+},
+{
+"w": "iaitu",
+"s": 106.94,
+"e": 107.25
+},
+{
+"w": "Memelihara",
+"s": 107.3,
+"e": 107.77
+},
+{
+"w": "Tradisi,",
+"s": 107.82,
+"e": 108.29
+},
+{
+"w": "Memperkasa",
+"s": 108.46,
+"e": 108.98
+},
+{
+"w": "Nilai.",
+"s": 108.98,
+"e": 109.31
+}
+],
+"s": 104.98,
+"e": 109.31
+},
+{
+"spk": "AINA",
+"text": "Program ini menghimpunkan lebih 500 peserta, termasuklah pengusaha batik, artisan, pereka fesyen, mahasiswa dan wakil agensi kerajaan.",
+"note": "Angka: 500+",
+"words": [
+{
+"w": "Program",
+"s": 109.62,
+"e": 110.02
+},
+{
+"w": "ini",
+"s": 110.02,
+"e": 110.11
+},
+{
+"w": "menghimpunkan",
+"s": 110.14,
+"e": 110.81
+},
+{
+"w": "lebih",
+"s": 110.88,
+"e": 111.35
+},
+{
+"w": "500",
+"s": 111.38,
+"e": 112.0
+},
+{
+"w": "peserta,",
+"s": 112.0,
+"e": 112.49
+},
+{
+"w": "termasuklah",
+"s": 112.82,
+"e": 113.83
+},
+{
+"w": "pengusaha",
+"s": 113.92,
+"e": 114.45
+},
+{
+"w": "batik,",
+"s": 114.46,
+"e": 114.99
+},
+{
+"w": "artisan,",
+"s": 115.22,
+"e": 115.91
+},
+{
+"w": "pereka",
+"s": 116.22,
+"e": 116.63
+},
+{
+"w": "fesyen,",
+"s": 116.7,
+"e": 117.15
+},
+{
+"w": "mahasiswa",
+"s": 117.2,
+"e": 117.89
+},
+{
+"w": "dan",
+"s": 117.98,
+"e": 118.19
+},
+{
+"w": "wakil",
+"s": 118.26,
+"e": 118.57
+},
+{
+"w": "agensi",
+"s": 118.6,
+"e": 119.04
+},
+{
+"w": "kerajaan.",
+"s": 119.04,
+"e": 119.53
+}
+],
+"s": 109.62,
+"e": 119.53
+},
+{
+"spk": "AINA",
+"text": "Jadi seramai 100 pengusaha batik muda juga dipilih menyertai Klinik Pengurusan Harta Intelek, hasil kerjasama MyIPO dengan Pertubuhan Harta Intelek Sedunia, iaitu WIPO.",
+"note": "Angka: 100",
+"words": [
+{
+"w": "Jadi",
+"s": 119.92,
+"e": 120.19
+},
+{
+"w": "seramai",
+"s": 120.26,
+"e": 120.63
+},
+{
+"w": "100",
+"s": 120.64,
+"e": 121.04
+},
+{
+"w": "pengusaha",
+"s": 121.04,
+"e": 121.53
+},
+{
+"w": "batik",
+"s": 121.54,
+"e": 121.9
+},
+{
+"w": "muda",
+"s": 121.9,
+"e": 122.17
+},
+{
+"w": "juga",
+"s": 122.2,
+"e": 122.49
+},
+{
+"w": "dipilih",
+"s": 122.58,
+"e": 123.02
+},
+{
+"w": "menyertai",
+"s": 123.02,
+"e": 123.47
+},
+{
+"w": "Klinik",
+"s": 123.54,
+"e": 123.95
+},
+{
+"w": "Pengurusan",
+"s": 123.98,
+"e": 124.47
+},
+{
+"w": "Harta",
+"s": 124.48,
+"e": 124.75
+},
+{
+"w": "Intelek,",
+"s": 124.78,
+"e": 125.21
+},
+{
+"w": "hasil",
+"s": 126.12,
+"e": 126.47
+},
+{
+"w": "kerjasama",
+"s": 126.48,
+"e": 127.09
+},
+{
+"w": "MyIPO",
+"s": 127.32,
+"e": 128.11
+},
+{
+"w": "dengan",
+"s": 128.44,
+"e": 128.75
+},
+{
+"w": "Pertubuhan",
+"s": 128.76,
+"e": 129.29
+},
+{
+"w": "Harta",
+"s": 129.32,
+"e": 129.65
+},
+{
+"w": "Intelek",
+"s": 129.7,
+"e": 130.08
+},
+{
+"w": "Sedunia,",
+"s": 130.08,
+"e": 130.53
+},
+{
+"w": "iaitu",
+"s": 130.6,
+"e": 130.93
+},
+{
+"w": "WIPO.",
+"s": 131.62,
+"e": 132.03
+}
+],
+"s": 119.92,
+"e": 132.03
+},
+{
+"spk": "AINA",
+"text": "Yang menariknya, program ni galakkan penggunaan teknologi digital termasuk AI untuk reka bentuk dan pemasaran, tapi tanpa jejaskan keaslian batik Malaysia.",
+"note": "",
+"words": [
+{
+"w": "Yang",
+"s": 132.62,
+"e": 132.76
+},
+{
+"w": "menariknya,",
+"s": 132.76,
+"e": 133.45
+},
+{
+"w": "program",
+"s": 133.6,
+"e": 133.99
+},
+{
+"w": "ni",
+"s": 134.02,
+"e": 134.11
+},
+{
+"w": "galakkan",
+"s": 134.14,
+"e": 134.73
+},
+{
+"w": "penggunaan",
+"s": 134.76,
+"e": 135.23
+},
+{
+"w": "teknologi",
+"s": 135.24,
+"e": 135.69
+},
+{
+"w": "digital",
+"s": 135.72,
+"e": 136.09
+},
+{
+"w": "termasuk",
+"s": 136.22,
+"e": 136.69
+},
+{
+"w": "AI",
+"s": 136.72,
+"e": 137.09
+},
+{
+"w": "untuk",
+"s": 137.32,
+"e": 137.57
+},
+{
+"w": "reka",
+"s": 137.58,
+"e": 137.79
+},
+{
+"w": "bentuk",
+"s": 137.82,
+"e": 138.23
+},
+{
+"w": "dan",
+"s": 138.3,
+"e": 138.47
+},
+{
+"w": "pemasaran,",
+"s": 138.5,
+"e": 139.05
+},
+{
+"w": "tapi",
+"s": 139.32,
+"e": 139.71
+},
+{
+"w": "tanpa",
+"s": 140.0,
+"e": 140.51
+},
+{
+"w": "jejaskan",
+"s": 140.56,
+"e": 141.13
+},
+{
+"w": "keaslian",
+"s": 141.96,
+"e": 142.85
+},
+{
+"w": "batik",
+"s": 142.94,
+"e": 143.22
+},
+{
+"w": "Malaysia.",
+"s": 143.22,
+"e": 143.57
+}
+],
+"s": 132.62,
+"e": 143.57
+},
+{
+"spk": "MEI",
+"text": "Oh, maksudnya kerajaan sendiri ni memang terbuka dengan penggunaan AI dalam industri batik, ya?",
+"note": "Reaksi semula jadi, kekalkan",
+"words": [
+{
+"w": "Oh,",
+"s": 144.94,
+"e": 145.23
+},
+{
+"w": "maksudnya",
+"s": 145.28,
+"e": 145.82
+},
+{
+"w": "kerajaan",
+"s": 145.82,
+"e": 146.2
+},
+{
+"w": "sendiri",
+"s": 146.2,
+"e": 146.55
+},
+{
+"w": "ni",
+"s": 146.56,
+"e": 146.69
+},
+{
+"w": "memang",
+"s": 146.72,
+"e": 147.0
+},
+{
+"w": "terbuka",
+"s": 147.0,
+"e": 147.39
+},
+{
+"w": "dengan",
+"s": 147.42,
+"e": 147.66
+},
+{
+"w": "penggunaan",
+"s": 147.66,
+"e": 148.11
+},
+{
+"w": "AI",
+"s": 148.14,
+"e": 148.47
+},
+{
+"w": "dalam",
+"s": 148.52,
+"e": 148.76
+},
+{
+"w": "industri",
+"s": 148.76,
+"e": 149.16
+},
+{
+"w": "batik,",
+"s": 149.16,
+"e": 149.53
+},
+{
+"w": "ya?",
+"s": 149.54,
+"e": 149.69
+}
+],
+"s": 144.94,
+"e": 149.69
+},
+{
+"spk": "AINA",
+"text": "Betul, tapi kat situlah timbulnya persoalan.",
+"note": "",
+"words": [
+{
+"w": "Betul,",
+"s": 150.64,
+"e": 151.13
+},
+{
+"w": "tapi",
+"s": 151.46,
+"e": 152.03
+},
+{
+"w": "kat",
+"s": 152.08,
+"e": 152.23
+},
+{
+"w": "situlah",
+"s": 152.26,
+"e": 152.73
+},
+{
+"w": "timbulnya",
+"s": 152.74,
+"e": 153.17
+},
+{
+"w": "persoalan.",
+"s": 153.18,
+"e": 153.75
+}
+],
+"s": 150.64,
+"e": 153.75
+},
+{
+"spk": "AINA",
+"text": "Bila AI dah terlibat dalam hasilkan motif, garis antara pencipta, alat dan warisan jadi kabur.",
+"note": "HOOK sokongan",
+"words": [
+{
+"w": "Bila",
+"s": 153.86,
+"e": 154.19
+},
+{
+"w": "AI",
+"s": 154.5,
+"e": 154.59
+},
+{
+"w": "dah",
+"s": 154.6,
+"e": 154.7
+},
+{
+"w": "terlibat",
+"s": 154.7,
+"e": 155.18
+},
+{
+"w": "dalam",
+"s": 155.18,
+"e": 155.43
+},
+{
+"w": "hasilkan",
+"s": 155.44,
+"e": 155.87
+},
+{
+"w": "motif,",
+"s": 155.88,
+"e": 156.21
+},
+{
+"w": "garis",
+"s": 156.66,
+"e": 157.09
+},
+{
+"w": "antara",
+"s": 157.12,
+"e": 157.45
+},
+{
+"w": "pencipta,",
+"s": 157.46,
+"e": 157.99
+},
+{
+"w": "alat",
+"s": 158.24,
+"e": 158.59
+},
+{
+"w": "dan",
+"s": 158.62,
+"e": 158.81
+},
+{
+"w": "warisan",
+"s": 158.84,
+"e": 159.29
+},
+{
+"w": "jadi",
+"s": 159.3,
+"e": 159.51
+},
+{
+"w": "kabur.",
+"s": 159.54,
+"e": 159.85
+}
+],
+"s": 153.86,
+"e": 159.85
+},
+{
+"spk": "AINA",
+"text": "Jadi hari ni kita tengok isu ni dari tiga sudut, iaitu dari pandangan pereka, pengguna AI dan juga komuniti warisan.",
+"note": "Tiga ikon",
+"words": [
+{
+"w": "Jadi",
+"s": 160.18,
+"e": 160.45
+},
+{
+"w": "hari",
+"s": 160.48,
+"e": 160.72
+},
+{
+"w": "ni",
+"s": 160.72,
+"e": 160.85
+},
+{
+"w": "kita",
+"s": 160.88,
+"e": 161.13
+},
+{
+"w": "tengok",
+"s": 161.18,
+"e": 161.48
+},
+{
+"w": "isu",
+"s": 161.48,
+"e": 161.75
+},
+{
+"w": "ni",
+"s": 161.76,
+"e": 161.91
+},
+{
+"w": "dari",
+"s": 161.94,
+"e": 162.21
+},
+{
+"w": "tiga",
+"s": 162.24,
+"e": 162.53
+},
+{
+"w": "sudut,",
+"s": 162.54,
+"e": 162.93
+},
+{
+"w": "iaitu",
+"s": 163.06,
+"e": 163.43
+},
+{
+"w": "dari",
+"s": 163.84,
+"e": 164.09
+},
+{
+"w": "pandangan",
+"s": 164.24,
+"e": 164.75
+},
+{
+"w": "pereka,",
+"s": 164.86,
+"e": 165.29
+},
+{
+"w": "pengguna",
+"s": 165.54,
+"e": 165.91
+},
+{
+"w": "AI",
+"s": 166.18,
+"e": 166.27
+},
+{
+"w": "dan",
+"s": 166.42,
+"e": 166.63
+},
+{
+"w": "juga",
+"s": 166.82,
+"e": 167.11
+},
+{
+"w": "komuniti",
+"s": 168.22,
+"e": 168.7
+},
+{
+"w": "warisan.",
+"s": 168.7,
+"e": 169.11
+}
+],
+"s": 160.18,
+"e": 169.11
+},
+{
+"spk": "AINA",
+"text": "(um) Baiklah, jadi Ameera, saya mulakan dengan awak.",
+"note": "Buang \"um\" dan jeda 1.1 s",
+"words": [
+{
+"w": "(um)",
+"s": 170.2,
+"e": 170.47
+},
+{
+"w": "Baiklah,",
+"s": 170.52,
+"e": 170.91
+},
+{
+"w": "jadi",
+"s": 171.14,
+"e": 171.37
+},
+{
+"w": "Ameera,",
+"s": 171.4,
+"e": 171.77
+},
+{
+"w": "saya",
+"s": 171.84,
+"e": 172.04
+},
+{
+"w": "mulakan",
+"s": 172.04,
+"e": 172.37
+},
+{
+"w": "dengan",
+"s": 172.4,
+"e": 172.62
+},
+{
+"w": "awak.",
+"s": 172.62,
+"e": 172.93
+}
+],
+"s": 170.2,
+"e": 172.93
+},
+{
+"spk": "AINA",
+"text": "Sebagai pereka batik muda, apa pandangan awak tentang penggunaan AI dalam kerja reka bentuk?",
+"note": "",
+"words": [
+{
+"w": "Sebagai",
+"s": 173.22,
+"e": 173.85
+},
+{
+"w": "pereka",
+"s": 173.88,
+"e": 174.29
+},
+{
+"w": "batik",
+"s": 174.3,
+"e": 174.57
+},
+{
+"w": "muda,",
+"s": 175.06,
+"e": 175.35
+},
+{
+"w": "apa",
+"s": 175.76,
+"e": 176.01
+},
+{
+"w": "pandangan",
+"s": 176.06,
+"e": 176.43
+},
+{
+"w": "awak",
+"s": 176.44,
+"e": 176.77
+},
+{
+"w": "tentang",
+"s": 176.8,
+"e": 177.23
+},
+{
+"w": "penggunaan",
+"s": 177.26,
+"e": 177.75
+},
+{
+"w": "AI",
+"s": 177.82,
+"e": 178.17
+},
+{
+"w": "dalam",
+"s": 178.2,
+"e": 178.45
+},
+{
+"w": "kerja",
+"s": 178.46,
+"e": 178.83
+},
+{
+"w": "reka",
+"s": 178.88,
+"e": 178.97
+},
+{
+"w": "bentuk?",
+"s": 179.06,
+"e": 179.39
+}
+],
+"s": 173.22,
+"e": 179.39
+},
+{
+"spk": "AMEERA",
+"text": "Okey, secara jujurnya, saya nampak aplikasi AI sebagai satu peluang yang sangat besar.",
+"note": "",
+"words": [
+{
+"w": "Okey,",
+"s": 181.3,
+"e": 181.61
+},
+{
+"w": "secara",
+"s": 182.02,
+"e": 182.43
+},
+{
+"w": "jujurnya,",
+"s": 182.48,
+"e": 182.93
+},
+{
+"w": "saya",
+"s": 182.98,
+"e": 183.19
+},
+{
+"w": "nampak",
+"s": 183.24,
+"e": 183.75
+},
+{
+"w": "aplikasi",
+"s": 184.04,
+"e": 184.55
+},
+{
+"w": "AI",
+"s": 184.62,
+"e": 185.05
+},
+{
+"w": "sebagai",
+"s": 185.64,
+"e": 186.02
+},
+{
+"w": "satu",
+"s": 186.02,
+"e": 186.27
+},
+{
+"w": "peluang",
+"s": 186.28,
+"e": 186.58
+},
+{
+"w": "yang",
+"s": 186.58,
+"e": 186.7
+},
+{
+"w": "sangat",
+"s": 186.7,
+"e": 186.99
+},
+{
+"w": "besar.",
+"s": 187.08,
+"e": 187.27
+}
+],
+"s": 181.3,
+"e": 187.27
+},
+{
+"spk": "AMEERA",
+"text": "Kalau kita tengok dulu, (um) untuk nak hasilkan satu siri motif baru, boleh ambil masa berminggu-minggu.",
+"note": "Buang \"um\". Kontras DULU",
+"words": [
+{
+"w": "Kalau",
+"s": 187.8,
+"e": 187.98
+},
+{
+"w": "kita",
+"s": 187.98,
+"e": 188.18
+},
+{
+"w": "tengok",
+"s": 188.18,
+"e": 188.45
+},
+{
+"w": "dulu,",
+"s": 188.46,
+"e": 188.81
+},
+{
+"w": "(um)",
+"s": 189.48,
+"e": 189.77
+},
+{
+"w": "untuk",
+"s": 190.02,
+"e": 190.3
+},
+{
+"w": "nak",
+"s": 190.3,
+"e": 190.44
+},
+{
+"w": "hasilkan",
+"s": 190.44,
+"e": 190.97
+},
+{
+"w": "satu",
+"s": 191.02,
+"e": 191.31
+},
+{
+"w": "siri",
+"s": 191.34,
+"e": 191.63
+},
+{
+"w": "motif",
+"s": 191.64,
+"e": 191.93
+},
+{
+"w": "baru,",
+"s": 191.96,
+"e": 192.31
+},
+{
+"w": "boleh",
+"s": 192.84,
+"e": 193.14
+},
+{
+"w": "ambil",
+"s": 193.14,
+"e": 193.38
+},
+{
+"w": "masa",
+"s": 193.38,
+"e": 193.63
+},
+{
+"w": "berminggu-minggu.",
+"s": 193.64,
+"e": 194.31
+}
+],
+"s": 187.8,
+"e": 194.31
+},
+{
+"spk": "AMEERA",
+"text": "Tapi sekarang dengan aplikasi AI generatif ni, dia boleh beri kita berpuluh-puluh idea dalam hanya masa beberapa minit.",
+"note": "HOOK sokongan. Kontras SEKARANG",
+"words": [
+{
+"w": "Tapi",
+"s": 194.7,
+"e": 194.97
+},
+{
+"w": "sekarang",
+"s": 195.0,
+"e": 195.5
+},
+{
+"w": "dengan",
+"s": 195.5,
+"e": 195.82
+},
+{
+"w": "aplikasi",
+"s": 195.82,
+"e": 196.29
+},
+{
+"w": "AI",
+"s": 196.36,
+"e": 196.45
+},
+{
+"w": "generatif",
+"s": 196.62,
+"e": 197.13
+},
+{
+"w": "ni,",
+"s": 197.2,
+"e": 197.35
+},
+{
+"w": "dia",
+"s": 197.84,
+"e": 197.99
+},
+{
+"w": "boleh",
+"s": 198.02,
+"e": 198.31
+},
+{
+"w": "beri",
+"s": 198.32,
+"e": 198.61
+},
+{
+"w": "kita",
+"s": 198.62,
+"e": 198.89
+},
+{
+"w": "berpuluh-puluh",
+"s": 199.0,
+"e": 199.75
+},
+{
+"w": "idea",
+"s": 199.8,
+"e": 199.95
+},
+{
+"w": "dalam",
+"s": 200.06,
+"e": 200.32
+},
+{
+"w": "hanya",
+"s": 200.32,
+"e": 200.59
+},
+{
+"w": "masa",
+"s": 200.62,
+"e": 200.93
+},
+{
+"w": "beberapa",
+"s": 200.94,
+"e": 201.29
+},
+{
+"w": "minit.",
+"s": 201.3,
+"e": 201.53
+}
+],
+"s": 194.7,
+"e": 201.53
+},
+{
+"spk": "AMEERA",
+"text": "Dan saya boleh pilih, (um) untuk nak ubah suai dan gabungkan sentuhan saya sendiri.",
+"note": "Buang \"um\"",
+"words": [
+{
+"w": "Dan",
+"s": 202.14,
+"e": 202.41
+},
+{
+"w": "saya",
+"s": 202.66,
+"e": 202.95
+},
+{
+"w": "boleh",
+"s": 202.98,
+"e": 203.24
+},
+{
+"w": "pilih,",
+"s": 203.24,
+"e": 203.53
+},
+{
+"w": "(um)",
+"s": 203.6,
+"e": 203.69
+},
+{
+"w": "untuk",
+"s": 203.96,
+"e": 204.18
+},
+{
+"w": "nak",
+"s": 204.18,
+"e": 204.3
+},
+{
+"w": "ubah",
+"s": 204.3,
+"e": 204.48
+},
+{
+"w": "suai",
+"s": 204.48,
+"e": 204.78
+},
+{
+"w": "dan",
+"s": 204.78,
+"e": 204.92
+},
+{
+"w": "gabungkan",
+"s": 204.92,
+"e": 205.3
+},
+{
+"w": "sentuhan",
+"s": 205.3,
+"e": 205.75
+},
+{
+"w": "saya",
+"s": 205.76,
+"e": 205.97
+},
+{
+"w": "sendiri.",
+"s": 206.02,
+"e": 206.37
+}
+],
+"s": 202.14,
+"e": 206.37
+},
+{
+"spk": "AMEERA",
+"text": "Dari segi pemasaran pula, AI memang sangat-sangat membantu kami dalam nak membuat kandungan promosi dan untuk mencapai pasaran luar negara dengan lebih mudah.",
+"note": "",
+"words": [
+{
+"w": "Dari",
+"s": 206.92,
+"e": 207.16
+},
+{
+"w": "segi",
+"s": 207.16,
+"e": 207.38
+},
+{
+"w": "pemasaran",
+"s": 207.38,
+"e": 207.88
+},
+{
+"w": "pula,",
+"s": 207.88,
+"e": 208.15
+},
+{
+"w": "AI",
+"s": 208.44,
+"e": 208.83
+},
+{
+"w": "memang",
+"s": 208.9,
+"e": 209.25
+},
+{
+"w": "sangat-sangat",
+"s": 209.28,
+"e": 209.9
+},
+{
+"w": "membantu",
+"s": 209.9,
+"e": 210.25
+},
+{
+"w": "kami",
+"s": 210.28,
+"e": 210.55
+},
+{
+"w": "dalam",
+"s": 210.58,
+"e": 210.91
+},
+{
+"w": "nak",
+"s": 210.92,
+"e": 211.04
+},
+{
+"w": "membuat",
+"s": 211.04,
+"e": 211.47
+},
+{
+"w": "kandungan",
+"s": 212.22,
+"e": 212.63
+},
+{
+"w": "promosi",
+"s": 212.64,
+"e": 213.19
+},
+{
+"w": "dan",
+"s": 213.32,
+"e": 213.57
+},
+{
+"w": "untuk",
+"s": 214.12,
+"e": 214.45
+},
+{
+"w": "mencapai",
+"s": 214.96,
+"e": 215.51
+},
+{
+"w": "pasaran",
+"s": 215.52,
+"e": 215.92
+},
+{
+"w": "luar",
+"s": 215.92,
+"e": 216.14
+},
+{
+"w": "negara",
+"s": 216.14,
+"e": 216.47
+},
+{
+"w": "dengan",
+"s": 216.52,
+"e": 216.72
+},
+{
+"w": "lebih",
+"s": 216.72,
+"e": 216.96
+},
+{
+"w": "mudah.",
+"s": 216.96,
+"e": 217.25
+}
+],
+"s": 206.92,
+"e": 217.25
+},
+{
+"spk": "AMEERA",
+"text": "Tetapi masalahnya kat sini timbul apabila saya nak lindungi reka bentuk tu.",
+"note": "Titik pusing",
+"words": [
+{
+"w": "Tetapi",
+"s": 217.68,
+"e": 218.11
+},
+{
+"w": "masalahnya",
+"s": 218.3,
+"e": 218.82
+},
+{
+"w": "kat",
+"s": 218.82,
+"e": 218.93
+},
+{
+"w": "sini",
+"s": 218.96,
+"e": 219.21
+},
+{
+"w": "timbul",
+"s": 219.22,
+"e": 219.67
+},
+{
+"w": "apabila",
+"s": 219.7,
+"e": 220.11
+},
+{
+"w": "saya",
+"s": 220.56,
+"e": 220.79
+},
+{
+"w": "nak",
+"s": 220.88,
+"e": 221.0
+},
+{
+"w": "lindungi",
+"s": 221.0,
+"e": 221.47
+},
+{
+"w": "reka",
+"s": 221.5,
+"e": 221.77
+},
+{
+"w": "bentuk",
+"s": 221.78,
+"e": 222.08
+},
+{
+"w": "tu.",
+"s": 222.08,
+"e": 222.21
+}
+],
+"s": 217.68,
+"e": 222.21
+},
+{
+"spk": "AMEERA",
+"text": "Kalau sebahagian motif dijana AI, adakah saya masih dikira sebagai pencipta?",
+"note": "HOOK",
+"words": [
+{
+"w": "Kalau",
+"s": 222.7,
+"e": 223.06
+},
+{
+"w": "sebahagian",
+"s": 223.06,
+"e": 223.51
+},
+{
+"w": "motif",
+"s": 223.56,
+"e": 223.91
+},
+{
+"w": "dijana",
+"s": 223.92,
+"e": 224.23
+},
+{
+"w": "AI,",
+"s": 224.34,
+"e": 224.67
+},
+{
+"w": "adakah",
+"s": 225.04,
+"e": 225.45
+},
+{
+"w": "saya",
+"s": 225.46,
+"e": 225.71
+},
+{
+"w": "masih",
+"s": 225.72,
+"e": 225.96
+},
+{
+"w": "dikira",
+"s": 225.96,
+"e": 226.23
+},
+{
+"w": "sebagai",
+"s": 226.24,
+"e": 226.54
+},
+{
+"w": "pencipta?",
+"s": 226.54,
+"e": 226.95
+}
+],
+"s": 222.7,
+"e": 226.95
+},
+{
+"spk": "AMEERA",
+"text": "Dan kalau orang lain guna AI yang sama dan dapat hasil yang hampir serupa, jadi siapa yang ada hak terhadap reka bentuk tersebut?",
+"note": "HOOK",
+"words": [
+{
+"w": "Dan",
+"s": 227.68,
+"e": 227.87
+},
+{
+"w": "kalau",
+"s": 227.92,
+"e": 228.19
+},
+{
+"w": "orang",
+"s": 228.2,
+"e": 228.42
+},
+{
+"w": "lain",
+"s": 228.42,
+"e": 228.69
+},
+{
+"w": "guna",
+"s": 228.74,
+"e": 228.97
+},
+{
+"w": "AI",
+"s": 229.14,
+"e": 229.28
+},
+{
+"w": "yang",
+"s": 229.28,
+"e": 229.42
+},
+{
+"w": "sama",
+"s": 229.42,
+"e": 229.75
+},
+{
+"w": "dan",
+"s": 229.88,
+"e": 230.13
+},
+{
+"w": "dapat",
+"s": 230.46,
+"e": 230.85
+},
+{
+"w": "hasil",
+"s": 230.86,
+"e": 231.22
+},
+{
+"w": "yang",
+"s": 231.22,
+"e": 231.34
+},
+{
+"w": "hampir",
+"s": 231.34,
+"e": 231.59
+},
+{
+"w": "serupa,",
+"s": 231.6,
+"e": 232.05
+},
+{
+"w": "jadi",
+"s": 232.64,
+"e": 232.86
+},
+{
+"w": "siapa",
+"s": 232.86,
+"e": 233.15
+},
+{
+"w": "yang",
+"s": 233.16,
+"e": 233.33
+},
+{
+"w": "ada",
+"s": 233.34,
+"e": 233.53
+},
+{
+"w": "hak",
+"s": 233.54,
+"e": 233.73
+},
+{
+"w": "terhadap",
+"s": 233.76,
+"e": 234.21
+},
+{
+"w": "reka",
+"s": 234.34,
+"e": 234.54
+},
+{
+"w": "bentuk",
+"s": 234.54,
+"e": 234.78
+},
+{
+"w": "tersebut?",
+"s": 234.78,
+"e": 235.19
+}
+],
+"s": 227.68,
+"e": 235.19
+},
+{
+"spk": "AINA",
+"text": "Hmm, soalan yang sangat penting. Jadi Mei, dari sudut pengguna AI, macam mana awak lihat perkara ni?",
+"note": "",
+"words": [
+{
+"w": "Hmm,",
+"s": 236.72,
+"e": 236.81
+},
+{
+"w": "soalan",
+"s": 237.1,
+"e": 237.55
+},
+{
+"w": "yang",
+"s": 237.58,
+"e": 237.81
+},
+{
+"w": "sangat",
+"s": 237.92,
+"e": 238.18
+},
+{
+"w": "penting.",
+"s": 238.18,
+"e": 238.65
+},
+{
+"w": "Jadi",
+"s": 238.96,
+"e": 239.21
+},
+{
+"w": "Mei,",
+"s": 239.26,
+"e": 239.41
+},
+{
+"w": "dari",
+"s": 239.66,
+"e": 240.01
+},
+{
+"w": "sudut",
+"s": 240.06,
+"e": 240.33
+},
+{
+"w": "pengguna",
+"s": 240.46,
+"e": 240.87
+},
+{
+"w": "AI,",
+"s": 241.12,
+"e": 241.31
+},
+{
+"w": "macam",
+"s": 241.34,
+"e": 241.64
+},
+{
+"w": "mana",
+"s": 241.64,
+"e": 241.87
+},
+{
+"w": "awak",
+"s": 242.46,
+"e": 242.71
+},
+{
+"w": "lihat",
+"s": 242.74,
+"e": 242.98
+},
+{
+"w": "perkara",
+"s": 242.98,
+"e": 243.33
+},
+{
+"w": "ni?",
+"s": 243.36,
+"e": 243.49
+}
+],
+"s": 236.72,
+"e": 243.49
+},
+{
+"spk": "MEI",
+"text": "Okey, so pada pandangan saya sebagai pengguna AI, penggunaan kecerdasan buatan AI dalam kerja reka bentuk merupakan satu perkembangan yang sangat positif",
+"note": "Tambahan, tiada dalam skrip",
+"words": [
+{
+"w": "Okey,",
+"s": 244.8,
+"e": 245.03
+},
+{
+"w": "so",
+"s": 245.22,
+"e": 245.41
+},
+{
+"w": "pada",
+"s": 245.7,
+"e": 245.93
+},
+{
+"w": "pandangan",
+"s": 245.94,
+"e": 246.3
+},
+{
+"w": "saya",
+"s": 246.3,
+"e": 246.63
+},
+{
+"w": "sebagai",
+"s": 247.14,
+"e": 247.58
+},
+{
+"w": "pengguna",
+"s": 247.58,
+"e": 247.91
+},
+{
+"w": "AI,",
+"s": 247.96,
+"e": 248.37
+},
+{
+"w": "penggunaan",
+"s": 248.6,
+"e": 249.06
+},
+{
+"w": "kecerdasan",
+"s": 249.06,
+"e": 249.73
+},
+{
+"w": "buatan",
+"s": 249.8,
+"e": 250.27
+},
+{
+"w": "AI",
+"s": 250.36,
+"e": 250.61
+},
+{
+"w": "dalam",
+"s": 250.62,
+"e": 250.85
+},
+{
+"w": "kerja",
+"s": 250.86,
+"e": 251.15
+},
+{
+"w": "reka",
+"s": 251.22,
+"e": 251.49
+},
+{
+"w": "bentuk",
+"s": 251.52,
+"e": 251.94
+},
+{
+"w": "merupakan",
+"s": 251.94,
+"e": 252.41
+},
+{
+"w": "satu",
+"s": 252.42,
+"e": 252.7
+},
+{
+"w": "perkembangan",
+"s": 252.7,
+"e": 253.26
+},
+{
+"w": "yang",
+"s": 253.26,
+"e": 253.43
+},
+{
+"w": "sangat",
+"s": 253.44,
+"e": 253.85
+},
+{
+"w": "positif",
+"s": 253.86,
+"e": 254.31
+}
+],
+"s": 244.8,
+"e": 254.31
+},
+{
+"spk": "MEI",
+"text": "dan juga banyak membantu terutamanya dari segi menjana idea dan juga menjimatkan masa dalam proses penghasilan sesuatu reka bentuk.",
+"note": "Tambahan",
+"words": [
+{
+"w": "dan",
+"s": 254.6,
+"e": 254.76
+},
+{
+"w": "juga",
+"s": 254.76,
+"e": 255.01
+},
+{
+"w": "banyak",
+"s": 255.02,
+"e": 255.51
+},
+{
+"w": "membantu",
+"s": 255.52,
+"e": 256.03
+},
+{
+"w": "terutamanya",
+"s": 256.12,
+"e": 256.71
+},
+{
+"w": "dari",
+"s": 256.74,
+"e": 257.01
+},
+{
+"w": "segi",
+"s": 257.06,
+"e": 257.39
+},
+{
+"w": "menjana",
+"s": 257.68,
+"e": 258.2
+},
+{
+"w": "idea",
+"s": 258.2,
+"e": 258.47
+},
+{
+"w": "dan",
+"s": 258.5,
+"e": 258.66
+},
+{
+"w": "juga",
+"s": 258.66,
+"e": 258.93
+},
+{
+"w": "menjimatkan",
+"s": 259.02,
+"e": 259.66
+},
+{
+"w": "masa",
+"s": 259.66,
+"e": 260.03
+},
+{
+"w": "dalam",
+"s": 260.4,
+"e": 260.66
+},
+{
+"w": "proses",
+"s": 260.66,
+"e": 261.03
+},
+{
+"w": "penghasilan",
+"s": 261.04,
+"e": 261.65
+},
+{
+"w": "sesuatu",
+"s": 261.76,
+"e": 262.27
+},
+{
+"w": "reka",
+"s": 262.28,
+"e": 262.52
+},
+{
+"w": "bentuk.",
+"s": 262.52,
+"e": 262.91
+}
+],
+"s": 254.6,
+"e": 262.91
+},
+{
+"spk": "MEI",
+"text": "Namun bagi saya, kreativiti sebenarnya bermula daripada individu yang memberikan arahan ataupun prompt kepada AI.",
+"note": "",
+"words": [
+{
+"w": "Namun",
+"s": 263.26,
+"e": 263.83
+},
+{
+"w": "bagi",
+"s": 264.12,
+"e": 264.39
+},
+{
+"w": "saya,",
+"s": 264.4,
+"e": 264.71
+},
+{
+"w": "kreativiti",
+"s": 264.78,
+"e": 265.31
+},
+{
+"w": "sebenarnya",
+"s": 265.36,
+"e": 265.95
+},
+{
+"w": "bermula",
+"s": 266.1,
+"e": 266.51
+},
+{
+"w": "daripada",
+"s": 266.52,
+"e": 266.97
+},
+{
+"w": "individu",
+"s": 267.08,
+"e": 267.63
+},
+{
+"w": "yang",
+"s": 268.04,
+"e": 268.21
+},
+{
+"w": "memberikan",
+"s": 268.22,
+"e": 268.73
+},
+{
+"w": "arahan",
+"s": 268.74,
+"e": 269.17
+},
+{
+"w": "ataupun",
+"s": 269.22,
+"e": 269.67
+},
+{
+"w": "prompt",
+"s": 269.72,
+"e": 270.05
+},
+{
+"w": "kepada",
+"s": 270.1,
+"e": 270.47
+},
+{
+"w": "AI.",
+"s": 270.78,
+"e": 270.87
+}
+],
+"s": 263.26,
+"e": 270.87
+},
+{
+"spk": "MEI",
+"text": "Contohnya, apabila kita menentukan motif, warna dan gaya reka bentuk yang diinginkan, idea tersebut datang daripada kita.",
+"note": "",
+"words": [
+{
+"w": "Contohnya,",
+"s": 271.26,
+"e": 271.89
+},
+{
+"w": "apabila",
+"s": 272.4,
+"e": 272.89
+},
+{
+"w": "kita",
+"s": 272.9,
+"e": 273.15
+},
+{
+"w": "menentukan",
+"s": 273.18,
+"e": 273.71
+},
+{
+"w": "motif,",
+"s": 273.74,
+"e": 274.19
+},
+{
+"w": "warna",
+"s": 274.36,
+"e": 274.67
+},
+{
+"w": "dan",
+"s": 274.68,
+"e": 274.85
+},
+{
+"w": "gaya",
+"s": 274.86,
+"e": 275.15
+},
+{
+"w": "reka",
+"s": 275.16,
+"e": 275.45
+},
+{
+"w": "bentuk",
+"s": 275.46,
+"e": 275.89
+},
+{
+"w": "yang",
+"s": 276.12,
+"e": 276.29
+},
+{
+"w": "diinginkan,",
+"s": 276.3,
+"e": 276.95
+},
+{
+"w": "idea",
+"s": 277.1,
+"e": 277.29
+},
+{
+"w": "tersebut",
+"s": 277.3,
+"e": 277.72
+},
+{
+"w": "datang",
+"s": 277.72,
+"e": 278.07
+},
+{
+"w": "daripada",
+"s": 278.08,
+"e": 278.47
+},
+{
+"w": "kita.",
+"s": 278.48,
+"e": 278.79
+}
+],
+"s": 271.26,
+"e": 278.79
+},
+{
+"spk": "MEI",
+"text": "Manakala AI hanya bertindak sebagai alat untuk merealisasikannya.",
+"note": "",
+"words": [
+{
+"w": "Manakala",
+"s": 279.2,
+"e": 279.77
+},
+{
+"w": "AI",
+"s": 279.96,
+"e": 280.29
+},
+{
+"w": "hanya",
+"s": 280.3,
+"e": 280.57
+},
+{
+"w": "bertindak",
+"s": 280.58,
+"e": 281.07
+},
+{
+"w": "sebagai",
+"s": 281.08,
+"e": 281.45
+},
+{
+"w": "alat",
+"s": 281.48,
+"e": 281.81
+},
+{
+"w": "untuk",
+"s": 281.88,
+"e": 282.19
+},
+{
+"w": "merealisasikannya.",
+"s": 282.5,
+"e": 283.83
+}
+],
+"s": 279.2,
+"e": 283.83
+},
+{
+"spk": "MEI",
+"text": "Sama seperti berus atau canting dalam seni, AI membantu menghasilkan karya, tetapi kreativiti tetap datang daripada manusia.",
+"note": "Petikan kuat: canting vs AI",
+"words": [
+{
+"w": "Sama",
+"s": 284.12,
+"e": 284.39
+},
+{
+"w": "seperti",
+"s": 284.42,
+"e": 284.79
+},
+{
+"w": "berus",
+"s": 284.8,
+"e": 285.09
+},
+{
+"w": "atau",
+"s": 285.12,
+"e": 285.35
+},
+{
+"w": "canting",
+"s": 285.36,
+"e": 285.89
+},
+{
+"w": "dalam",
+"s": 285.92,
+"e": 286.17
+},
+{
+"w": "seni,",
+"s": 286.18,
+"e": 286.45
+},
+{
+"w": "AI",
+"s": 286.88,
+"e": 287.25
+},
+{
+"w": "membantu",
+"s": 287.28,
+"e": 287.73
+},
+{
+"w": "menghasilkan",
+"s": 287.74,
+"e": 288.29
+},
+{
+"w": "karya,",
+"s": 288.3,
+"e": 288.65
+},
+{
+"w": "tetapi",
+"s": 288.72,
+"e": 289.19
+},
+{
+"w": "kreativiti",
+"s": 289.48,
+"e": 290.07
+},
+{
+"w": "tetap",
+"s": 290.2,
+"e": 290.55
+},
+{
+"w": "datang",
+"s": 290.56,
+"e": 290.82
+},
+{
+"w": "daripada",
+"s": 290.82,
+"e": 291.19
+},
+{
+"w": "manusia.",
+"s": 291.2,
+"e": 291.69
+}
+],
+"s": 284.12,
+"e": 291.69
+},
+{
+"spk": "MEI",
+"text": "Oleh itu, pengguna AI juga perlu bijak menilai hasil yang dijana, kerana tak semua cadangan AI tepat ataupun sesuai.",
+"note": "Tambahan",
+"words": [
+{
+"w": "Oleh",
+"s": 292.02,
+"e": 292.27
+},
+{
+"w": "itu,",
+"s": 292.28,
+"e": 292.53
+},
+{
+"w": "pengguna",
+"s": 292.78,
+"e": 293.17
+},
+{
+"w": "AI",
+"s": 293.42,
+"e": 293.81
+},
+{
+"w": "juga",
+"s": 293.92,
+"e": 294.17
+},
+{
+"w": "perlu",
+"s": 294.18,
+"e": 294.41
+},
+{
+"w": "bijak",
+"s": 294.42,
+"e": 294.87
+},
+{
+"w": "menilai",
+"s": 294.94,
+"e": 295.37
+},
+{
+"w": "hasil",
+"s": 295.38,
+"e": 295.71
+},
+{
+"w": "yang",
+"s": 295.72,
+"e": 295.88
+},
+{
+"w": "dijana,",
+"s": 295.88,
+"e": 296.33
+},
+{
+"w": "kerana",
+"s": 296.6,
+"e": 296.93
+},
+{
+"w": "tak",
+"s": 296.96,
+"e": 297.13
+},
+{
+"w": "semua",
+"s": 297.14,
+"e": 297.47
+},
+{
+"w": "cadangan",
+"s": 297.48,
+"e": 297.93
+},
+{
+"w": "AI",
+"s": 298.12,
+"e": 298.21
+},
+{
+"w": "tepat",
+"s": 298.9,
+"e": 299.31
+},
+{
+"w": "ataupun",
+"s": 299.38,
+"e": 299.79
+},
+{
+"w": "sesuai.",
+"s": 299.8,
+"e": 300.27
+}
+],
+"s": 292.02,
+"e": 300.27
+},
+{
+"spk": "MEI",
+"text": "Jadi aspek keaslian idea dan juga etika penggunaan AI juga perlu diberikan perhatian.",
+"note": "Tambahan",
+"words": [
+{
+"w": "Jadi",
+"s": 300.78,
+"e": 301.11
+},
+{
+"w": "aspek",
+"s": 301.22,
+"e": 301.57
+},
+{
+"w": "keaslian",
+"s": 301.58,
+"e": 302.19
+},
+{
+"w": "idea",
+"s": 302.26,
+"e": 302.57
+},
+{
+"w": "dan",
+"s": 302.66,
+"e": 302.8
+},
+{
+"w": "juga",
+"s": 302.8,
+"e": 303.03
+},
+{
+"w": "etika",
+"s": 303.08,
+"e": 303.51
+},
+{
+"w": "penggunaan",
+"s": 303.58,
+"e": 304.03
+},
+{
+"w": "AI",
+"s": 304.12,
+"e": 304.24
+},
+{
+"w": "juga",
+"s": 304.24,
+"e": 304.49
+},
+{
+"w": "perlu",
+"s": 304.54,
+"e": 304.79
+},
+{
+"w": "diberikan",
+"s": 304.82,
+"e": 305.29
+},
+{
+"w": "perhatian.",
+"s": 305.3,
+"e": 305.83
+}
+],
+"s": 300.78,
+"e": 305.83
+},
+{
+"spk": "AMEERA",
+"text": "Tapi Mei, setahu saya berus dan canting tak buat keputusan sendiri.",
+"note": "HOOK: sanggahan. Jangan rapatkan terlalu ketat",
+"words": [
+{
+"w": "Tapi",
+"s": 307.4,
+"e": 307.71
+},
+{
+"w": "Mei,",
+"s": 307.76,
+"e": 307.93
+},
+{
+"w": "setahu",
+"s": 308.46,
+"e": 308.77
+},
+{
+"w": "saya",
+"s": 308.78,
+"e": 309.11
+},
+{
+"w": "berus",
+"s": 309.4,
+"e": 309.78
+},
+{
+"w": "dan",
+"s": 309.78,
+"e": 309.91
+},
+{
+"w": "canting",
+"s": 309.96,
+"e": 310.49
+},
+{
+"w": "tak",
+"s": 310.64,
+"e": 310.81
+},
+{
+"w": "buat",
+"s": 310.82,
+"e": 311.04
+},
+{
+"w": "keputusan",
+"s": 311.04,
+"e": 311.48
+},
+{
+"w": "sendiri.",
+"s": 311.48,
+"e": 311.83
+}
+],
+"s": 307.4,
+"e": 311.83
+},
+{
+"spk": "AMEERA",
+"text": "AI yang tentukan bentuk akhir garisan dan susunan motif.",
+"note": "",
+"words": [
+{
+"w": "AI",
+"s": 312.58,
+"e": 312.67
+},
+{
+"w": "yang",
+"s": 312.72,
+"e": 312.86
+},
+{
+"w": "tentukan",
+"s": 312.86,
+"e": 313.45
+},
+{
+"w": "bentuk",
+"s": 313.92,
+"e": 314.35
+},
+{
+"w": "akhir",
+"s": 314.36,
+"e": 314.6
+},
+{
+"w": "garisan",
+"s": 314.6,
+"e": 315.04
+},
+{
+"w": "dan",
+"s": 315.04,
+"e": 315.18
+},
+{
+"w": "susunan",
+"s": 315.18,
+"e": 315.55
+},
+{
+"w": "motif.",
+"s": 315.58,
+"e": 315.93
+}
+],
+"s": 312.58,
+"e": 315.93
+},
+{
+"spk": "AMEERA",
+"text": "Usaha kita sebagai pengguna juga mungkin cuma (um) beberapa saat untuk menaip.",
+"note": "Buang \"um\"",
+"words": [
+{
+"w": "Usaha",
+"s": 316.46,
+"e": 316.87
+},
+{
+"w": "kita",
+"s": 317.1,
+"e": 317.38
+},
+{
+"w": "sebagai",
+"s": 317.38,
+"e": 317.66
+},
+{
+"w": "pengguna",
+"s": 317.66,
+"e": 318.03
+},
+{
+"w": "juga",
+"s": 318.04,
+"e": 318.29
+},
+{
+"w": "mungkin",
+"s": 318.3,
+"e": 318.77
+},
+{
+"w": "cuma",
+"s": 318.92,
+"e": 319.21
+},
+{
+"w": "(um)",
+"s": 319.24,
+"e": 319.33
+},
+{
+"w": "beberapa",
+"s": 319.78,
+"e": 320.37
+},
+{
+"w": "saat",
+"s": 320.4,
+"e": 320.73
+},
+{
+"w": "untuk",
+"s": 320.8,
+"e": 321.04
+},
+{
+"w": "menaip.",
+"s": 321.04,
+"e": 321.37
+}
+],
+"s": 316.46,
+"e": 321.37
+},
+{
+"spk": "MEI",
+"text": "Saya setuju dengan perkara tersebut.",
+"note": "",
+"words": [
+{
+"w": "Saya",
+"s": 322.82,
+"e": 323.03
+},
+{
+"w": "setuju",
+"s": 323.06,
+"e": 323.49
+},
+{
+"w": "dengan",
+"s": 323.54,
+"e": 323.76
+},
+{
+"w": "perkara",
+"s": 323.76,
+"e": 324.09
+},
+{
+"w": "tersebut.",
+"s": 324.12,
+"e": 324.55
+}
+],
+"s": 322.82,
+"e": 324.55
+},
+{
+"spk": "MEI",
+"text": "Pada saya, terdapat perbezaan antara individu yang hanya memberikan arahan ringkas kepada AI dengan individu yang benar-benar mengolah hasil AI berulang kali sehingga menghasilkan sebuah karya yang lengkap.",
+"note": "",
+"words": [
+{
+"w": "Pada",
+"s": 325.0,
+"e": 325.25
+},
+{
+"w": "saya,",
+"s": 325.26,
+"e": 325.63
+},
+{
+"w": "terdapat",
+"s": 325.78,
+"e": 326.23
+},
+{
+"w": "perbezaan",
+"s": 326.24,
+"e": 326.83
+},
+{
+"w": "antara",
+"s": 326.88,
+"e": 327.23
+},
+{
+"w": "individu",
+"s": 327.26,
+"e": 327.81
+},
+{
+"w": "yang",
+"s": 327.96,
+"e": 328.15
+},
+{
+"w": "hanya",
+"s": 328.16,
+"e": 328.45
+},
+{
+"w": "memberikan",
+"s": 328.48,
+"e": 328.97
+},
+{
+"w": "arahan",
+"s": 329.0,
+"e": 329.33
+},
+{
+"w": "ringkas",
+"s": 329.4,
+"e": 329.75
+},
+{
+"w": "kepada",
+"s": 329.78,
+"e": 330.13
+},
+{
+"w": "AI",
+"s": 330.18,
+"e": 330.59
+},
+{
+"w": "dengan",
+"s": 330.94,
+"e": 331.25
+},
+{
+"w": "individu",
+"s": 331.28,
+"e": 331.73
+},
+{
+"w": "yang",
+"s": 331.74,
+"e": 331.91
+},
+{
+"w": "benar-benar",
+"s": 331.94,
+"e": 332.59
+},
+{
+"w": "mengolah",
+"s": 332.62,
+"e": 333.12
+},
+{
+"w": "hasil",
+"s": 333.12,
+"e": 333.47
+},
+{
+"w": "AI",
+"s": 333.5,
+"e": 333.81
+},
+{
+"w": "berulang",
+"s": 333.86,
+"e": 334.3
+},
+{
+"w": "kali",
+"s": 334.3,
+"e": 334.61
+},
+{
+"w": "sehingga",
+"s": 334.7,
+"e": 335.15
+},
+{
+"w": "menghasilkan",
+"s": 335.28,
+"e": 336.15
+},
+{
+"w": "sebuah",
+"s": 336.52,
+"e": 336.87
+},
+{
+"w": "karya",
+"s": 336.88,
+"e": 337.23
+},
+{
+"w": "yang",
+"s": 337.24,
+"e": 337.38
+},
+{
+"w": "lengkap.",
+"s": 337.38,
+"e": 337.79
+}
+],
+"s": 325.0,
+"e": 337.79
+},
+{
+"spk": "MEI",
+"text": "Jadi proses kreativiti bukan sekadar memberikan arahan, tetapi juga melibatkan usaha, idea dan juga pertimbangan manusia untuk mendapatkan hasil yang terbaik.",
+"note": "Ayat kedua ialah tambahan",
+"words": [
+{
+"w": "Jadi",
+"s": 338.12,
+"e": 338.41
+},
+{
+"w": "proses",
+"s": 338.48,
+"e": 338.87
+},
+{
+"w": "kreativiti",
+"s": 338.88,
+"e": 339.47
+},
+{
+"w": "bukan",
+"s": 339.54,
+"e": 339.84
+},
+{
+"w": "sekadar",
+"s": 339.84,
+"e": 340.19
+},
+{
+"w": "memberikan",
+"s": 340.22,
+"e": 340.73
+},
+{
+"w": "arahan,",
+"s": 340.76,
+"e": 341.19
+},
+{
+"w": "tetapi",
+"s": 341.5,
+"e": 341.93
+},
+{
+"w": "juga",
+"s": 341.96,
+"e": 342.23
+},
+{
+"w": "melibatkan",
+"s": 342.34,
+"e": 342.97
+},
+{
+"w": "usaha,",
+"s": 343.0,
+"e": 343.72
+},
+{
+"w": "idea",
+"s": 343.72,
+"e": 344.03
+},
+{
+"w": "dan",
+"s": 344.12,
+"e": 344.28
+},
+{
+"w": "juga",
+"s": 344.28,
+"e": 344.53
+},
+{
+"w": "pertimbangan",
+"s": 344.62,
+"e": 345.23
+},
+{
+"w": "manusia",
+"s": 345.24,
+"e": 345.73
+},
+{
+"w": "untuk",
+"s": 346.1,
+"e": 346.36
+},
+{
+"w": "mendapatkan",
+"s": 346.36,
+"e": 346.85
+},
+{
+"w": "hasil",
+"s": 346.86,
+"e": 347.21
+},
+{
+"w": "yang",
+"s": 347.22,
+"e": 347.41
+},
+{
+"w": "terbaik.",
+"s": 347.44,
+"e": 347.89
+}
+],
+"s": 338.12,
+"e": 347.89
+},
+{
+"spk": "AINA",
+"text": "(um) Jadi sekarang saya nak bawa satu lagi suara yang selalu dilupakan, iaitu komuniti warisan.",
+"note": "Buang \"um\" dan jeda 1.7 s. Stinger ringan",
+"words": [
+{
+"w": "(um)",
+"s": 349.98,
+"e": 350.07
+},
+{
+"w": "Jadi",
+"s": 350.18,
+"e": 350.41
+},
+{
+"w": "sekarang",
+"s": 350.44,
+"e": 350.89
+},
+{
+"w": "saya",
+"s": 351.06,
+"e": 351.21
+},
+{
+"w": "nak",
+"s": 351.3,
+"e": 351.49
+},
+{
+"w": "bawa",
+"s": 351.52,
+"e": 351.61
+},
+{
+"w": "satu",
+"s": 351.8,
+"e": 352.05
+},
+{
+"w": "lagi",
+"s": 352.08,
+"e": 352.31
+},
+{
+"w": "suara",
+"s": 352.34,
+"e": 352.81
+},
+{
+"w": "yang",
+"s": 352.84,
+"e": 353.01
+},
+{
+"w": "selalu",
+"s": 353.04,
+"e": 353.29
+},
+{
+"w": "dilupakan,",
+"s": 353.42,
+"e": 354.05
+},
+{
+"w": "iaitu",
+"s": 354.46,
+"e": 354.87
+},
+{
+"w": "komuniti",
+"s": 354.96,
+"e": 355.57
+},
+{
+"w": "warisan.",
+"s": 355.6,
+"e": 356.11
+}
+],
+"s": 349.98,
+"e": 356.11
+},
+{
+"spk": "AINA",
+"text": "Motif batik macam pucuk rebung, awan larat dan bunga cengkih bukan dicipta oleh seorang individu.",
+"note": "Tiga motif dilukis",
+"words": [
+{
+"w": "Motif",
+"s": 356.44,
+"e": 356.8
+},
+{
+"w": "batik",
+"s": 356.8,
+"e": 357.17
+},
+{
+"w": "macam",
+"s": 357.22,
+"e": 357.61
+},
+{
+"w": "pucuk",
+"s": 357.72,
+"e": 358.08
+},
+{
+"w": "rebung,",
+"s": 358.08,
+"e": 358.65
+},
+{
+"w": "awan",
+"s": 358.76,
+"e": 359.04
+},
+{
+"w": "larat",
+"s": 359.04,
+"e": 359.48
+},
+{
+"w": "dan",
+"s": 359.48,
+"e": 359.65
+},
+{
+"w": "bunga",
+"s": 359.66,
+"e": 359.91
+},
+{
+"w": "cengkih",
+"s": 359.94,
+"e": 360.33
+},
+{
+"w": "bukan",
+"s": 360.68,
+"e": 360.98
+},
+{
+"w": "dicipta",
+"s": 360.98,
+"e": 361.41
+},
+{
+"w": "oleh",
+"s": 361.5,
+"e": 361.75
+},
+{
+"w": "seorang",
+"s": 361.76,
+"e": 362.04
+},
+{
+"w": "individu.",
+"s": 362.04,
+"e": 362.41
+}
+],
+"s": 356.44,
+"e": 362.41
+},
+{
+"spk": "AINA",
+"text": "Motif-motif ni diwarisi oleh turun-temurun oleh komuniti tukang batik.",
+"note": "",
+"words": [
+{
+"w": "Motif-motif",
+"s": 362.76,
+"e": 363.47
+},
+{
+"w": "ni",
+"s": 363.48,
+"e": 363.6
+},
+{
+"w": "diwarisi",
+"s": 363.6,
+"e": 364.21
+},
+{
+"w": "oleh",
+"s": 364.32,
+"e": 364.69
+},
+{
+"w": "turun-temurun",
+"s": 364.82,
+"e": 365.43
+},
+{
+"w": "oleh",
+"s": 365.58,
+"e": 365.79
+},
+{
+"w": "komuniti",
+"s": 365.8,
+"e": 366.29
+},
+{
+"w": "tukang",
+"s": 366.6,
+"e": 366.86
+},
+{
+"w": "batik.",
+"s": 366.86,
+"e": 367.19
+}
+],
+"s": 362.76,
+"e": 367.19
+},
+{
+"spk": "AINA",
+"text": "Persoalannya, AI belajar daripada mana?",
+"note": "HOOK",
+"words": [
+{
+"w": "Persoalannya,",
+"s": 367.4,
+"e": 368.15
+},
+{
+"w": "AI",
+"s": 368.15,
+"e": 368.24
+},
+{
+"w": "belajar",
+"s": 368.9,
+"e": 369.26
+},
+{
+"w": "daripada",
+"s": 369.26,
+"e": 369.46
+},
+{
+"w": "mana?",
+"s": 369.46,
+"e": 369.73
+}
+],
+"s": 367.4,
+"e": 369.73
+},
+{
+"spk": "AINA",
+"text": "Daripada ribuan imej batik yang ada di internet, termasuk karya tukang-tukang tempatan, mungkin tanpa izin dan tanpa sebarang pengiktirafan.",
+"note": "HOOK sokongan",
+"words": [
+{
+"w": "Daripada",
+"s": 370.1,
+"e": 370.51
+},
+{
+"w": "ribuan",
+"s": 370.54,
+"e": 370.91
+},
+{
+"w": "imej",
+"s": 370.94,
+"e": 371.19
+},
+{
+"w": "batik",
+"s": 371.2,
+"e": 371.56
+},
+{
+"w": "yang",
+"s": 371.56,
+"e": 371.72
+},
+{
+"w": "ada",
+"s": 371.72,
+"e": 371.93
+},
+{
+"w": "di",
+"s": 371.94,
+"e": 372.04
+},
+{
+"w": "internet,",
+"s": 372.04,
+"e": 372.49
+},
+{
+"w": "termasuk",
+"s": 372.56,
+"e": 373.07
+},
+{
+"w": "karya",
+"s": 373.08,
+"e": 373.4
+},
+{
+"w": "tukang-tukang",
+"s": 373.4,
+"e": 373.86
+},
+{
+"w": "tempatan,",
+"s": 373.86,
+"e": 374.39
+},
+{
+"w": "mungkin",
+"s": 374.46,
+"e": 374.77
+},
+{
+"w": "tanpa",
+"s": 374.78,
+"e": 375.05
+},
+{
+"w": "izin",
+"s": 375.1,
+"e": 375.38
+},
+{
+"w": "dan",
+"s": 375.38,
+"e": 375.52
+},
+{
+"w": "tanpa",
+"s": 375.52,
+"e": 375.85
+},
+{
+"w": "sebarang",
+"s": 375.86,
+"e": 376.22
+},
+{
+"w": "pengiktirafan.",
+"s": 376.22,
+"e": 376.65
+}
+],
+"s": 370.1,
+"e": 376.65
+},
+{
+"spk": "AMEERA",
+"text": "Saya setuju tu. Kalau AI hasilkan motif berasaskan warisan kita, kemudian pihak luar pula daftar dan jual sebagai reka bentuk mereka, dan komuniti asal langsung tak dapat apa-apa.",
+"note": "HOOK",
+"words": [
+{
+"w": "Saya",
+"s": 376.66,
+"e": 378.77
+},
+{
+"w": "setuju",
+"s": 378.8,
+"e": 379.15
+},
+{
+"w": "tu.",
+"s": 379.18,
+"e": 379.33
+},
+{
+"w": "Kalau",
+"s": 379.78,
+"e": 380.31
+},
+{
+"w": "AI",
+"s": 380.78,
+"e": 380.87
+},
+{
+"w": "hasilkan",
+"s": 380.96,
+"e": 381.38
+},
+{
+"w": "motif",
+"s": 381.38,
+"e": 381.68
+},
+{
+"w": "berasaskan",
+"s": 381.68,
+"e": 382.08
+},
+{
+"w": "warisan",
+"s": 382.08,
+"e": 382.42
+},
+{
+"w": "kita,",
+"s": 382.42,
+"e": 382.73
+},
+{
+"w": "kemudian",
+"s": 382.86,
+"e": 383.3
+},
+{
+"w": "pihak",
+"s": 383.3,
+"e": 383.55
+},
+{
+"w": "luar",
+"s": 383.58,
+"e": 383.8
+},
+{
+"w": "pula",
+"s": 383.8,
+"e": 383.99
+},
+{
+"w": "daftar",
+"s": 384.06,
+"e": 384.55
+},
+{
+"w": "dan",
+"s": 385.0,
+"e": 385.19
+},
+{
+"w": "jual",
+"s": 385.2,
+"e": 385.45
+},
+{
+"w": "sebagai",
+"s": 385.48,
+"e": 385.86
+},
+{
+"w": "reka",
+"s": 385.86,
+"e": 386.06
+},
+{
+"w": "bentuk",
+"s": 386.06,
+"e": 386.32
+},
+{
+"w": "mereka,",
+"s": 386.32,
+"e": 386.67
+},
+{
+"w": "dan",
+"s": 387.62,
+"e": 387.87
+},
+{
+"w": "komuniti",
+"s": 388.64,
+"e": 389.11
+},
+{
+"w": "asal",
+"s": 389.12,
+"e": 389.41
+},
+{
+"w": "langsung",
+"s": 389.48,
+"e": 389.78
+},
+{
+"w": "tak",
+"s": 389.78,
+"e": 389.9
+},
+{
+"w": "dapat",
+"s": 389.9,
+"e": 390.08
+},
+{
+"w": "apa-apa.",
+"s": 390.08,
+"e": 390.49
+}
+],
+"s": 376.66,
+"e": 390.49
+},
+{
+"spk": "MEI",
+"text": "Hmm, saya juga setuju. Pada saya, isu sebenar bukan sekadar penggunaan AI, tapi juga dari mana AI memperoleh data untuk menghasilkan sesuatu karya dan siapa yang mendapat keuntungan daripadanya.",
+"note": "",
+"words": [
+{
+"w": "Hmm,",
+"s": 391.6,
+"e": 391.69
+},
+{
+"w": "saya",
+"s": 391.76,
+"e": 391.99
+},
+{
+"w": "juga",
+"s": 392.0,
+"e": 392.27
+},
+{
+"w": "setuju.",
+"s": 392.32,
+"e": 392.79
+},
+{
+"w": "Pada",
+"s": 393.32,
+"e": 393.56
+},
+{
+"w": "saya,",
+"s": 393.56,
+"e": 393.85
+},
+{
+"w": "isu",
+"s": 393.94,
+"e": 394.15
+},
+{
+"w": "sebenar",
+"s": 394.16,
+"e": 394.52
+},
+{
+"w": "bukan",
+"s": 394.52,
+"e": 394.75
+},
+{
+"w": "sekadar",
+"s": 394.78,
+"e": 395.17
+},
+{
+"w": "penggunaan",
+"s": 395.18,
+"e": 395.65
+},
+{
+"w": "AI,",
+"s": 395.66,
+"e": 396.05
+},
+{
+"w": "tapi",
+"s": 396.12,
+"e": 396.37
+},
+{
+"w": "juga",
+"s": 396.38,
+"e": 396.61
+},
+{
+"w": "dari",
+"s": 396.62,
+"e": 396.87
+},
+{
+"w": "mana",
+"s": 396.94,
+"e": 397.19
+},
+{
+"w": "AI",
+"s": 397.28,
+"e": 397.59
+},
+{
+"w": "memperoleh",
+"s": 397.64,
+"e": 398.18
+},
+{
+"w": "data",
+"s": 398.18,
+"e": 398.57
+},
+{
+"w": "untuk",
+"s": 399.02,
+"e": 399.24
+},
+{
+"w": "menghasilkan",
+"s": 399.24,
+"e": 399.78
+},
+{
+"w": "sesuatu",
+"s": 399.78,
+"e": 400.22
+},
+{
+"w": "karya",
+"s": 400.22,
+"e": 400.55
+},
+{
+"w": "dan",
+"s": 400.6,
+"e": 400.77
+},
+{
+"w": "siapa",
+"s": 400.78,
+"e": 401.21
+},
+{
+"w": "yang",
+"s": 401.24,
+"e": 401.36
+},
+{
+"w": "mendapat",
+"s": 401.36,
+"e": 401.73
+},
+{
+"w": "keuntungan",
+"s": 401.74,
+"e": 402.2
+},
+{
+"w": "daripadanya.",
+"s": 402.2,
+"e": 402.85
+}
+],
+"s": 391.6,
+"e": 402.85
+},
+{
+"spk": "MEI",
+"text": "Jadi karya asal komuniti perlulah juga dihargai dan penghasilan juga perlulah diberikan pengiktirafan, bukannya hanya sebagai sumber rujukan tanpa penghargaan.",
+"note": "Tambahan",
+"words": [
+{
+"w": "Jadi",
+"s": 403.32,
+"e": 403.63
+},
+{
+"w": "karya",
+"s": 403.76,
+"e": 404.11
+},
+{
+"w": "asal",
+"s": 404.16,
+"e": 404.45
+},
+{
+"w": "komuniti",
+"s": 405.32,
+"e": 406.09
+},
+{
+"w": "perlulah",
+"s": 406.18,
+"e": 406.54
+},
+{
+"w": "juga",
+"s": 406.54,
+"e": 406.77
+},
+{
+"w": "dihargai",
+"s": 406.78,
+"e": 407.37
+},
+{
+"w": "dan",
+"s": 407.44,
+"e": 407.63
+},
+{
+"w": "penghasilan",
+"s": 407.64,
+"e": 408.25
+},
+{
+"w": "juga",
+"s": 408.26,
+"e": 408.55
+},
+{
+"w": "perlulah",
+"s": 408.98,
+"e": 409.43
+},
+{
+"w": "diberikan",
+"s": 409.5,
+"e": 410.09
+},
+{
+"w": "pengiktirafan,",
+"s": 410.1,
+"e": 410.95
+},
+{
+"w": "bukannya",
+"s": 411.0,
+"e": 411.53
+},
+{
+"w": "hanya",
+"s": 411.62,
+"e": 411.95
+},
+{
+"w": "sebagai",
+"s": 412.0,
+"e": 412.41
+},
+{
+"w": "sumber",
+"s": 412.42,
+"e": 412.81
+},
+{
+"w": "rujukan",
+"s": 412.84,
+"e": 413.29
+},
+{
+"w": "tanpa",
+"s": 413.6,
+"e": 413.95
+},
+{
+"w": "penghargaan.",
+"s": 413.98,
+"e": 414.67
+}
+],
+"s": 403.32,
+"e": 414.67
+},
+{
+"spk": "AINA",
+"text": "Jadi mari kita bawa perbincangan ni lebih dekat dengan Malaysia.",
+"note": "Jeda 2.3 s sebelum ini: potong. Stinger",
+"words": [
+{
+"w": "Jadi",
+"s": 417.04,
+"e": 417.33
+},
+{
+"w": "mari",
+"s": 417.58,
+"e": 417.77
+},
+{
+"w": "kita",
+"s": 417.8,
+"e": 418.01
+},
+{
+"w": "bawa",
+"s": 418.02,
+"e": 418.17
+},
+{
+"w": "perbincangan",
+"s": 418.18,
+"e": 418.71
+},
+{
+"w": "ni",
+"s": 418.72,
+"e": 418.81
+},
+{
+"w": "lebih",
+"s": 418.88,
+"e": 419.2
+},
+{
+"w": "dekat",
+"s": 419.2,
+"e": 419.56
+},
+{
+"w": "dengan",
+"s": 419.56,
+"e": 419.78
+},
+{
+"w": "Malaysia.",
+"s": 419.78,
+"e": 420.17
+}
+],
+"s": 417.04,
+"e": 420.17
+},
+{
+"spk": "AINA",
+"text": "Kenapa isu ni penting untuk negara kita secara khusus?",
+"note": "",
+"words": [
+{
+"w": "Kenapa",
+"s": 420.5,
+"e": 420.91
+},
+{
+"w": "isu",
+"s": 421.0,
+"e": 421.23
+},
+{
+"w": "ni",
+"s": 421.24,
+"e": 421.38
+},
+{
+"w": "penting",
+"s": 421.38,
+"e": 421.83
+},
+{
+"w": "untuk",
+"s": 421.86,
+"e": 422.15
+},
+{
+"w": "negara",
+"s": 422.16,
+"e": 422.57
+},
+{
+"w": "kita",
+"s": 422.58,
+"e": 422.85
+},
+{
+"w": "secara",
+"s": 422.88,
+"e": 423.16
+},
+{
+"w": "khusus?",
+"s": 423.16,
+"e": 423.53
+}
+],
+"s": 420.5,
+"e": 423.53
+},
+{
+"spk": "AMEERA",
+"text": "Okey, yang pertama sekali, batik, kita kena tahu, batik adalah identiti negara kita,",
+"note": "Label 1/3",
+"words": [
+{
+"w": "Okey,",
+"s": 424.98,
+"e": 425.74
+},
+{
+"w": "yang",
+"s": 425.74,
+"e": 425.86
+},
+{
+"w": "pertama",
+"s": 425.86,
+"e": 426.19
+},
+{
+"w": "sekali,",
+"s": 426.26,
+"e": 426.71
+},
+{
+"w": "batik,",
+"s": 427.12,
+"e": 427.53
+},
+{
+"w": "kita",
+"s": 427.62,
+"e": 427.82
+},
+{
+"w": "kena",
+"s": 427.82,
+"e": 428.01
+},
+{
+"w": "tahu,",
+"s": 428.02,
+"e": 428.27
+},
+{
+"w": "batik",
+"s": 428.32,
+"e": 428.63
+},
+{
+"w": "adalah",
+"s": 428.64,
+"e": 428.99
+},
+{
+"w": "identiti",
+"s": 429.1,
+"e": 429.47
+},
+{
+"w": "negara",
+"s": 429.48,
+"e": 429.77
+},
+{
+"w": "kita,",
+"s": 429.78,
+"e": 430.07
+}
+],
+"s": 424.98,
+"e": 430.07
+},
+{
+"spk": "AMEERA",
+"text": "yang mana ianya dipakai di majlis- (er) di majlis rasmi, di pejabat kerajaan, malah menjadi simbol Malaysia di mata dunia.",
+"note": "Ulangan \"di majlis\": buang yang pertama",
+"words": [
+{
+"w": "yang",
+"s": 430.84,
+"e": 430.98
+},
+{
+"w": "mana",
+"s": 430.98,
+"e": 431.27
+},
+{
+"w": "ianya",
+"s": 431.36,
+"e": 431.73
+},
+{
+"w": "dipakai",
+"s": 431.78,
+"e": 432.34
+},
+{
+"w": "di",
+"s": 432.34,
+"e": 432.44
+},
+{
+"w": "majlis-",
+"s": 432.44,
+"e": 432.76
+},
+{
+"w": "(er)",
+"s": 432.76,
+"e": 432.85
+},
+{
+"w": "di",
+"s": 433.18,
+"e": 433.35
+},
+{
+"w": "majlis",
+"s": 433.4,
+"e": 433.8
+},
+{
+"w": "rasmi,",
+"s": 433.8,
+"e": 434.25
+},
+{
+"w": "di",
+"s": 434.7,
+"e": 434.82
+},
+{
+"w": "pejabat",
+"s": 434.82,
+"e": 435.11
+},
+{
+"w": "kerajaan,",
+"s": 435.12,
+"e": 435.67
+},
+{
+"w": "malah",
+"s": 435.68,
+"e": 436.06
+},
+{
+"w": "menjadi",
+"s": 436.06,
+"e": 436.41
+},
+{
+"w": "simbol",
+"s": 436.42,
+"e": 436.74
+},
+{
+"w": "Malaysia",
+"s": 436.74,
+"e": 437.09
+},
+{
+"w": "di",
+"s": 437.1,
+"e": 437.2
+},
+{
+"w": "mata",
+"s": 437.2,
+"e": 437.41
+},
+{
+"w": "dunia.",
+"s": 437.42,
+"e": 437.71
+}
+],
+"s": 430.84,
+"e": 437.71
+},
+{
+"spk": "AMEERA",
+"text": "Kalau keaslian batik terhakis kerana (um) lambakan motif AI yang tak- yang tidak berakar pada tradisi, dekat sini kita boleh hilang sesuatu yang sangat bernilai.",
+"note": "Ulangan \"yang tak\": buang",
+"words": [
+{
+"w": "Kalau",
+"s": 438.32,
+"e": 438.83
+},
+{
+"w": "keaslian",
+"s": 438.86,
+"e": 439.42
+},
+{
+"w": "batik",
+"s": 439.42,
+"e": 439.69
+},
+{
+"w": "terhakis",
+"s": 439.7,
+"e": 440.31
+},
+{
+"w": "kerana",
+"s": 440.34,
+"e": 440.79
+},
+{
+"w": "(um)",
+"s": 441.54,
+"e": 441.63
+},
+{
+"w": "lambakan",
+"s": 441.72,
+"e": 442.17
+},
+{
+"w": "motif",
+"s": 442.22,
+"e": 442.55
+},
+{
+"w": "AI",
+"s": 442.72,
+"e": 442.81
+},
+{
+"w": "yang",
+"s": 442.82,
+"e": 442.96
+},
+{
+"w": "tak-",
+"s": 442.96,
+"e": 443.07
+},
+{
+"w": "yang",
+"s": 443.36,
+"e": 443.57
+},
+{
+"w": "tidak",
+"s": 443.58,
+"e": 443.86
+},
+{
+"w": "berakar",
+"s": 443.86,
+"e": 444.29
+},
+{
+"w": "pada",
+"s": 444.32,
+"e": 444.53
+},
+{
+"w": "tradisi,",
+"s": 444.56,
+"e": 444.99
+},
+{
+"w": "dekat",
+"s": 445.48,
+"e": 445.7
+},
+{
+"w": "sini",
+"s": 445.7,
+"e": 445.89
+},
+{
+"w": "kita",
+"s": 445.96,
+"e": 446.17
+},
+{
+"w": "boleh",
+"s": 446.18,
+"e": 446.34
+},
+{
+"w": "hilang",
+"s": 446.34,
+"e": 446.72
+},
+{
+"w": "sesuatu",
+"s": 446.72,
+"e": 447.17
+},
+{
+"w": "yang",
+"s": 447.18,
+"e": 447.32
+},
+{
+"w": "sangat",
+"s": 447.32,
+"e": 447.64
+},
+{
+"w": "bernilai.",
+"s": 447.64,
+"e": 448.13
+}
+],
+"s": 438.32,
+"e": 448.13
+},
+{
+"spk": "MEI",
+"text": "Yang kedua, pada pandangan saya, perkara ini sangat penting terutamanya bagi usahawan batik kecil yang mungkin kurang memahami cara melindungi hasil reka bentuk mereka.",
+"note": "Label 2/3",
+"words": [
+{
+"w": "Yang",
+"s": 449.68,
+"e": 449.87
+},
+{
+"w": "kedua,",
+"s": 449.9,
+"e": 450.35
+},
+{
+"w": "pada",
+"s": 450.96,
+"e": 451.23
+},
+{
+"w": "pandangan",
+"s": 451.26,
+"e": 451.62
+},
+{
+"w": "saya,",
+"s": 451.62,
+"e": 451.95
+},
+{
+"w": "perkara",
+"s": 452.04,
+"e": 452.41
+},
+{
+"w": "ini",
+"s": 452.42,
+"e": 452.55
+},
+{
+"w": "sangat",
+"s": 452.56,
+"e": 452.82
+},
+{
+"w": "penting",
+"s": 452.82,
+"e": 453.2
+},
+{
+"w": "terutamanya",
+"s": 453.2,
+"e": 453.72
+},
+{
+"w": "bagi",
+"s": 453.72,
+"e": 453.97
+},
+{
+"w": "usahawan",
+"s": 454.0,
+"e": 454.34
+},
+{
+"w": "batik",
+"s": 454.34,
+"e": 454.83
+},
+{
+"w": "kecil",
+"s": 454.96,
+"e": 455.55
+},
+{
+"w": "yang",
+"s": 455.58,
+"e": 455.75
+},
+{
+"w": "mungkin",
+"s": 455.76,
+"e": 456.05
+},
+{
+"w": "kurang",
+"s": 456.06,
+"e": 456.36
+},
+{
+"w": "memahami",
+"s": 456.36,
+"e": 456.93
+},
+{
+"w": "cara",
+"s": 457.34,
+"e": 457.67
+},
+{
+"w": "melindungi",
+"s": 457.72,
+"e": 458.31
+},
+{
+"w": "hasil",
+"s": 458.38,
+"e": 458.78
+},
+{
+"w": "reka",
+"s": 458.78,
+"e": 459.05
+},
+{
+"w": "bentuk",
+"s": 459.06,
+"e": 459.36
+},
+{
+"w": "mereka.",
+"s": 459.36,
+"e": 459.73
+}
+],
+"s": 449.68,
+"e": 459.73
+},
+{
+"spk": "MEI",
+"text": "Tanpa perlindungan harta intelek, karya mereka mudah ditiru oleh pihak lain, termasuk penggunaan AI.",
+"note": "",
+"words": [
+{
+"w": "Tanpa",
+"s": 459.86,
+"e": 460.21
+},
+{
+"w": "perlindungan",
+"s": 460.22,
+"e": 460.81
+},
+{
+"w": "harta",
+"s": 460.84,
+"e": 461.19
+},
+{
+"w": "intelek,",
+"s": 461.22,
+"e": 461.73
+},
+{
+"w": "karya",
+"s": 462.1,
+"e": 462.43
+},
+{
+"w": "mereka",
+"s": 462.44,
+"e": 462.73
+},
+{
+"w": "mudah",
+"s": 462.74,
+"e": 463.05
+},
+{
+"w": "ditiru",
+"s": 463.06,
+"e": 463.53
+},
+{
+"w": "oleh",
+"s": 463.62,
+"e": 463.87
+},
+{
+"w": "pihak",
+"s": 463.88,
+"e": 464.19
+},
+{
+"w": "lain,",
+"s": 464.2,
+"e": 464.51
+},
+{
+"w": "termasuk",
+"s": 464.58,
+"e": 465.13
+},
+{
+"w": "penggunaan",
+"s": 465.42,
+"e": 465.95
+},
+{
+"w": "AI.",
+"s": 466.1,
+"e": 466.27
+}
+],
+"s": 459.86,
+"e": 466.27
+},
+{
+"spk": "MEI",
+"text": "Jadi inisiatif seperti Klinik Harta Intelek MyIPO sangat membantu dalam memberikan pendedahan dan juga kesedaran tentang cara melindungi hak serta hasil karya mereka.",
+"note": "",
+"words": [
+{
+"w": "Jadi",
+"s": 466.64,
+"e": 466.95
+},
+{
+"w": "inisiatif",
+"s": 467.06,
+"e": 467.71
+},
+{
+"w": "seperti",
+"s": 467.72,
+"e": 468.11
+},
+{
+"w": "Klinik",
+"s": 468.18,
+"e": 468.59
+},
+{
+"w": "Harta",
+"s": 468.62,
+"e": 468.91
+},
+{
+"w": "Intelek",
+"s": 468.94,
+"e": 469.43
+},
+{
+"w": "MyIPO",
+"s": 469.74,
+"e": 470.59
+},
+{
+"w": "sangat",
+"s": 470.72,
+"e": 471.04
+},
+{
+"w": "membantu",
+"s": 471.04,
+"e": 471.55
+},
+{
+"w": "dalam",
+"s": 471.6,
+"e": 471.86
+},
+{
+"w": "memberikan",
+"s": 471.86,
+"e": 472.27
+},
+{
+"w": "pendedahan",
+"s": 472.3,
+"e": 472.87
+},
+{
+"w": "dan",
+"s": 472.88,
+"e": 473.02
+},
+{
+"w": "juga",
+"s": 473.02,
+"e": 473.29
+},
+{
+"w": "kesedaran",
+"s": 473.36,
+"e": 474.03
+},
+{
+"w": "tentang",
+"s": 474.32,
+"e": 474.63
+},
+{
+"w": "cara",
+"s": 474.66,
+"e": 474.93
+},
+{
+"w": "melindungi",
+"s": 474.94,
+"e": 475.43
+},
+{
+"w": "hak",
+"s": 475.48,
+"e": 475.77
+},
+{
+"w": "serta",
+"s": 475.82,
+"e": 476.19
+},
+{
+"w": "hasil",
+"s": 476.66,
+"e": 477.05
+},
+{
+"w": "karya",
+"s": 477.08,
+"e": 477.39
+},
+{
+"w": "mereka.",
+"s": 477.42,
+"e": 477.79
+}
+],
+"s": 466.64,
+"e": 477.79
+},
+{
+"spk": "AINA",
+"text": "Dan ketiga, dari sudut undang-undang. Undang-undang harta intelek kita, macam di kebanyakan negara, dibina dengan andaian bahawa pencipta ialah manusia.",
+"note": "Label 3/3",
+"words": [
+{
+"w": "Dan",
+"s": 479.14,
+"e": 479.33
+},
+{
+"w": "ketiga,",
+"s": 479.34,
+"e": 479.73
+},
+{
+"w": "dari",
+"s": 479.96,
+"e": 480.25
+},
+{
+"w": "sudut",
+"s": 480.28,
+"e": 480.53
+},
+{
+"w": "undang-undang.",
+"s": 480.6,
+"e": 481.21
+},
+{
+"w": "Undang-undang",
+"s": 481.54,
+"e": 482.02
+},
+{
+"w": "harta",
+"s": 482.02,
+"e": 482.33
+},
+{
+"w": "intelek",
+"s": 482.34,
+"e": 482.64
+},
+{
+"w": "kita,",
+"s": 482.64,
+"e": 482.93
+},
+{
+"w": "macam",
+"s": 483.06,
+"e": 483.47
+},
+{
+"w": "di",
+"s": 483.54,
+"e": 483.64
+},
+{
+"w": "kebanyakan",
+"s": 483.64,
+"e": 484.0
+},
+{
+"w": "negara,",
+"s": 484.0,
+"e": 484.35
+},
+{
+"w": "dibina",
+"s": 484.38,
+"e": 484.85
+},
+{
+"w": "dengan",
+"s": 484.9,
+"e": 485.21
+},
+{
+"w": "andaian",
+"s": 485.28,
+"e": 485.69
+},
+{
+"w": "bahawa",
+"s": 485.72,
+"e": 486.09
+},
+{
+"w": "pencipta",
+"s": 486.16,
+"e": 486.69
+},
+{
+"w": "ialah",
+"s": 486.86,
+"e": 487.01
+},
+{
+"w": "manusia.",
+"s": 487.02,
+"e": 487.47
+}
+],
+"s": 479.14,
+"e": 487.47
+},
+{
+"spk": "AINA",
+"text": "Bila AI terlibat, persoalan pemilikan dan tanggungjawab jadi tak jelas. Ini cabaran yang perlu ditangani oleh pembuat dasar.",
+"note": "",
+"words": [
+{
+"w": "Bila",
+"s": 487.86,
+"e": 488.35
+},
+{
+"w": "AI",
+"s": 488.46,
+"e": 488.59
+},
+{
+"w": "terlibat,",
+"s": 489.04,
+"e": 489.51
+},
+{
+"w": "persoalan",
+"s": 489.6,
+"e": 490.21
+},
+{
+"w": "pemilikan",
+"s": 490.22,
+"e": 490.76
+},
+{
+"w": "dan",
+"s": 490.76,
+"e": 490.9
+},
+{
+"w": "tanggungjawab",
+"s": 490.9,
+"e": 491.51
+},
+{
+"w": "jadi",
+"s": 491.52,
+"e": 491.81
+},
+{
+"w": "tak",
+"s": 491.82,
+"e": 491.96
+},
+{
+"w": "jelas.",
+"s": 491.96,
+"e": 492.33
+},
+{
+"w": "Ini",
+"s": 492.72,
+"e": 492.97
+},
+{
+"w": "cabaran",
+"s": 493.0,
+"e": 493.4
+},
+{
+"w": "yang",
+"s": 493.4,
+"e": 493.54
+},
+{
+"w": "perlu",
+"s": 493.54,
+"e": 493.81
+},
+{
+"w": "ditangani",
+"s": 493.82,
+"e": 494.33
+},
+{
+"w": "oleh",
+"s": 494.46,
+"e": 494.71
+},
+{
+"w": "pembuat",
+"s": 494.72,
+"e": 495.0
+},
+{
+"w": "dasar.",
+"s": 495.0,
+"e": 495.31
+}
+],
+"s": 487.86,
+"e": 495.31
+},
+{
+"spk": "AMEERA",
+"text": "Tapi (um) saya rasa ini juga satu peluang yang besar untuk kita.",
+"note": "Buang \"um\"",
+"words": [
+{
+"w": "Tapi",
+"s": 497.38,
+"e": 497.75
+},
+{
+"w": "(um)",
+"s": 497.96,
+"e": 498.21
+},
+{
+"w": "saya",
+"s": 498.3,
+"e": 498.59
+},
+{
+"w": "rasa",
+"s": 498.6,
+"e": 498.93
+},
+{
+"w": "ini",
+"s": 499.0,
+"e": 499.23
+},
+{
+"w": "juga",
+"s": 499.24,
+"e": 499.53
+},
+{
+"w": "satu",
+"s": 499.7,
+"e": 499.99
+},
+{
+"w": "peluang",
+"s": 500.0,
+"e": 500.37
+},
+{
+"w": "yang",
+"s": 500.38,
+"e": 500.5
+},
+{
+"w": "besar",
+"s": 500.5,
+"e": 500.74
+},
+{
+"w": "untuk",
+"s": 500.74,
+"e": 500.91
+},
+{
+"w": "kita.",
+"s": 500.94,
+"e": 501.21
+}
+],
+"s": 497.38,
+"e": 501.21
+},
+{
+"spk": "AMEERA",
+"text": "Kalau kita jelas tentang peraturan di mana, jadi AI boleh bantu memperkenalkan batik Malaysia ke pasaran antarabangsa tanpa mengorbankan keasliannya.",
+"note": "\"di mana, jadi\" janggal tetapi bersambung: kekalkan",
+"words": [
+{
+"w": "Kalau",
+"s": 501.66,
+"e": 502.07
+},
+{
+"w": "kita",
+"s": 502.1,
+"e": 502.41
+},
+{
+"w": "jelas",
+"s": 502.44,
+"e": 502.79
+},
+{
+"w": "tentang",
+"s": 502.8,
+"e": 503.17
+},
+{
+"w": "peraturan",
+"s": 503.26,
+"e": 503.91
+},
+{
+"w": "di",
+"s": 504.34,
+"e": 504.46
+},
+{
+"w": "mana,",
+"s": 504.46,
+"e": 504.71
+},
+{
+"w": "jadi",
+"s": 505.54,
+"e": 505.81
+},
+{
+"w": "AI",
+"s": 505.86,
+"e": 506.27
+},
+{
+"w": "boleh",
+"s": 506.32,
+"e": 506.58
+},
+{
+"w": "bantu",
+"s": 506.58,
+"e": 506.95
+},
+{
+"w": "memperkenalkan",
+"s": 506.98,
+"e": 507.66
+},
+{
+"w": "batik",
+"s": 507.66,
+"e": 507.87
+},
+{
+"w": "Malaysia",
+"s": 507.96,
+"e": 508.09
+},
+{
+"w": "ke",
+"s": 508.32,
+"e": 508.42
+},
+{
+"w": "pasaran",
+"s": 508.42,
+"e": 508.78
+},
+{
+"w": "antarabangsa",
+"s": 508.78,
+"e": 509.41
+},
+{
+"w": "tanpa",
+"s": 509.82,
+"e": 510.19
+},
+{
+"w": "mengorbankan",
+"s": 510.22,
+"e": 510.83
+},
+{
+"w": "keasliannya.",
+"s": 510.98,
+"e": 511.47
+}
+],
+"s": 501.66,
+"e": 511.47
+},
+{
+"spk": "MEI",
+"text": "Saya setuju, dan AI juga boleh dimanfaatkan untuk memelihara warisan budaya, contohnya dengan mendokumentasikan motif batik tradisional dalam bentuk digital supaya dapat disimpan dan juga diwarisi oleh generasi akan datang.",
+"note": "",
+"words": [
+{
+"w": "Saya",
+"s": 513.4,
+"e": 513.57
+},
+{
+"w": "setuju,",
+"s": 513.7,
+"e": 514.21
+},
+{
+"w": "dan",
+"s": 514.32,
+"e": 514.53
+},
+{
+"w": "AI",
+"s": 514.58,
+"e": 514.67
+},
+{
+"w": "juga",
+"s": 514.84,
+"e": 515.09
+},
+{
+"w": "boleh",
+"s": 515.1,
+"e": 515.34
+},
+{
+"w": "dimanfaatkan",
+"s": 515.34,
+"e": 516.03
+},
+{
+"w": "untuk",
+"s": 516.06,
+"e": 516.33
+},
+{
+"w": "memelihara",
+"s": 516.34,
+"e": 516.99
+},
+{
+"w": "warisan",
+"s": 517.0,
+"e": 517.42
+},
+{
+"w": "budaya,",
+"s": 517.42,
+"e": 517.83
+},
+{
+"w": "contohnya",
+"s": 517.92,
+"e": 518.49
+},
+{
+"w": "dengan",
+"s": 518.62,
+"e": 518.95
+},
+{
+"w": "mendokumentasikan",
+"s": 519.28,
+"e": 520.75
+},
+{
+"w": "motif",
+"s": 520.86,
+"e": 521.23
+},
+{
+"w": "batik",
+"s": 521.24,
+"e": 521.53
+},
+{
+"w": "tradisional",
+"s": 521.56,
+"e": 522.19
+},
+{
+"w": "dalam",
+"s": 522.22,
+"e": 522.46
+},
+{
+"w": "bentuk",
+"s": 522.46,
+"e": 522.74
+},
+{
+"w": "digital",
+"s": 522.74,
+"e": 523.17
+},
+{
+"w": "supaya",
+"s": 523.64,
+"e": 524.01
+},
+{
+"w": "dapat",
+"s": 524.04,
+"e": 524.31
+},
+{
+"w": "disimpan",
+"s": 524.34,
+"e": 525.1
+},
+{
+"w": "dan",
+"s": 525.1,
+"e": 525.26
+},
+{
+"w": "juga",
+"s": 525.26,
+"e": 525.51
+},
+{
+"w": "diwarisi",
+"s": 525.56,
+"e": 526.21
+},
+{
+"w": "oleh",
+"s": 526.26,
+"e": 526.49
+},
+{
+"w": "generasi",
+"s": 526.5,
+"e": 527.03
+},
+{
+"w": "akan",
+"s": 527.04,
+"e": 527.31
+},
+{
+"w": "datang.",
+"s": 527.32,
+"e": 527.73
+}
+],
+"s": 513.4,
+"e": 527.73
+},
+{
+"spk": "MEI",
+"text": "Namun, komuniti asal juga perlulah dilibatkan dalam proses tersebut dan diberikan pengiktirafan sewajarnya.",
+"note": "",
+"words": [
+{
+"w": "Namun,",
+"s": 528.1,
+"e": 528.57
+},
+{
+"w": "komuniti",
+"s": 529.38,
+"e": 530.07
+},
+{
+"w": "asal",
+"s": 530.14,
+"e": 530.46
+},
+{
+"w": "juga",
+"s": 530.46,
+"e": 530.73
+},
+{
+"w": "perlulah",
+"s": 530.74,
+"e": 531.15
+},
+{
+"w": "dilibatkan",
+"s": 531.16,
+"e": 531.73
+},
+{
+"w": "dalam",
+"s": 531.74,
+"e": 532.0
+},
+{
+"w": "proses",
+"s": 532.0,
+"e": 532.41
+},
+{
+"w": "tersebut",
+"s": 532.42,
+"e": 532.88
+},
+{
+"w": "dan",
+"s": 532.88,
+"e": 533.04
+},
+{
+"w": "diberikan",
+"s": 533.04,
+"e": 533.53
+},
+{
+"w": "pengiktirafan",
+"s": 533.8,
+"e": 534.67
+},
+{
+"w": "sewajarnya.",
+"s": 534.72,
+"e": 535.41
+}
+],
+"s": 528.1,
+"e": 535.41
+},
+{
+"spk": "AINA",
+"text": "Baik, jadi kita pun dah sampai di penghujung perbincangan. Jadi saya nak minta setiap panel bagi satu cadangan.",
+"note": "Stinger. Jeda 1.7 s sebelum ini: potong",
+"words": [
+{
+"w": "Baik,",
+"s": 537.16,
+"e": 537.57
+},
+{
+"w": "jadi",
+"s": 537.74,
+"e": 538.05
+},
+{
+"w": "kita",
+"s": 538.08,
+"e": 538.37
+},
+{
+"w": "pun",
+"s": 538.4,
+"e": 538.56
+},
+{
+"w": "dah",
+"s": 538.56,
+"e": 538.67
+},
+{
+"w": "sampai",
+"s": 538.72,
+"e": 539.23
+},
+{
+"w": "di",
+"s": 539.24,
+"e": 539.34
+},
+{
+"w": "penghujung",
+"s": 539.34,
+"e": 539.7
+},
+{
+"w": "perbincangan.",
+"s": 539.7,
+"e": 540.37
+},
+{
+"w": "Jadi",
+"s": 540.7,
+"e": 540.93
+},
+{
+"w": "saya",
+"s": 540.94,
+"e": 541.08
+},
+{
+"w": "nak",
+"s": 541.08,
+"e": 541.22
+},
+{
+"w": "minta",
+"s": 541.22,
+"e": 541.55
+},
+{
+"w": "setiap",
+"s": 541.56,
+"e": 541.84
+},
+{
+"w": "panel",
+"s": 541.84,
+"e": 542.19
+},
+{
+"w": "bagi",
+"s": 542.2,
+"e": 542.43
+},
+{
+"w": "satu",
+"s": 542.44,
+"e": 542.67
+},
+{
+"w": "cadangan.",
+"s": 542.68,
+"e": 543.31
+}
+],
+"s": 537.16,
+"e": 543.31
+},
+{
+"spk": "AINA",
+"text": "So Ameera, boleh bagi cadangan?",
+"note": "",
+"words": [
+{
+"w": "So",
+"s": 543.56,
+"e": 543.71
+},
+{
+"w": "Ameera,",
+"s": 543.76,
+"e": 544.09
+},
+{
+"w": "boleh",
+"s": 544.1,
+"e": 544.32
+},
+{
+"w": "bagi",
+"s": 544.32,
+"e": 544.54
+},
+{
+"w": "cadangan?",
+"s": 544.54,
+"e": 545.03
+}
+],
+"s": 543.56,
+"e": 545.03
+},
+{
+"spk": "AMEERA",
+"text": "Cadangan saya agak ringkas tapi inilah, untuk pereka-pereka muda pada hari ini.",
+"note": "",
+"words": [
+{
+"w": "Cadangan",
+"s": 546.54,
+"e": 546.98
+},
+{
+"w": "saya",
+"s": 546.98,
+"e": 547.25
+},
+{
+"w": "agak",
+"s": 547.28,
+"e": 547.4
+},
+{
+"w": "ringkas",
+"s": 547.4,
+"e": 547.99
+},
+{
+"w": "tapi",
+"s": 548.06,
+"e": 548.33
+},
+{
+"w": "inilah,",
+"s": 548.36,
+"e": 548.73
+},
+{
+"w": "untuk",
+"s": 548.76,
+"e": 549.0
+},
+{
+"w": "pereka-pereka",
+"s": 549.0,
+"e": 549.69
+},
+{
+"w": "muda",
+"s": 549.7,
+"e": 549.99
+},
+{
+"w": "pada",
+"s": 550.44,
+"e": 550.73
+},
+{
+"w": "hari",
+"s": 550.8,
+"e": 550.97
+},
+{
+"w": "ini.",
+"s": 550.98,
+"e": 551.21
+}
+],
+"s": 546.54,
+"e": 551.21
+},
+{
+"spk": "AMEERA",
+"text": "Saya nak minta untuk mereka daftarkan reka bentuk mereka dan simpan rekod proses kreatif,",
+"note": "",
+"words": [
+{
+"w": "Saya",
+"s": 552.32,
+"e": 552.67
+},
+{
+"w": "nak",
+"s": 552.72,
+"e": 552.85
+},
+{
+"w": "minta",
+"s": 552.86,
+"e": 553.13
+},
+{
+"w": "untuk",
+"s": 553.18,
+"e": 553.43
+},
+{
+"w": "mereka",
+"s": 553.44,
+"e": 553.91
+},
+{
+"w": "daftarkan",
+"s": 553.96,
+"e": 554.81
+},
+{
+"w": "reka",
+"s": 555.68,
+"e": 555.95
+},
+{
+"w": "bentuk",
+"s": 556.02,
+"e": 556.36
+},
+{
+"w": "mereka",
+"s": 556.36,
+"e": 556.79
+},
+{
+"w": "dan",
+"s": 556.92,
+"e": 557.09
+},
+{
+"w": "simpan",
+"s": 557.1,
+"e": 557.45
+},
+{
+"w": "rekod",
+"s": 557.5,
+"e": 557.83
+},
+{
+"w": "proses",
+"s": 557.86,
+"e": 558.23
+},
+{
+"w": "kreatif,",
+"s": 558.24,
+"e": 558.67
+}
+],
+"s": 552.32,
+"e": 558.67
+},
+{
+"spk": "AMEERA",
+"text": "termasuk bahagian mana yang dibantu oleh AI dan bahagian mana yang (aa) dibuat oleh hasil air tangan sendiri.",
+"note": "\"air tangan\", BUKAN \"AI tangan\"",
+"words": [
+{
+"w": "termasuk",
+"s": 558.68,
+"e": 559.23
+},
+{
+"w": "bahagian",
+"s": 559.6,
+"e": 560.03
+},
+{
+"w": "mana",
+"s": 560.04,
+"e": 560.25
+},
+{
+"w": "yang",
+"s": 560.34,
+"e": 560.42
+},
+{
+"w": "dibantu",
+"s": 560.4,
+"e": 560.74
+},
+{
+"w": "oleh",
+"s": 560.74,
+"e": 561.17
+},
+{
+"w": "AI",
+"s": 561.24,
+"e": 561.4
+},
+{
+"w": "dan",
+"s": 561.4,
+"e": 561.54
+},
+{
+"w": "bahagian",
+"s": 561.54,
+"e": 561.89
+},
+{
+"w": "mana",
+"s": 561.9,
+"e": 562.19
+},
+{
+"w": "yang",
+"s": 562.24,
+"e": 562.47
+},
+{
+"w": "(aa)",
+"s": 562.75,
+"e": 562.84
+},
+{
+"w": "dibuat",
+"s": 563.26,
+"e": 563.6
+},
+{
+"w": "oleh",
+"s": 563.6,
+"e": 563.8
+},
+{
+"w": "hasil",
+"s": 563.8,
+"e": 564.09
+},
+{
+"w": "air",
+"s": 564.12,
+"e": 564.27
+},
+{
+"w": "tangan",
+"s": 564.28,
+"e": 564.58
+},
+{
+"w": "sendiri.",
+"s": 564.58,
+"e": 564.95
+}
+],
+"s": 558.68,
+"e": 564.95
+},
+{
+"spk": "AMEERA",
+"text": "Di mana rekod-rekod ni sangat penting kalau timbul pertikaian pemilikan di masa akan datang.",
+"note": "",
+"words": [
+{
+"w": "Di",
+"s": 565.5,
+"e": 565.62
+},
+{
+"w": "mana",
+"s": 565.62,
+"e": 565.83
+},
+{
+"w": "rekod-rekod",
+"s": 565.92,
+"e": 566.49
+},
+{
+"w": "ni",
+"s": 566.52,
+"e": 566.65
+},
+{
+"w": "sangat",
+"s": 566.66,
+"e": 566.91
+},
+{
+"w": "penting",
+"s": 566.92,
+"e": 567.35
+},
+{
+"w": "kalau",
+"s": 567.36,
+"e": 567.61
+},
+{
+"w": "timbul",
+"s": 567.62,
+"e": 567.87
+},
+{
+"w": "pertikaian",
+"s": 567.88,
+"e": 568.46
+},
+{
+"w": "pemilikan",
+"s": 568.46,
+"e": 569.07
+},
+{
+"w": "di",
+"s": 569.1,
+"e": 569.22
+},
+{
+"w": "masa",
+"s": 569.22,
+"e": 569.45
+},
+{
+"w": "akan",
+"s": 569.48,
+"e": 569.66
+},
+{
+"w": "datang.",
+"s": 569.66,
+"e": 570.03
+}
+],
+"s": 565.5,
+"e": 570.03
+},
+{
+"spk": "AINA",
+"text": "(um) Baik, (um) Mei pula, apa cadangan Mei?",
+"note": "Buang \"um\"",
+"words": [
+{
+"w": "(um)",
+"s": 571.26,
+"e": 571.35
+},
+{
+"w": "Baik,",
+"s": 571.9,
+"e": 572.23
+},
+{
+"w": "(um)",
+"s": 572.6,
+"e": 572.83
+},
+{
+"w": "Mei",
+"s": 572.88,
+"e": 573.07
+},
+{
+"w": "pula,",
+"s": 573.1,
+"e": 573.33
+},
+{
+"w": "apa",
+"s": 573.4,
+"e": 573.58
+},
+{
+"w": "cadangan",
+"s": 573.58,
+"e": 573.95
+},
+{
+"w": "Mei?",
+"s": 573.98,
+"e": 574.11
+}
+],
+"s": 571.26,
+"e": 574.11
+},
+{
+"spk": "MEI",
+"text": "(um) Pada pandangan saya pula sebagai pengguna AI, kita kenalah ada sikap jujur dan juga bertanggungjawab.",
+"note": "Buang \"um\"",
+"words": [
+{
+"w": "(um)",
+"s": 575.14,
+"e": 575.43
+},
+{
+"w": "Pada",
+"s": 575.52,
+"e": 575.78
+},
+{
+"w": "pandangan",
+"s": 575.78,
+"e": 576.14
+},
+{
+"w": "saya",
+"s": 576.14,
+"e": 576.35
+},
+{
+"w": "pula",
+"s": 576.42,
+"e": 576.73
+},
+{
+"w": "sebagai",
+"s": 576.9,
+"e": 577.45
+},
+{
+"w": "pengguna",
+"s": 577.5,
+"e": 577.89
+},
+{
+"w": "AI,",
+"s": 577.98,
+"e": 578.43
+},
+{
+"w": "kita",
+"s": 578.78,
+"e": 579.03
+},
+{
+"w": "kenalah",
+"s": 579.06,
+"e": 579.47
+},
+{
+"w": "ada",
+"s": 579.5,
+"e": 579.73
+},
+{
+"w": "sikap",
+"s": 579.76,
+"e": 580.11
+},
+{
+"w": "jujur",
+"s": 580.12,
+"e": 580.47
+},
+{
+"w": "dan",
+"s": 580.48,
+"e": 580.62
+},
+{
+"w": "juga",
+"s": 580.62,
+"e": 580.88
+},
+{
+"w": "bertanggungjawab.",
+"s": 580.88,
+"e": 581.71
+}
+],
+"s": 575.14,
+"e": 581.71
+},
+{
+"spk": "MEI",
+"text": "Contohnya kita perlulah nyatakan dengan jelas kalau ada sesuatu reka bentuk dihasilkan dengan bantuan AI.",
+"note": "",
+"words": [
+{
+"w": "Contohnya",
+"s": 582.06,
+"e": 582.67
+},
+{
+"w": "kita",
+"s": 582.76,
+"e": 583.03
+},
+{
+"w": "perlulah",
+"s": 583.04,
+"e": 583.53
+},
+{
+"w": "nyatakan",
+"s": 583.54,
+"e": 584.07
+},
+{
+"w": "dengan",
+"s": 584.1,
+"e": 584.35
+},
+{
+"w": "jelas",
+"s": 584.36,
+"e": 584.81
+},
+{
+"w": "kalau",
+"s": 584.86,
+"e": 585.23
+},
+{
+"w": "ada",
+"s": 585.28,
+"e": 585.49
+},
+{
+"w": "sesuatu",
+"s": 585.52,
+"e": 585.97
+},
+{
+"w": "reka",
+"s": 585.98,
+"e": 586.23
+},
+{
+"w": "bentuk",
+"s": 586.24,
+"e": 586.52
+},
+{
+"w": "dihasilkan",
+"s": 586.52,
+"e": 587.1
+},
+{
+"w": "dengan",
+"s": 587.1,
+"e": 587.34
+},
+{
+"w": "bantuan",
+"s": 587.34,
+"e": 587.69
+},
+{
+"w": "AI.",
+"s": 587.74,
+"e": 588.11
+}
+],
+"s": 582.06,
+"e": 588.11
+},
+{
+"spk": "MEI",
+"text": "Selain itu, kita juga kenalah hormat hasil karya orang lain dengan tak gunakan AI untuk meniru motif ataupun reka bentuk khusus milik tukang batik dan juga jenama tertentu tanpa kebenaran,",
+"note": "",
+"words": [
+{
+"w": "Selain",
+"s": 588.9,
+"e": 589.29
+},
+{
+"w": "itu,",
+"s": 589.3,
+"e": 589.45
+},
+{
+"w": "kita",
+"s": 589.52,
+"e": 589.76
+},
+{
+"w": "juga",
+"s": 589.76,
+"e": 590.01
+},
+{
+"w": "kenalah",
+"s": 590.04,
+"e": 590.47
+},
+{
+"w": "hormat",
+"s": 590.5,
+"e": 590.97
+},
+{
+"w": "hasil",
+"s": 591.0,
+"e": 591.39
+},
+{
+"w": "karya",
+"s": 591.42,
+"e": 591.75
+},
+{
+"w": "orang",
+"s": 591.78,
+"e": 592.02
+},
+{
+"w": "lain",
+"s": 592.02,
+"e": 592.31
+},
+{
+"w": "dengan",
+"s": 592.36,
+"e": 592.63
+},
+{
+"w": "tak",
+"s": 592.66,
+"e": 592.83
+},
+{
+"w": "gunakan",
+"s": 592.86,
+"e": 593.43
+},
+{
+"w": "AI",
+"s": 593.86,
+"e": 594.17
+},
+{
+"w": "untuk",
+"s": 594.18,
+"e": 594.4
+},
+{
+"w": "meniru",
+"s": 594.4,
+"e": 594.73
+},
+{
+"w": "motif",
+"s": 594.78,
+"e": 595.19
+},
+{
+"w": "ataupun",
+"s": 595.24,
+"e": 595.57
+},
+{
+"w": "reka",
+"s": 595.6,
+"e": 595.83
+},
+{
+"w": "bentuk",
+"s": 595.84,
+"e": 596.13
+},
+{
+"w": "khusus",
+"s": 596.14,
+"e": 596.46
+},
+{
+"w": "milik",
+"s": 596.46,
+"e": 596.8
+},
+{
+"w": "tukang",
+"s": 596.8,
+"e": 597.09
+},
+{
+"w": "batik",
+"s": 597.1,
+"e": 597.49
+},
+{
+"w": "dan",
+"s": 597.5,
+"e": 597.64
+},
+{
+"w": "juga",
+"s": 597.64,
+"e": 597.87
+},
+{
+"w": "jenama",
+"s": 597.88,
+"e": 598.23
+},
+{
+"w": "tertentu",
+"s": 598.28,
+"e": 598.71
+},
+{
+"w": "tanpa",
+"s": 598.72,
+"e": 599.01
+},
+{
+"w": "kebenaran,",
+"s": 599.02,
+"e": 599.61
+}
+],
+"s": 588.9,
+"e": 599.61
+},
+{
+"spk": "MEI",
+"text": "sebab ini sangatlah penting bagi menjaga keaslian karya dan juga menghargai kreativiti penghasil orang asal.",
+"note": "[?] \"penghasil orang asal\" atau \"penghasil yang asal\": perlu pengesahan",
+"words": [
+{
+"w": "sebab",
+"s": 599.94,
+"e": 600.39
+},
+{
+"w": "ini",
+"s": 600.4,
+"e": 600.61
+},
+{
+"w": "sangatlah",
+"s": 600.62,
+"e": 601.0
+},
+{
+"w": "penting",
+"s": 601.0,
+"e": 601.39
+},
+{
+"w": "bagi",
+"s": 601.4,
+"e": 601.67
+},
+{
+"w": "menjaga",
+"s": 601.72,
+"e": 602.15
+},
+{
+"w": "keaslian",
+"s": 602.18,
+"e": 602.81
+},
+{
+"w": "karya",
+"s": 602.84,
+"e": 603.23
+},
+{
+"w": "dan",
+"s": 603.58,
+"e": 603.72
+},
+{
+"w": "juga",
+"s": 603.72,
+"e": 603.94
+},
+{
+"w": "menghargai",
+"s": 603.94,
+"e": 604.49
+},
+{
+"w": "kreativiti",
+"s": 604.62,
+"e": 605.71
+},
+{
+"w": "penghasil",
+"s": 605.78,
+"e": 606.49
+},
+{
+"w": "orang",
+"s": 606.64,
+"e": 606.89
+},
+{
+"w": "asal.",
+"s": 606.9,
+"e": 607.25
+}
+],
+"s": 599.94,
+"e": 607.25
+},
+{
+"spk": "AINA",
+"text": "Dan cadangan saya bagi pihak komuniti warisan, pembuat dasar perlu libatkan komuniti tukang batik dalam rangka garis panduan penggunaan AI, supaya motif tradisional dilindungi dan komuniti asal dapat pengiktirafan yang sewajarnya.",
+"note": "",
+"words": [
+{
+"w": "Dan",
+"s": 609.52,
+"e": 609.75
+},
+{
+"w": "cadangan",
+"s": 609.82,
+"e": 610.25
+},
+{
+"w": "saya",
+"s": 610.26,
+"e": 610.57
+},
+{
+"w": "bagi",
+"s": 610.62,
+"e": 610.87
+},
+{
+"w": "pihak",
+"s": 610.9,
+"e": 611.18
+},
+{
+"w": "komuniti",
+"s": 611.18,
+"e": 611.59
+},
+{
+"w": "warisan,",
+"s": 611.6,
+"e": 612.13
+},
+{
+"w": "pembuat",
+"s": 612.26,
+"e": 612.6
+},
+{
+"w": "dasar",
+"s": 612.6,
+"e": 612.91
+},
+{
+"w": "perlu",
+"s": 613.02,
+"e": 613.33
+},
+{
+"w": "libatkan",
+"s": 613.34,
+"e": 613.93
+},
+{
+"w": "komuniti",
+"s": 614.02,
+"e": 614.67
+},
+{
+"w": "tukang",
+"s": 614.78,
+"e": 615.12
+},
+{
+"w": "batik",
+"s": 615.12,
+"e": 615.57
+},
+{
+"w": "dalam",
+"s": 615.68,
+"e": 615.95
+},
+{
+"w": "rangka",
+"s": 615.98,
+"e": 616.33
+},
+{
+"w": "garis",
+"s": 616.36,
+"e": 616.68
+},
+{
+"w": "panduan",
+"s": 616.68,
+"e": 616.96
+},
+{
+"w": "penggunaan",
+"s": 616.96,
+"e": 617.33
+},
+{
+"w": "AI,",
+"s": 617.46,
+"e": 617.63
+},
+{
+"w": "supaya",
+"s": 617.72,
+"e": 618.19
+},
+{
+"w": "motif",
+"s": 618.56,
+"e": 618.97
+},
+{
+"w": "tradisional",
+"s": 619.0,
+"e": 619.52
+},
+{
+"w": "dilindungi",
+"s": 619.52,
+"e": 620.05
+},
+{
+"w": "dan",
+"s": 620.14,
+"e": 620.33
+},
+{
+"w": "komuniti",
+"s": 620.36,
+"e": 620.87
+},
+{
+"w": "asal",
+"s": 620.94,
+"e": 621.29
+},
+{
+"w": "dapat",
+"s": 621.32,
+"e": 621.66
+},
+{
+"w": "pengiktirafan",
+"s": 621.66,
+"e": 622.36
+},
+{
+"w": "yang",
+"s": 622.36,
+"e": 622.48
+},
+{
+"w": "sewajarnya.",
+"s": 622.48,
+"e": 622.93
+}
+],
+"s": 609.52,
+"e": 622.93
+},
+{
+"spk": "AINA",
+"text": "Sebagai rumusan, AI sebenarnya bukan musuh kepada batik.",
+"note": "HOOK/petikan",
+"words": [
+{
+"w": "Sebagai",
+"s": 623.3,
+"e": 623.64
+},
+{
+"w": "rumusan,",
+"s": 623.64,
+"e": 624.09
+},
+{
+"w": "AI",
+"s": 624.62,
+"e": 624.77
+},
+{
+"w": "sebenarnya",
+"s": 624.8,
+"e": 625.29
+},
+{
+"w": "bukan",
+"s": 625.3,
+"e": 625.55
+},
+{
+"w": "musuh",
+"s": 625.56,
+"e": 625.88
+},
+{
+"w": "kepada",
+"s": 625.88,
+"e": 626.07
+},
+{
+"w": "batik.",
+"s": 626.1,
+"e": 626.43
+}
+],
+"s": 623.3,
+"e": 626.43
+},
+{
+"spk": "AINA",
+"text": "Dia boleh jadi alat yang percepatkan reka bentuk dan buka pasaran baru.",
+"note": "",
+"words": [
+{
+"w": "Dia",
+"s": 626.88,
+"e": 627.09
+},
+{
+"w": "boleh",
+"s": 627.12,
+"e": 627.36
+},
+{
+"w": "jadi",
+"s": 627.36,
+"e": 627.67
+},
+{
+"w": "alat",
+"s": 627.76,
+"e": 628.07
+},
+{
+"w": "yang",
+"s": 628.1,
+"e": 628.25
+},
+{
+"w": "percepatkan",
+"s": 628.26,
+"e": 628.89
+},
+{
+"w": "reka",
+"s": 628.92,
+"e": 629.05
+},
+{
+"w": "bentuk",
+"s": 629.16,
+"e": 629.55
+},
+{
+"w": "dan",
+"s": 629.62,
+"e": 629.81
+},
+{
+"w": "buka",
+"s": 629.82,
+"e": 630.17
+},
+{
+"w": "pasaran",
+"s": 630.24,
+"e": 630.56
+},
+{
+"w": "baru.",
+"s": 630.56,
+"e": 630.79
+}
+],
+"s": 626.88,
+"e": 630.79
+},
+{
+"spk": "AINA",
+"text": "Tapi persoalan siapa pemilik motif yang dijana AI masih belum ada jawapan mudah.",
+"note": "",
+"words": [
+{
+"w": "Tapi",
+"s": 631.18,
+"e": 631.51
+},
+{
+"w": "persoalan",
+"s": 631.54,
+"e": 632.01
+},
+{
+"w": "siapa",
+"s": 632.04,
+"e": 632.45
+},
+{
+"w": "pemilik",
+"s": 632.46,
+"e": 632.88
+},
+{
+"w": "motif",
+"s": 632.88,
+"e": 633.25
+},
+{
+"w": "yang",
+"s": 633.32,
+"e": 633.46
+},
+{
+"w": "dijana",
+"s": 633.46,
+"e": 633.87
+},
+{
+"w": "AI",
+"s": 634.08,
+"e": 634.25
+},
+{
+"w": "masih",
+"s": 634.46,
+"e": 634.9
+},
+{
+"w": "belum",
+"s": 634.9,
+"e": 635.14
+},
+{
+"w": "ada",
+"s": 635.14,
+"e": 635.3
+},
+{
+"w": "jawapan",
+"s": 635.3,
+"e": 635.6
+},
+{
+"w": "mudah.",
+"s": 635.6,
+"e": 635.93
+}
+],
+"s": 631.18,
+"e": 635.93
+},
+{
+"spk": "AINA",
+"text": "Yang pasti, keseimbangan antara inovasi, hak pencipta dan penghormatan terhadap warisan mesti dijaga.",
+"note": "Petikan penutup",
+"words": [
+{
+"w": "Yang",
+"s": 636.2,
+"e": 636.37
+},
+{
+"w": "pasti,",
+"s": 636.38,
+"e": 636.77
+},
+{
+"w": "keseimbangan",
+"s": 636.86,
+"e": 637.61
+},
+{
+"w": "antara",
+"s": 637.62,
+"e": 637.95
+},
+{
+"w": "inovasi,",
+"s": 637.96,
+"e": 638.51
+},
+{
+"w": "hak",
+"s": 638.64,
+"e": 638.78
+},
+{
+"w": "pencipta",
+"s": 638.78,
+"e": 639.23
+},
+{
+"w": "dan",
+"s": 639.26,
+"e": 639.34
+},
+{
+"w": "penghormatan",
+"s": 639.34,
+"e": 640.01
+},
+{
+"w": "terhadap",
+"s": 640.04,
+"e": 640.33
+},
+{
+"w": "warisan",
+"s": 640.36,
+"e": 640.69
+},
+{
+"w": "mesti",
+"s": 640.7,
+"e": 640.96
+},
+{
+"w": "dijaga.",
+"s": 640.96,
+"e": 641.35
+}
+],
+"s": 636.2,
+"e": 641.35
+},
+{
+"spk": "AINA",
+"text": "Jadi terima kasih kepada Ameera dan Mei atas perkongsian yang bernas, dan terima kasih kepada semua pendengar.",
+"note": "",
+"words": [
+{
+"w": "Jadi",
+"s": 641.76,
+"e": 642.03
+},
+{
+"w": "terima",
+"s": 642.08,
+"e": 642.3
+},
+{
+"w": "kasih",
+"s": 642.3,
+"e": 642.52
+},
+{
+"w": "kepada",
+"s": 642.52,
+"e": 642.77
+},
+{
+"w": "Ameera",
+"s": 642.78,
+"e": 643.11
+},
+{
+"w": "dan",
+"s": 643.12,
+"e": 643.25
+},
+{
+"w": "Mei",
+"s": 643.28,
+"e": 643.43
+},
+{
+"w": "atas",
+"s": 643.56,
+"e": 643.75
+},
+{
+"w": "perkongsian",
+"s": 643.76,
+"e": 644.26
+},
+{
+"w": "yang",
+"s": 644.26,
+"e": 644.4
+},
+{
+"w": "bernas,",
+"s": 644.4,
+"e": 644.83
+},
+{
+"w": "dan",
+"s": 644.88,
+"e": 645.13
+},
+{
+"w": "terima",
+"s": 645.16,
+"e": 645.41
+},
+{
+"w": "kasih",
+"s": 645.44,
+"e": 645.77
+},
+{
+"w": "kepada",
+"s": 645.82,
+"e": 646.17
+},
+{
+"w": "semua",
+"s": 646.24,
+"e": 646.52
+},
+{
+"w": "pendengar.",
+"s": 646.52,
+"e": 646.91
+}
+],
+"s": 641.76,
+"e": 646.91
+},
+{
+"spk": "AINA",
+"text": "Senarai rujukan dan alat AI yang digunakan dalam penghasilan podcast ini dipaparkan di skrin.",
+"note": "Kad rujukan mesti muncul di sini",
+"words": [
+{
+"w": "Senarai",
+"s": 647.48,
+"e": 647.83
+},
+{
+"w": "rujukan",
+"s": 647.88,
+"e": 648.33
+},
+{
+"w": "dan",
+"s": 648.34,
+"e": 648.53
+},
+{
+"w": "alat",
+"s": 648.58,
+"e": 648.85
+},
+{
+"w": "AI",
+"s": 649.02,
+"e": 649.11
+},
+{
+"w": "yang",
+"s": 649.16,
+"e": 649.32
+},
+{
+"w": "digunakan",
+"s": 649.32,
+"e": 649.84
+},
+{
+"w": "dalam",
+"s": 649.84,
+"e": 650.06
+},
+{
+"w": "penghasilan",
+"s": 650.06,
+"e": 650.52
+},
+{
+"w": "podcast",
+"s": 650.52,
+"e": 650.85
+},
+{
+"w": "ini",
+"s": 650.9,
+"e": 651.11
+},
+{
+"w": "dipaparkan",
+"s": 651.44,
+"e": 652.21
+},
+{
+"w": "di",
+"s": 652.26,
+"e": 652.41
+},
+{
+"w": "skrin.",
+"s": 652.44,
+"e": 652.71
+}
+],
+"s": 647.48,
+"e": 652.71
+},
+{
+"spk": "AINA",
+"text": "Jadi jumpa lagi dalam episod akan datang. Assalamualaikum dan salam sejahtera.",
+"note": "",
+"words": [
+{
+"w": "Jadi",
+"s": 653.02,
+"e": 653.29
+},
+{
+"w": "jumpa",
+"s": 653.38,
+"e": 653.65
+},
+{
+"w": "lagi",
+"s": 653.66,
+"e": 653.95
+},
+{
+"w": "dalam",
+"s": 653.98,
+"e": 654.23
+},
+{
+"w": "episod",
+"s": 654.34,
+"e": 654.57
+},
+{
+"w": "akan",
+"s": 654.64,
+"e": 654.82
+},
+{
+"w": "datang.",
+"s": 654.82,
+"e": 655.17
+},
+{
+"w": "Assalamualaikum",
+"s": 655.32,
+"e": 655.79
+},
+{
+"w": "dan",
+"s": 655.84,
+"e": 656.02
+},
+{
+"w": "salam",
+"s": 656.02,
+"e": 656.24
+},
+{
+"w": "sejahtera.",
+"s": 656.24,
+"e": 656.54
+}
+],
+"s": 653.02,
+"e": 656.54
+},
+{
+"spk": "SEMUA",
+"text": "Terima kasih semua.",
+"note": "Potong selepas ini",
+"words": [
+{
+"w": "Terima",
+"s": 656.54,
+"e": 656.63
+},
+{
+"w": "kasih",
+"s": 656.84,
+"e": 656.93
+},
+{
+"w": "semua.",
+"s": 657.14,
+"e": 657.23
+}
+],
+"s": 656.54,
+"e": 657.23
+}
+]

@@ -53,7 +53,7 @@ o+=["| 11:01–11:12.6 | - | Hujung rakaman | **Buang** | - | - |","",
 "## Peraturan gaya","- **Pemotongan:** jeda dalam ayat orang yang sama dihadkan kepada 0.34 s, pertukaran penutur 0.5 s. Potongan pada titik paling senyap, bukan di tengah perkataan.",
 "- **Kamera:** penutur aktif paling besar; dua lagi sentiasa kelihatan untuk reaksi sebenar pada masa yang sama. Punch-in hanya pada baris yang ditanda.",
 "- **Grafik:** garis putih = lilin canting (manusia), warna = celupan, petak = AI. Tiada grafik ketika hujah beremosi.",
-"- **Warna:** nila #17164A, lilin #FFF7E6, kunyit #FFB52E, mengkudu #E23B6D, daun #17A398. **Fon:** Bricolage Grotesque, Plus Jakarta Sans.",
+"- **Tema (dipilih): batik biru.** Biru #427A9F dengan jalinan bunga putih, bunga merah #D3182B dengan titik isen, daun #2C4A1E, kuning #FFD84D, panel #17405A. **Fon:** Bricolage Grotesque, Plus Jakarta Sans.",
 "- **Audio:** suara -16 LUFS, muzik lofi gamelan jauh di bawah suara, naik hanya pada tajuk dan stinger.",
 "","## Had rakaman","- Sumber ialah Zoom 720p, 16 fps, audio mono 16 kHz. Setiap muka hanya kira-kira 640x360 (Aina 205x360), jadi muka tidak akan setajam grafik walaupun dieksport 1080p."]
 open(R+"03_blueprint.md","w").write("\n".join(o)+"\n"); print("\n".join(o[:4])); print(len(rows))

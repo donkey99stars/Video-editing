@@ -26,5 +26,5 @@ Rakaman sebenar diutamakan. Susunan bahagian **sama** seperti skrip. Tiada isi t
 - Nama penuh pensyarah: Aina hanya sebut "Dr. Afifuddin". Nama penuh dipaparkan sebagai teks.
 
 ## Tidak sepadan, perlu keputusan anda
-- **Nama kursus:** Aina sebut dan skrip tulis "**Seni** Siber"; frontpage rujukan tulis "**Sastera** Siber". Frontpage baharu mengekalkan "Sastera Siber" seperti rujukan. Sari kata mengikut sebutan.
+- **Nama kursus:** Aina sebut dan skrip tulis "**Seni** Siber"; frontpage rujukan tulis "**Sastera** Siber". **Diputuskan: "Seni Siber"** pada frontpage, sama seperti sebutan dan sari kata.
 - **10:04–10:07, Mei:** kedengaran "penghasil orang asal". "Orang Asal" ada maksud lain di Malaysia. Adakah yang dimaksudkan "penghasil **yang** asal"?

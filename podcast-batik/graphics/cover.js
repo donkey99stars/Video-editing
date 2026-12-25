@@ -2,7 +2,7 @@
 const LOGO=['ukm','tekad57','citra','sdg','sdg4'],LH=[70,46,53,47,58];
 function coverHTML(){return `<div id=cv><canvas id=cvc width=1920 height=1080></canvas>
 <div class=logos>${LOGO.map((l,i)=>`<img src="logo/${l}.png" style="height:${LH[i]}px">`).join('')}</div>
-<div class=ct><div class=k>LMCR1212 &nbsp;·&nbsp; SASTERA SIBER &nbsp;·&nbsp; SET 9</div><div class=pp>Projek Podcast</div>
+<div class=ct><div class=k>LMCR1212 &nbsp;·&nbsp; SENI SIBER &nbsp;·&nbsp; SET 9</div><div class=pp>Projek Podcast</div>
 <h1><span>Motif</span> <span>Siapa?</span></h1><div class=sub>Batik, AI dan Harta Intelek</div></div>
 <div class=who><div class=wl>DISEDIAKAN OLEH:</div>
 <div class=row><b>NUR AMEERA NADIA BINTI MOHD ALI</b><i>A201675</i></div><div class=row><b>NUR AINA SAFIA BINTI JELATULAH</b><i>A200966</i></div><div class=row><b>MEI LISYA A/P MALITOU</b><i>A202446</i></div>

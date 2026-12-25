@@ -10,9 +10,15 @@ def load(f,af="anull"):
 v=load(vo,"aresample=48000,highpass=f=85,afftdn=nr=10:nf=-45,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.1:g=3,dynaudnorm=f=400:g=21:m=5:p=0.8,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-2:LRA=8")
 mix=np.zeros((N,2),np.float32); n=min(N,len(v)); mix[:n]=v[:n]; mix[int((D["TALK"]+.05)*SR):]=0
 t=np.arange(0,N,480)/SR; win=lambda a,b,i=.5,o=.8:np.clip((t-a)/i,0,1)*np.clip((b-t)/o,0,1)
-g=.045+.24*win(D["COV"],D["COVE"]+.35)
-for a,b in D["ST"]: g=np.maximum(g,.045+.17*win(a,b))
-g=np.maximum(g,.045+.26*np.clip((t-D["TALK"])/1.2,0,1))*np.clip(t/.6,0,1)*np.clip((D["END"]-t)/3,0,1)
+g=.045*np.clip((t-D["COVE"]-.6)/1.5,0,1)*np.clip((D["TALK"]+.3-t)/.6,0,1)
+for a,b in D["ST"]: g=g*(1-.9*win(a,b,.2,.8))          # bed steps aside for the section sting
+def put(f,at,gain,fo=None):
+    y=load(R/f"audio/{f}.wav")
+    if fo: q=np.arange(len(y))/SR; y*=np.clip((fo[1]-q)/(fo[1]-fo[0]),0,1)[:,None]
+    i=int(at*SR); y=y[:N-i]; mix[i:i+len(y)]+=y*gain
+put("intro",0,.80,(12.3,13.6))
+for a,b in D["ST"]: put("sting",a,.5,(1.7,2.6))
+put("outro",D["TALK"]+.15,.36,(11.5,14.7))
 E={p["label"]:p for p in json.load(open(R/"plan/edl_final.json"))}
 calm=sum(win(E[k]["start"]-2.15,E[n]["start"]-2.15 if n!="b6" else E[n]["start"],.6,.6) for k,n in(("b3","b4"),("b5","b6")))
 for f,m in(("lofi_gamelan_loop",1-calm),("calm_gamelan_loop",calm)):

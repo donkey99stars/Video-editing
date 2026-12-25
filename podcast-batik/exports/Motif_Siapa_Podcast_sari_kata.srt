@@ -1,943 +1,903 @@
 1
-00:00:00,050 --> 00:00:01,570
-AI hanya bertindak sebagai
-
-2
-00:00:01,570 --> 00:00:04,210
-alat untuk merealisasikannya.
-
-3
-00:00:04,210 --> 00:00:05,450
-Sama seperti berus atau
-
-4
-00:00:05,450 --> 00:00:06,810
-canting dalam seni,
-
-5
-00:00:06,810 --> 00:00:09,230
-Tapi Mei, setahu saya berus dan
-
-6
-00:00:09,230 --> 00:00:11,380
-canting tak buat keputusan sendiri.
-
-7
-00:00:11,380 --> 00:00:13,400
-AI yang tentukan bentuk akhir
-
-8
-00:00:13,400 --> 00:00:15,080
-garisan dan susunan motif.
-
-9
-00:00:15,080 --> 00:00:18,200
-kalau motif batik dijana oleh AI,
-
-10
-00:00:18,200 --> 00:00:20,180
-siapa sebenarnya pemiliknya?
-
-11
-00:00:26,990 --> 00:00:28,150
+00:00:12,540 --> 00:00:13,700
 Assalamualaikum dan salam
 
-12
-00:00:28,150 --> 00:00:29,910
+2
+00:00:13,700 --> 00:00:15,460
 sejahtera kepada semua pendengar.
 
-13
-00:00:29,910 --> 00:00:32,750
+3
+00:00:15,460 --> 00:00:18,300
 Selamat datang ke podcast Motif Siapa?
 
-14
-00:00:32,750 --> 00:00:37,190
+4
+00:00:18,300 --> 00:00:22,740
 Satu inisiatif kursus LMCR 1212 Seni Siber,
 
-15
-00:00:37,190 --> 00:00:38,850
+5
+00:00:22,740 --> 00:00:24,400
 Universiti Kebangsaan Malaysia.
 
-16
-00:00:38,850 --> 00:00:42,130
+6
+00:00:24,400 --> 00:00:27,680
 Saya Aina, pengacara anda untuk episod hari ini.
 
-17
-00:00:42,130 --> 00:00:45,150
+7
+00:00:27,680 --> 00:00:30,700
 Hari ini kita akan bincangkan satu isu yang dekat
 
-18
-00:00:45,150 --> 00:00:47,330
+8
+00:00:30,700 --> 00:00:32,880
 dengan identiti kita sebagai rakyat Malaysia,
 
-19
-00:00:47,330 --> 00:00:51,250
+9
+00:00:32,880 --> 00:00:36,800
 iaitu batik, dan macam mana kecerdasan buatan atau
 
-20
-00:00:51,250 --> 00:00:55,940
+10
+00:00:36,800 --> 00:00:41,490
 AI mula ubah cara batik direka dan dipasarkan.
 
-21
-00:00:55,940 --> 00:01:00,300
+11
+00:00:41,490 --> 00:00:45,850
 Soalan besar kita, kalau motif batik dijana oleh AI,
 
-22
-00:01:00,300 --> 00:01:02,280
+12
+00:00:45,850 --> 00:00:47,830
 siapa sebenarnya pemiliknya?
 
-23
-00:01:02,320 --> 00:01:05,290
+13
+00:00:47,870 --> 00:00:50,840
 Bersama saya hari ini adalah terdapat dua panel.
 
-24
-00:01:05,290 --> 00:01:07,690
+14
+00:00:50,840 --> 00:00:53,240
 Yang pertama ialah Ameera, yang akan bawa
 
-25
-00:01:07,690 --> 00:01:10,980
+15
+00:00:53,240 --> 00:00:56,530
 pandangan seorang pereka dan usahawan batik muda.
 
-26
-00:01:11,070 --> 00:01:12,250
+16
+00:00:56,620 --> 00:00:57,800
 Terima kasih, Aina.
 
-27
-00:01:12,250 --> 00:01:15,230
+17
+00:00:57,800 --> 00:01:00,780
 Gembira dapat bersama dalam podcast kali ini.
 
-28
-00:01:15,320 --> 00:01:18,540
+18
+00:01:00,870 --> 00:01:04,090
 Baik, dan yang kedua, Mei, yang akan kongsi
 
-29
-00:01:18,540 --> 00:01:21,620
+19
+00:01:04,090 --> 00:01:07,170
 pandangan dari sudut pengguna teknologi AI.
 
-30
-00:01:21,720 --> 00:01:24,780
+20
+00:01:07,270 --> 00:01:10,330
 Hai semua, terima kasih kerana menjemput saya.
 
-31
-00:01:24,870 --> 00:01:27,590
+21
+00:01:10,420 --> 00:01:13,140
 Baiklah, podcast ini dihasilkan di bawah
 
-32
-00:01:27,590 --> 00:01:30,990
+22
+00:01:13,140 --> 00:01:16,540
 bimbingan pensyarah kami iaitu Dr. Afifuddin.
 
-33
-00:01:30,990 --> 00:01:32,630
+23
+00:01:16,540 --> 00:01:18,180
 Jadi, jom kita mulakan.
 
-34
-00:01:34,850 --> 00:01:37,570
+24
+00:01:20,400 --> 00:01:23,120
 Untuk permulaan, saya nak kongsi sedikit
 
-35
-00:01:37,570 --> 00:01:39,520
+25
+00:01:23,120 --> 00:01:25,070
 latar belakang tentang batik ni.
 
-36
-00:01:39,520 --> 00:01:42,900
+26
+00:01:25,070 --> 00:01:28,450
 Jadi pada 21 Julai 2026, Kementerian
 
-37
-00:01:42,900 --> 00:01:45,540
+27
+00:01:28,450 --> 00:01:31,090
 Perdagangan Dalam Negeri dan Kos Sara Hidup,
 
-38
-00:01:45,540 --> 00:01:47,500
+28
+00:01:31,090 --> 00:01:33,050
 atau kita boleh panggil KPDN,
 
-39
-00:01:47,500 --> 00:01:51,480
+29
+00:01:33,050 --> 00:01:37,030
 melalui Perbadanan Harta Intelek Malaysia atau MyIPO,
 
-40
-00:01:51,480 --> 00:01:54,080
+30
+00:01:37,030 --> 00:01:39,630
 telah lancarkan program IP Accelerator,
 
-41
-00:01:54,080 --> 00:01:56,230
+31
+00:01:39,630 --> 00:01:41,780
 atau kita boleh panggil sebagai IPX,
 
-42
-00:01:56,280 --> 00:01:58,240
+32
+00:01:41,830 --> 00:01:43,790
 yang bertajuk Evolusi Batik,
 
-43
-00:01:58,240 --> 00:02:00,920
+33
+00:01:43,790 --> 00:01:46,470
 iaitu Memelihara Tradisi, Memperkasa Nilai.
 
-44
-00:02:00,920 --> 00:02:04,120
+34
+00:01:46,470 --> 00:01:49,670
 Program ini menghimpunkan lebih 500 peserta,
 
-45
-00:02:04,120 --> 00:02:06,520
+35
+00:01:49,670 --> 00:01:52,070
 termasuklah pengusaha batik,
 
-46
-00:02:06,520 --> 00:02:09,280
+36
+00:01:52,070 --> 00:01:54,830
 artisan, pereka fesyen, mahasiswa
 
-47
-00:02:09,280 --> 00:02:11,220
+37
+00:01:54,830 --> 00:01:56,770
 dan wakil agensi kerajaan.
 
-48
-00:02:11,220 --> 00:02:14,320
+38
+00:01:56,770 --> 00:01:59,870
 Jadi seramai 100 pengusaha batik muda juga dipilih
 
-49
-00:02:14,320 --> 00:02:16,920
+39
+00:01:59,870 --> 00:02:02,470
 menyertai Klinik Pengurusan Harta Intelek,
 
-50
-00:02:17,150 --> 00:02:19,790
+40
+00:02:02,700 --> 00:02:05,340
 hasil kerjasama MyIPO dengan
 
-51
-00:02:19,790 --> 00:02:21,630
+41
+00:02:05,340 --> 00:02:07,180
 Pertubuhan Harta Intelek Sedunia,
 
-52
-00:02:21,630 --> 00:02:23,250
+42
+00:02:07,180 --> 00:02:08,800
 iaitu WIPO.
 
-53
-00:02:23,280 --> 00:02:26,380
+43
+00:02:08,830 --> 00:02:11,930
 Yang menariknya, program ni galakkan penggunaan teknologi
 
-54
-00:02:26,380 --> 00:02:29,980
+44
+00:02:11,930 --> 00:02:15,530
 digital termasuk AI untuk reka bentuk dan pemasaran,
 
-55
-00:02:29,980 --> 00:02:34,160
+45
+00:02:15,530 --> 00:02:19,710
 tapi tanpa jejaskan keaslian batik Malaysia.
 
-56
-00:02:34,320 --> 00:02:36,800
+46
+00:02:19,870 --> 00:02:22,350
 Oh, maksudnya kerajaan sendiri ni memang terbuka
 
-57
-00:02:36,800 --> 00:02:38,920
+47
+00:02:22,350 --> 00:02:24,470
 dengan penggunaan AI dalam industri batik,
 
-58
-00:02:38,920 --> 00:02:39,620
+48
+00:02:24,470 --> 00:02:25,170
 ya?
 
-59
-00:02:39,660 --> 00:02:42,880
+49
+00:02:25,210 --> 00:02:28,430
 Betul, tapi kat situlah timbulnya persoalan.
 
-60
-00:02:42,880 --> 00:02:45,660
+50
+00:02:28,430 --> 00:02:31,210
 Bila AI dah terlibat dalam hasilkan motif,
 
-61
-00:02:45,680 --> 00:02:49,200
+51
+00:02:31,230 --> 00:02:34,750
 garis antara pencipta, alat dan warisan jadi kabur.
 
-62
-00:02:49,200 --> 00:02:52,080
+52
+00:02:34,750 --> 00:02:37,630
 Jadi hari ni kita tengok isu ni dari tiga sudut,
 
-63
-00:02:52,080 --> 00:02:54,560
+53
+00:02:37,630 --> 00:02:40,110
 iaitu dari pandangan pereka,
 
-64
-00:02:54,560 --> 00:02:57,810
+54
+00:02:40,110 --> 00:02:43,360
 pengguna AI dan juga komuniti warisan.
 
-65
-00:03:00,050 --> 00:03:02,750
+55
+00:02:45,600 --> 00:02:48,300
 Baiklah, jadi Ameera, saya mulakan dengan awak.
 
-66
-00:03:02,750 --> 00:03:06,180
+56
+00:02:48,300 --> 00:02:51,730
 Sebagai pereka batik muda, apa pandangan awak
 
-67
-00:03:06,180 --> 00:03:09,180
+57
+00:02:51,730 --> 00:02:54,730
 tentang penggunaan AI dalam kerja reka bentuk?
 
-68
-00:03:09,290 --> 00:03:12,610
+58
+00:02:54,840 --> 00:02:58,160
 Okey, secara jujurnya, saya nampak aplikasi
 
-69
-00:03:12,610 --> 00:03:15,620
+59
+00:02:58,160 --> 00:03:01,170
 AI sebagai satu peluang yang sangat besar.
 
-70
-00:03:15,620 --> 00:03:17,730
+60
+00:03:01,170 --> 00:03:03,280
 Kalau kita tengok dulu, untuk nak
 
-71
-00:03:17,730 --> 00:03:20,130
+61
+00:03:03,280 --> 00:03:05,680
 hasilkan satu siri motif baru,
 
-72
-00:03:20,130 --> 00:03:21,990
+62
+00:03:05,680 --> 00:03:07,540
 boleh ambil masa berminggu-minggu.
 
-73
-00:03:21,990 --> 00:03:24,990
+63
+00:03:07,540 --> 00:03:10,540
 Tapi sekarang dengan aplikasi AI generatif ni,
 
-74
-00:03:24,990 --> 00:03:26,950
+64
+00:03:10,540 --> 00:03:12,500
 dia boleh beri kita berpuluh-puluh
 
-75
-00:03:26,950 --> 00:03:29,110
+65
+00:03:12,500 --> 00:03:14,660
 idea dalam hanya masa beberapa minit.
 
-76
-00:03:29,110 --> 00:03:31,690
+66
+00:03:14,660 --> 00:03:17,240
 Dan saya boleh pilih, untuk nak ubah suai
 
-77
-00:03:31,690 --> 00:03:33,640
+67
+00:03:17,240 --> 00:03:19,190
 dan gabungkan sentuhan saya sendiri.
 
-78
-00:03:33,640 --> 00:03:36,620
+68
+00:03:19,190 --> 00:03:22,170
 Dari segi pemasaran pula, AI memang sangat-sangat
 
-79
-00:03:36,620 --> 00:03:40,350
+69
+00:03:22,170 --> 00:03:25,900
 membantu kami dalam nak membuat kandungan promosi dan
 
-80
-00:03:40,430 --> 00:03:43,990
+70
+00:03:25,980 --> 00:03:29,540
 untuk mencapai pasaran luar negara dengan lebih mudah.
 
-81
-00:03:43,990 --> 00:03:46,870
+71
+00:03:29,540 --> 00:03:32,420
 Tetapi masalahnya kat sini timbul apabila
 
-82
-00:03:46,870 --> 00:03:48,870
+72
+00:03:32,420 --> 00:03:34,420
 saya nak lindungi reka bentuk tu.
 
-83
-00:03:48,870 --> 00:03:51,210
+73
+00:03:34,420 --> 00:03:36,760
 Kalau sebahagian motif dijana AI,
 
-84
-00:03:51,210 --> 00:03:53,520
+74
+00:03:36,760 --> 00:03:39,070
 adakah saya masih dikira sebagai pencipta?
 
-85
-00:03:53,520 --> 00:03:55,720
+75
+00:03:39,070 --> 00:03:41,270
 Dan kalau orang lain guna AI yang sama
 
-86
-00:03:55,720 --> 00:03:58,310
+76
+00:03:41,270 --> 00:03:43,860
 dan dapat hasil yang hampir serupa,
 
-87
-00:03:58,310 --> 00:04:01,270
+77
+00:03:43,860 --> 00:03:46,820
 jadi siapa yang ada hak terhadap reka bentuk tersebut?
 
-88
-00:04:01,660 --> 00:04:03,900
+78
+00:03:47,210 --> 00:03:49,450
 Hmm, soalan yang sangat penting.
 
-89
-00:04:03,900 --> 00:04:06,280
+79
+00:03:49,450 --> 00:03:51,830
 Jadi Mei, dari sudut pengguna AI,
 
-90
-00:04:06,280 --> 00:04:08,840
+80
+00:03:51,830 --> 00:03:54,390
 macam mana awak lihat perkara ni?
 
-91
-00:04:08,960 --> 00:04:12,760
+81
+00:03:54,510 --> 00:03:58,310
 Okey, so pada pandangan saya sebagai pengguna AI,
 
-92
-00:04:12,760 --> 00:04:15,680
+82
+00:03:58,310 --> 00:04:01,230
 penggunaan kecerdasan buatan AI dalam kerja reka
 
-93
-00:04:15,680 --> 00:04:18,020
+83
+00:04:01,230 --> 00:04:03,570
 bentuk merupakan satu perkembangan yang sangat
 
-94
-00:04:18,020 --> 00:04:20,900
+84
+00:04:03,570 --> 00:04:06,450
 positif dan juga banyak membantu terutamanya
 
-95
-00:04:20,900 --> 00:04:24,560
+85
+00:04:06,450 --> 00:04:10,110
 dari segi menjana idea dan juga menjimatkan masa
 
-96
-00:04:24,560 --> 00:04:27,420
+86
+00:04:10,110 --> 00:04:12,970
 dalam proses penghasilan sesuatu reka bentuk.
 
-97
-00:04:27,420 --> 00:04:30,260
+87
+00:04:12,970 --> 00:04:15,810
 Namun bagi saya, kreativiti sebenarnya
 
-98
-00:04:30,260 --> 00:04:32,900
+88
+00:04:15,810 --> 00:04:18,450
 bermula daripada individu yang memberikan
 
-99
-00:04:32,900 --> 00:04:35,420
+89
+00:04:18,450 --> 00:04:20,970
 arahan ataupun prompt kepada AI.
 
-100
-00:04:35,420 --> 00:04:38,520
+90
+00:04:20,970 --> 00:04:24,070
 Contohnya, apabila kita menentukan motif,
 
-101
-00:04:38,520 --> 00:04:41,260
+91
+00:04:24,070 --> 00:04:26,810
 warna dan gaya reka bentuk yang diinginkan,
 
-102
-00:04:41,260 --> 00:04:43,360
+92
+00:04:26,810 --> 00:04:28,910
 idea tersebut datang daripada kita.
 
-103
-00:04:43,360 --> 00:04:45,640
+93
+00:04:28,910 --> 00:04:31,190
 Manakala AI hanya bertindak sebagai
 
-104
-00:04:45,640 --> 00:04:48,280
+94
+00:04:31,190 --> 00:04:33,830
 alat untuk merealisasikannya.
 
-105
-00:04:48,280 --> 00:04:51,040
+95
+00:04:33,830 --> 00:04:36,590
 Sama seperti berus atau canting dalam seni,
 
-106
-00:04:51,040 --> 00:04:52,880
+96
+00:04:36,590 --> 00:04:38,430
 AI membantu menghasilkan karya,
 
-107
-00:04:52,880 --> 00:04:56,180
+97
+00:04:38,430 --> 00:04:41,730
 tetapi kreativiti tetap datang daripada manusia.
 
-108
-00:04:56,180 --> 00:04:58,580
+98
+00:04:41,730 --> 00:04:44,130
 Oleh itu, pengguna AI juga perlu
 
-109
-00:04:58,580 --> 00:05:00,760
+99
+00:04:44,130 --> 00:04:46,310
 bijak menilai hasil yang dijana,
 
-110
-00:05:00,760 --> 00:05:04,430
+100
+00:04:46,310 --> 00:04:49,980
 kerana tak semua cadangan AI tepat ataupun sesuai.
 
-111
-00:05:04,430 --> 00:05:07,230
+101
+00:04:49,980 --> 00:04:52,780
 Jadi aspek keaslian idea dan juga etika
 
-112
-00:05:07,230 --> 00:05:09,890
+102
+00:04:52,780 --> 00:04:55,440
 penggunaan AI juga perlu diberikan perhatian.
 
-113
-00:05:09,990 --> 00:05:12,550
+103
+00:04:55,540 --> 00:04:58,100
 Tapi Mei, setahu saya berus dan
 
-114
-00:05:12,550 --> 00:05:14,790
+104
+00:04:58,100 --> 00:05:00,340
 canting tak buat keputusan sendiri.
 
-115
-00:05:14,790 --> 00:05:18,520
+105
+00:05:00,340 --> 00:05:04,070
 AI yang tentukan bentuk akhir garisan dan susunan motif.
 
-116
-00:05:18,520 --> 00:05:20,980
+106
+00:05:04,070 --> 00:05:06,530
 Usaha kita sebagai pengguna juga mungkin
 
-117
-00:05:20,980 --> 00:05:23,440
+107
+00:05:06,530 --> 00:05:08,990
 cuma beberapa saat untuk menaip.
 
-118
-00:05:23,570 --> 00:05:25,710
+108
+00:05:09,120 --> 00:05:11,260
 Saya setuju dengan perkara tersebut.
 
-119
-00:05:25,750 --> 00:05:28,910
+109
+00:05:11,300 --> 00:05:14,460
 Pada saya, terdapat perbezaan antara individu yang
 
-120
-00:05:28,910 --> 00:05:32,030
+110
+00:05:14,460 --> 00:05:17,580
 hanya memberikan arahan ringkas kepada AI dengan
 
-121
-00:05:32,030 --> 00:05:35,050
+111
+00:05:17,580 --> 00:05:20,600
 individu yang benar-benar mengolah hasil AI berulang
 
-122
-00:05:35,050 --> 00:05:38,870
+112
+00:05:20,600 --> 00:05:24,420
 kali sehingga menghasilkan sebuah karya yang lengkap.
 
-123
-00:05:38,870 --> 00:05:42,250
+113
+00:05:24,420 --> 00:05:27,800
 Jadi proses kreativiti bukan sekadar memberikan arahan,
 
-124
-00:05:42,250 --> 00:05:44,470
+114
+00:05:27,800 --> 00:05:30,020
 tetapi juga melibatkan usaha,
 
-125
-00:05:44,470 --> 00:05:46,850
+115
+00:05:30,020 --> 00:05:32,400
 idea dan juga pertimbangan manusia
 
-126
-00:05:46,850 --> 00:05:49,050
+116
+00:05:32,400 --> 00:05:34,600
 untuk mendapatkan hasil yang terbaik.
 
-127
-00:05:51,240 --> 00:05:53,140
+117
+00:05:36,790 --> 00:05:38,690
 Jadi sekarang saya nak bawa satu
 
-128
-00:05:53,140 --> 00:05:55,520
+118
+00:05:38,690 --> 00:05:41,070
 lagi suara yang selalu dilupakan,
 
-129
-00:05:55,520 --> 00:05:57,500
+119
+00:05:41,070 --> 00:05:43,050
 iaitu komuniti warisan.
 
-130
-00:05:57,500 --> 00:05:59,820
+120
+00:05:43,050 --> 00:05:45,370
 Motif batik macam pucuk rebung,
 
-131
-00:05:59,820 --> 00:06:02,040
+121
+00:05:45,370 --> 00:05:47,590
 awan larat dan bunga cengkih bukan
 
-132
-00:06:02,040 --> 00:06:03,820
+122
+00:05:47,590 --> 00:05:49,370
 dicipta oleh seorang individu.
 
-133
-00:06:03,820 --> 00:06:05,880
+123
+00:05:49,370 --> 00:05:51,430
 Motif-motif ni diwarisi oleh
 
-134
-00:06:05,880 --> 00:06:08,460
+124
+00:05:51,430 --> 00:05:54,010
 turun-temurun oleh komuniti tukang batik.
 
-135
-00:06:08,460 --> 00:06:11,010
+125
+00:05:54,010 --> 00:05:56,560
 Persoalannya, AI belajar daripada mana?
 
-136
-00:06:11,010 --> 00:06:13,470
+126
+00:05:56,560 --> 00:05:59,020
 Daripada ribuan imej batik yang ada di internet,
 
-137
-00:06:13,470 --> 00:06:15,370
+127
+00:05:59,020 --> 00:06:00,920
 termasuk karya tukang-tukang tempatan,
 
-138
-00:06:15,370 --> 00:06:17,570
+128
+00:06:00,920 --> 00:06:03,120
 mungkin tanpa izin dan tanpa sebarang pengiktirafan.
 
-139
-00:06:17,570 --> 00:06:20,680
+129
+00:06:03,120 --> 00:06:06,230
 Saya setuju tu.
 
-140
-00:06:20,690 --> 00:06:23,770
+130
+00:06:06,240 --> 00:06:09,320
 Kalau AI hasilkan motif berasaskan warisan kita,
 
-141
-00:06:23,770 --> 00:06:26,110
+131
+00:06:09,320 --> 00:06:11,660
 kemudian pihak luar pula daftar dan
 
-142
-00:06:26,110 --> 00:06:28,060
+132
+00:06:11,660 --> 00:06:13,610
 jual sebagai reka bentuk mereka,
 
-143
-00:06:28,060 --> 00:06:31,100
+133
+00:06:13,610 --> 00:06:16,650
 dan komuniti asal langsung tak dapat apa-apa.
 
-144
-00:06:31,450 --> 00:06:33,120
+134
+00:06:17,000 --> 00:06:18,670
 Hmm, saya juga setuju.
 
-145
-00:06:33,170 --> 00:06:35,970
+135
+00:06:18,720 --> 00:06:21,520
 Pada saya, isu sebenar bukan sekadar penggunaan AI,
 
-146
-00:06:35,970 --> 00:06:38,870
+136
+00:06:21,520 --> 00:06:24,420
 tapi juga dari mana AI memperoleh data
 
-147
-00:06:38,870 --> 00:06:41,090
+137
+00:06:24,420 --> 00:06:26,640
 untuk menghasilkan sesuatu karya dan siapa
 
-148
-00:06:41,090 --> 00:06:43,170
+138
+00:06:26,640 --> 00:06:28,720
 yang mendapat keuntungan daripadanya.
 
-149
-00:06:43,170 --> 00:06:46,960
+139
+00:06:28,720 --> 00:06:32,510
 Jadi karya asal komuniti perlulah juga dihargai dan
 
-150
-00:06:46,960 --> 00:06:50,320
+140
+00:06:32,510 --> 00:06:35,870
 penghasilan juga perlulah diberikan pengiktirafan,
 
-151
-00:06:50,320 --> 00:06:54,420
+141
+00:06:35,870 --> 00:06:39,970
 bukannya hanya sebagai sumber rujukan tanpa penghargaan.
 
-152
-00:06:56,610 --> 00:06:58,290
+142
+00:06:42,160 --> 00:06:43,840
 Jadi mari kita bawa perbincangan
 
-153
-00:06:58,290 --> 00:07:00,070
+143
+00:06:43,840 --> 00:06:45,620
 ni lebih dekat dengan Malaysia.
 
-154
-00:07:00,070 --> 00:07:03,510
+144
+00:06:45,620 --> 00:06:49,060
 Kenapa isu ni penting untuk negara kita secara khusus?
 
-155
-00:07:03,600 --> 00:07:06,240
+145
+00:06:49,150 --> 00:06:51,790
 Okey, yang pertama sekali, batik,
 
-156
-00:07:06,240 --> 00:07:09,130
+146
+00:06:51,790 --> 00:06:54,680
 kita kena tahu, batik adalah identiti negara kita,
 
-157
-00:07:09,130 --> 00:07:12,280
+147
+00:06:54,680 --> 00:06:57,830
 yang mana ianya dipakai di majlis rasmi,
 
-158
-00:07:12,280 --> 00:07:14,000
+148
+00:06:57,830 --> 00:06:59,550
 di pejabat kerajaan, malah menjadi
 
-159
-00:07:14,000 --> 00:07:15,660
+149
+00:06:59,550 --> 00:07:01,210
 simbol Malaysia di mata dunia.
 
-160
-00:07:15,660 --> 00:07:18,970
+150
+00:07:01,210 --> 00:07:04,520
 Kalau keaslian batik terhakis kerana lambakan
 
-161
-00:07:18,970 --> 00:07:21,870
+151
+00:07:04,520 --> 00:07:07,420
 motif AI yang tidak berakar pada tradisi,
 
-162
-00:07:21,870 --> 00:07:23,110
+152
+00:07:07,420 --> 00:07:08,660
 dekat sini kita boleh hilang
 
-163
-00:07:23,110 --> 00:07:24,930
+153
+00:07:08,660 --> 00:07:10,480
 sesuatu yang sangat bernilai.
 
-164
-00:07:25,040 --> 00:07:27,400
+154
+00:07:10,590 --> 00:07:12,950
 Yang kedua, pada pandangan saya,
 
-165
-00:07:27,400 --> 00:07:29,360
+155
+00:07:12,950 --> 00:07:14,910
 perkara ini sangat penting terutamanya bagi
 
-166
-00:07:29,360 --> 00:07:32,700
+156
+00:07:14,910 --> 00:07:18,250
 usahawan batik kecil yang mungkin kurang memahami
 
-167
-00:07:32,700 --> 00:07:35,220
+157
+00:07:18,250 --> 00:07:20,770
 cara melindungi hasil reka bentuk mereka.
 
-168
-00:07:35,220 --> 00:07:37,460
+158
+00:07:20,770 --> 00:07:23,010
 Tanpa perlindungan harta intelek,
 
-169
-00:07:37,460 --> 00:07:39,940
+159
+00:07:23,010 --> 00:07:25,490
 karya mereka mudah ditiru oleh pihak lain,
 
-170
-00:07:39,940 --> 00:07:42,000
+160
+00:07:25,490 --> 00:07:27,550
 termasuk penggunaan AI.
 
-171
-00:07:42,000 --> 00:07:46,400
+161
+00:07:27,550 --> 00:07:31,950
 Jadi inisiatif seperti Klinik Harta Intelek MyIPO sangat
 
-172
-00:07:46,400 --> 00:07:49,680
+162
+00:07:31,950 --> 00:07:35,230
 membantu dalam memberikan pendedahan dan juga kesedaran
 
-173
-00:07:49,680 --> 00:07:53,590
+163
+00:07:35,230 --> 00:07:39,140
 tentang cara melindungi hak serta hasil karya mereka.
 
-174
-00:07:53,680 --> 00:07:56,080
+164
+00:07:39,230 --> 00:07:41,630
 Dan ketiga, dari sudut undang-undang.
 
-175
-00:07:56,080 --> 00:07:57,600
+165
+00:07:41,630 --> 00:07:43,150
 Undang-undang harta intelek kita,
 
-176
-00:07:57,600 --> 00:07:58,920
+166
+00:07:43,150 --> 00:07:44,470
 macam di kebanyakan negara,
 
-177
-00:07:58,920 --> 00:08:02,400
+167
+00:07:44,470 --> 00:07:47,950
 dibina dengan andaian bahawa pencipta ialah manusia.
 
-178
-00:08:02,400 --> 00:08:05,300
+168
+00:07:47,950 --> 00:07:50,850
 Bila AI terlibat, persoalan pemilikan
 
-179
-00:08:05,300 --> 00:08:07,260
+169
+00:07:50,850 --> 00:07:52,810
 dan tanggungjawab jadi tak jelas.
 
-180
-00:08:07,260 --> 00:08:10,280
+170
+00:07:52,810 --> 00:07:55,830
 Ini cabaran yang perlu ditangani oleh pembuat dasar.
 
-181
-00:08:10,420 --> 00:08:12,790
+171
+00:07:55,970 --> 00:07:58,340
 Tapi saya rasa ini juga satu
 
-182
-00:08:12,790 --> 00:08:14,450
+172
+00:07:58,340 --> 00:08:00,000
 peluang yang besar untuk kita.
 
-183
-00:08:14,450 --> 00:08:17,890
+173
+00:08:00,000 --> 00:08:03,440
 Kalau kita jelas tentang peraturan di mana,
 
-184
-00:08:17,890 --> 00:08:20,770
+174
+00:08:03,440 --> 00:08:06,320
 jadi AI boleh bantu memperkenalkan batik Malaysia ke
 
-185
-00:08:20,770 --> 00:08:24,230
+175
+00:08:06,320 --> 00:08:09,780
 pasaran antarabangsa tanpa mengorbankan keasliannya.
 
-186
-00:08:24,360 --> 00:08:27,020
+176
+00:08:09,910 --> 00:08:12,570
 Saya setuju, dan AI juga boleh dimanfaatkan
 
-187
-00:08:27,020 --> 00:08:28,880
+177
+00:08:12,570 --> 00:08:14,430
 untuk memelihara warisan budaya,
 
-188
-00:08:28,880 --> 00:08:32,520
+178
+00:08:14,430 --> 00:08:18,070
 contohnya dengan mendokumentasikan motif batik
 
-189
-00:08:32,520 --> 00:08:36,060
+179
+00:08:18,070 --> 00:08:21,610
 tradisional dalam bentuk digital supaya dapat disimpan
 
-190
-00:08:36,060 --> 00:08:39,060
+180
+00:08:21,610 --> 00:08:24,610
 dan juga diwarisi oleh generasi akan datang.
 
-191
-00:08:39,060 --> 00:08:42,510
+181
+00:08:24,610 --> 00:08:28,060
 Namun, komuniti asal juga perlulah dilibatkan dalam
 
-192
-00:08:42,510 --> 00:08:46,430
+182
+00:08:28,060 --> 00:08:31,980
 proses tersebut dan diberikan pengiktirafan sewajarnya.
 
-193
-00:08:48,620 --> 00:08:50,700
+183
+00:08:34,170 --> 00:08:36,250
 Baik, jadi kita pun dah sampai
 
-194
-00:08:50,700 --> 00:08:52,160
+184
+00:08:36,250 --> 00:08:37,710
 di penghujung perbincangan.
 
-195
-00:08:52,160 --> 00:08:55,020
+185
+00:08:37,710 --> 00:08:40,570
 Jadi saya nak minta setiap panel bagi satu cadangan.
 
-196
-00:08:55,020 --> 00:08:56,900
+186
+00:08:40,570 --> 00:08:42,450
 So Ameera, boleh bagi cadangan?
 
-197
-00:08:56,990 --> 00:08:59,210
+187
+00:08:42,540 --> 00:08:44,760
 Cadangan saya agak ringkas tapi inilah,
 
-198
-00:08:59,210 --> 00:09:02,070
+188
+00:08:44,760 --> 00:08:47,620
 untuk pereka-pereka muda pada hari ini.
 
-199
-00:09:02,070 --> 00:09:05,600
+189
+00:08:47,620 --> 00:08:51,150
 Saya nak minta untuk mereka daftarkan reka
 
-200
-00:09:05,600 --> 00:09:08,260
+190
+00:08:51,150 --> 00:08:53,810
 bentuk mereka dan simpan rekod proses kreatif,
 
-201
-00:09:08,260 --> 00:09:11,480
+191
+00:08:53,810 --> 00:08:57,030
 termasuk bahagian mana yang dibantu oleh AI dan bahagian
 
-202
-00:09:11,480 --> 00:09:14,480
+192
+00:08:57,030 --> 00:09:00,030
 mana yang dibuat oleh hasil air tangan sendiri.
 
-203
-00:09:14,480 --> 00:09:16,600
+193
+00:09:00,030 --> 00:09:02,150
 Di mana rekod-rekod ni sangat penting kalau
 
-204
-00:09:16,600 --> 00:09:19,310
+194
+00:09:02,150 --> 00:09:04,860
 timbul pertikaian pemilikan di masa akan datang.
 
-205
-00:09:19,310 --> 00:09:21,570
+195
+00:09:04,860 --> 00:09:07,120
 Baik, Mei pula, apa cadangan Mei?
 
-206
-00:09:21,570 --> 00:09:24,830
+196
+00:09:07,120 --> 00:09:10,380
 Pada pandangan saya pula sebagai pengguna AI,
 
-207
-00:09:24,830 --> 00:09:28,110
+197
+00:09:10,380 --> 00:09:13,660
 kita kenalah ada sikap jujur dan juga bertanggungjawab.
 
-208
-00:09:28,110 --> 00:09:31,330
+198
+00:09:13,660 --> 00:09:16,880
 Contohnya kita perlulah nyatakan dengan jelas kalau
 
-209
-00:09:31,330 --> 00:09:34,530
+199
+00:09:16,880 --> 00:09:20,080
 ada sesuatu reka bentuk dihasilkan dengan bantuan AI.
 
-210
-00:09:34,530 --> 00:09:37,410
+200
+00:09:20,080 --> 00:09:22,960
 Selain itu, kita juga kenalah hormat hasil karya
 
-211
-00:09:37,410 --> 00:09:40,410
+201
+00:09:22,960 --> 00:09:25,960
 orang lain dengan tak gunakan AI untuk meniru
 
-212
-00:09:40,410 --> 00:09:42,730
+202
+00:09:25,960 --> 00:09:28,280
 motif ataupun reka bentuk khusus milik tukang
 
-213
-00:09:42,730 --> 00:09:45,570
+203
+00:09:28,280 --> 00:09:31,120
 batik dan juga jenama tertentu tanpa kebenaran,
 
-214
-00:09:45,570 --> 00:09:49,210
+204
+00:09:31,120 --> 00:09:34,760
 sebab ini sangatlah penting bagi menjaga keaslian karya
 
-215
-00:09:49,210 --> 00:09:53,290
+205
+00:09:34,760 --> 00:09:38,840
 dan juga menghargai kreativiti penghasil orang asal.
 
-216
-00:09:53,430 --> 00:09:56,170
+206
+00:09:38,980 --> 00:09:41,720
 Dan cadangan saya bagi pihak komuniti warisan,
 
-217
-00:09:56,170 --> 00:09:59,030
+207
+00:09:41,720 --> 00:09:44,580
 pembuat dasar perlu libatkan komuniti tukang
 
-218
-00:09:59,030 --> 00:10:01,630
+208
+00:09:44,580 --> 00:09:47,180
 batik dalam rangka garis panduan penggunaan AI,
 
-219
-00:10:01,630 --> 00:10:04,850
+209
+00:09:47,180 --> 00:09:50,400
 supaya motif tradisional dilindungi dan komuniti
 
-220
-00:10:04,850 --> 00:10:07,210
+210
+00:09:50,400 --> 00:09:52,760
 asal dapat pengiktirafan yang sewajarnya.
 
-221
-00:10:07,210 --> 00:10:10,640
+211
+00:09:52,760 --> 00:09:56,190
 Sebagai rumusan, AI sebenarnya bukan musuh kepada batik.
 
-222
-00:10:10,640 --> 00:10:12,680
+212
+00:09:56,190 --> 00:09:58,230
 Dia boleh jadi alat yang percepatkan
 
-223
-00:10:12,680 --> 00:10:14,940
+213
+00:09:58,230 --> 00:10:00,490
 reka bentuk dan buka pasaran baru.
 
-224
-00:10:14,940 --> 00:10:17,220
+214
+00:10:00,490 --> 00:10:02,770
 Tapi persoalan siapa pemilik motif yang
 
-225
-00:10:17,220 --> 00:10:19,960
+215
+00:10:02,770 --> 00:10:05,510
 dijana AI masih belum ada jawapan mudah.
 
-226
-00:10:19,960 --> 00:10:22,400
+216
+00:10:05,510 --> 00:10:07,950
 Yang pasti, keseimbangan antara inovasi,
 
-227
-00:10:22,400 --> 00:10:23,800
+217
+00:10:07,950 --> 00:10:09,350
 hak pencipta dan penghormatan
 
-228
-00:10:23,800 --> 00:10:25,540
+218
+00:10:09,350 --> 00:10:11,090
 terhadap warisan mesti dijaga.
 
-229
-00:10:25,680 --> 00:10:27,200
+219
+00:10:11,230 --> 00:10:12,750
 Jadi terima kasih kepada Ameera dan
 
-230
-00:10:27,200 --> 00:10:28,800
+220
+00:10:12,750 --> 00:10:14,350
 Mei atas perkongsian yang bernas,
 
-231
-00:10:28,800 --> 00:10:31,170
+221
+00:10:14,350 --> 00:10:16,720
 dan terima kasih kepada semua pendengar.
 
-232
-00:10:31,170 --> 00:10:33,750
+222
+00:10:16,720 --> 00:10:19,300
 Senarai rujukan dan alat AI yang digunakan dalam
 
-233
-00:10:33,750 --> 00:10:36,710
+223
+00:10:19,300 --> 00:10:22,260
 penghasilan podcast ini dipaparkan di skrin.
 
-234
-00:10:36,710 --> 00:10:39,010
+224
+00:10:22,260 --> 00:10:24,560
 Jadi jumpa lagi dalam episod akan datang.
 
-235
-00:10:39,010 --> 00:10:40,230
+225
+00:10:24,560 --> 00:10:25,780
 Assalamualaikum dan salam sejahtera.
 
-236
-00:10:40,230 --> 00:10:44,700
+226
+00:10:25,780 --> 00:10:30,250
 Terima kasih semua.

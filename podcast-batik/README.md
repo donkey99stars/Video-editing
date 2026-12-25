@@ -5,6 +5,7 @@
 - `graphics/` tema, motif dan frontpage (`cover.html`), komposisi pratonton (`preview.html`)
 - `audio/` senarai SFX pratonton
 - `previews/` pratonton, `exports/` video akhir (video tidak dimasukkan ke git) dan sari kata .srt
+- Intro: `graphics/cover.js`, muzik `tools/intro_music.py`; peningkatan video: `tools/enhance.py` (Real-ESRGAN)
 - Video akhir: `graphics/final.html` > `tools/render_all.sh`, audio: `tools/mix_final.py`
 - `tools/` urutan: `asr_*.py` > `align.py` > `edl.py` > `cutaudio.py` > `render.js` + `mix.py`
 

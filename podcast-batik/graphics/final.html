@@ -22,7 +22,7 @@
 document.getElementById('wm').insertAdjacentHTML('beforebegin',coverHTML());
 const $=q=>document.querySelector(q),ui=$('#ui'),fx=$('#fx').getContext('2d'),bg=$('#bg').getContext('2d');
 const E=Object.fromEntries(EDL.map(p=>[p.label,p])),TALK=EDL.at(-1).end,END=TALK+15,SPK={AMEERA:'L',MEI:'M',AINA:'A'};
-const COV=E.hook_aina.end+.25,COVE=E.b0.start-.35,BODY=EDL.filter(p=>/^b/.test(p.label)),BW=BODY.flatMap(p=>p.words);
+const COV=0,COVE=HIT-.05,BODY=EDL.filter(p=>/^b/.test(p.label)),BW=BODY.flatMap(p=>p.words);
 const wt=(l,s)=>(E[l].words.find(w=>w.w.toLowerCase().startsWith(s))||{a:1e9}).a;
 // time of a word inside the sentence that starts with `sen`; 'END' = sentence end
 function at(sen,w,n=0){const i=SEGS.findIndex(s=>s.startsWith(sen));if(i<0)throw Error('seg '+sen);const ws=BW.filter(x=>x.seg==i);if(!w)return ws[0].a;if(w=='END')return ws.at(-1).b;const m=ws.filter(x=>x.w.toLowerCase().replace(/^["(]/,'').startsWith(w));if(!m[n])throw Error('word '+w+' in '+sen);return m[n].a}
@@ -107,15 +107,15 @@ const refs=(w,z=1)=>REF.map(([a,b],i)=>`<div style="width:${w}px;margin-bottom:$
 const RF=at('Senarai rujukan');panel('A',RF,at('Jadi jumpa')-.1,t=>title(t,414,RF-.2,'Rujukan',48)+div(414,124,`opacity:${cl((t-RF)/.3)}`,refs(780,1.1)));
 // ---------- stingers
 const ST=[['b1','Bahagian 1','Batik bertemu AI'],['b2','Bahagian 2','Pereka lwn<br>pengguna AI'],['b3','Bahagian 3','Suara yang<br>selalu dilupakan'],['b4','Bahagian 4','Kenapa penting<br>untuk Malaysia?'],['b5','Bahagian 5','Satu cadangan']].map(([l,k,h])=>({a:E[l].start-2.15,b:E[l].start,k,h}));
-ST.forEach(s=>{sf(s.a,'whoosh-cinematic',-16);sf(s.a+.45,'gong',-20,0,4)});
-[[E.hook_ameera.start-.12,'whoosh-short',-16,0,1],[wt('hook_aina','ai'),'sparkle',-20,0,1.8],[COV-1.3,'riser',-20,8.6,1.4],[COV,'impact-bass-1',-11,0,2.1],[COV+2.4,'sparkle',-19,0,1.8],[E.b0.start-.75,'whoosh',-17,0,1],[TALK+.2,'whoosh',-19,0,1],[TALK+9,'sparkle',-20,0,1.8]].forEach(x=>sf(...x));
+ST.forEach(s=>sf(s.a,'whoosh-short',-19,0,1));
+[[CAST-.36,'whoosh-short',-17,0,1],[HIT-.05,'whoosh',-18,0,1],[TALK+.2,'whoosh',-19,0,1],[TALK+9,'sparkle',-20,0,1.8]].forEach(x=>sf(...x));
 // ---------- layouts
 const OFF={L:[1330,60,452,254],M:[1330,330,452,254],A:[-340,28,300,520]};
 const LAY={mei:{M:[0,0,1280,720],L:[1290,0,1280,720],A:OFF.A},ameera:{L:[0,0,1280,720],M:[-1290,0,1280,720],A:OFF.A},aq:{A:[90,36,312,540],L:[-1300,0,1280,720],M:[-1300,0,1280,720]},
  A0:{A:[262,28,300,520],L:[578,28,440,252],M:[578,296,440,252]},A1:{A:[64,28,300,520],L:[1330,28,440,252],M:[1330,296,440,252]},
  L0:{L:[64,28,860,520],M:[944,28,272,190],A:[944,238,272,310]},L1:{L:[64,28,560,330],M:[64,374,322,190],A:[402,374,222,190]},
  M0:{M:[64,28,860,520],L:[944,28,272,190],A:[944,238,272,310]},M1:{M:[64,28,560,330],L:[64,374,322,190],A:[402,374,222,190]}};
-const CUE=[[0,'mei',1],[E.hook_ameera.start,'ameera',1],[E.hook_aina.start-.05,'aq',1],[COVE-.5,'A0',1]];
+const CUE=[[0,'A0',1]];
 {let turns=[];for(const p of BODY){let lead=ST.some(s=>s.b==p.start)?1.0:.2,f=1;for(const w of p.words){const s=SPK[w.spk]||'A';if(f||turns.at(-1).s!=s){turns.push({s,t:w.a-(f?lead:.2),f});f=0}}}
  turns.forEach((x,i)=>x.e=turns[i+1]?turns[i+1].t:TALK);turns=turns.filter((x,i)=>!i||x.e-x.t>1);
  PAN.sort((a,b)=>a.a-b.a);PAN.forEach((p,i)=>{const n=PAN[i+1];if(n&&n.spk==p.spk&&n.a-p.b<1.2)p.b=n.a+.02});
@@ -135,30 +135,35 @@ const CAPS=[];for(const p of EDL){let c=[];const big=p.label.startsWith('hook'),
  for(const w of p.words){if(q.length&&q.at(-1).spk!=w.spk)out();q.push(w);const l=q.map(x=>x.w).join(' ').length;if(/[.?]$/.test(w.w)&&!/^Dr\.$/.test(w.w)||(/,$/.test(w.w)&&l>(big?14:26)))out()}out()}
 CAPS.forEach((c,i)=>{const n=CAPS[i+1];c.b=Math.min(n?n.a:1e9,Math.max(c.b+.35,c.a+.7))});
 CAPS.at(-1).b=TALK;
-function cap(t){const c=CAPS.find(c=>t>=c.a&&t<c.b),el=$('#cap');if(!c||(t>COV-.2&&t<COVE)||t>TALK+.1){el.innerHTML='';return}el.className=c.big?'big':'';let hits=0;const h=c.ws.map(w=>KEY.test(w.w)&&hits++<3?`<b>${w.w}</b>`:w.w).join(' ');el.innerHTML=c.big?`<span class=x>${h}</span>`:`<div class=n>${h}</div>`}
+function cap(t){const c=CAPS.find(c=>t>=c.a&&t<c.b),el=$('#cap');if(!c||t<COVE||t>TALK+.1){el.innerHTML='';return}el.className=c.big?'big':'';let hits=0;const h=c.ws.map(w=>KEY.test(w.w)&&hits++<3?`<b>${w.w}</b>`:w.w).join(' ');el.innerHTML=c.big?`<span class=x>${h}</span>`:`<div class=n>${h}</div>`}
 function border(g){for(let i=0;i<27;i++){const x=i*50;g.fillStyle=[C.mengkudu,C.daun,C.kunyit][i%3];g.beginPath();g.moveTo(x-23,720);g.quadraticCurveTo(x-20,704,x,690);g.quadraticCurveTo(x+20,704,x+23,720);g.fill();g.strokeStyle=C.lilin;g.lineWidth=2;g.stroke()}}
 const LT=[['Saya Aina','','Nur Aina Safia binti Jelatulah','Pengacara',0],['Terima kasih, Aina','','Nur Ameera Nadia binti Mohd Ali','Pereka dan usahawan batik muda',1],['Hai semua','','Mei Lisya a/p Malitou','Pengguna teknologi AI',1]].map(([s,w,n,r,m])=>({a:at(s),b:Math.max(at(s,'END')+.2,at(s)+2.6),n,r,m}));LT[2].b=at('Hai semua','END')+.15;
+let ca;{const c=document.createElement('canvas');c.width=1920;c.height=1080;c.style.cssText='position:absolute;inset:0;width:1280px;height:720px;z-index:10';ui.after(c);ca=c.getContext('2d');ca.scale(1.5,1.5)}
 let fx2;{const c=document.createElement('canvas');c.width=1280;c.height=720;c.style.cssText='position:absolute;inset:0;z-index:4';ui.after(c);fx2=c.getContext('2d')}
+// every part gets its own ground colour, all taken from batik dyes
+const SEC=[{bg:'#427A9F',panel:'#17405A',ring:'#FFD84D'},{bg:'#EFA92B',panel:'#17405A',ring:'#D3182B'},{bg:'#D94A3D',panel:'#3A1638',ring:'#FFD84D'},{bg:'#3E8456',panel:'#123A34',ring:'#FFD84D'},{bg:'#A23C78',panel:'#3A1638',ring:'#FFD84D'},{bg:'#1F8C94',panel:'#123F52',ring:'#FFD84D'}];
+const secAt=t=>{let i=0;ST.forEach((s,k)=>{if(t>=s.a+.75)i=k+1});return t>=TALK?0:i};let _sec=-1,_cast;
+function setSec(i){if(i==_sec)return;_sec=i;const c=SEC[i],r=document.documentElement.style;C.nila=c.bg;TH.panel=c.panel;r.setProperty('--bg',c.bg);r.setProperty('--panel',c.panel);r.setProperty('--sb',c.panel);r.setProperty('--capbg',c.panel);r.setProperty('--ring',c.ring)}
 async function render(t){
+ if(!_cast)_cast=loadCast(CUT);await _cast;setSec(secAt(t));ca.clearRect(0,0,1280,720);
  bg.fillStyle=C.nila;bg.fillRect(0,0,1280,720);lattice(bg,.62);border(bg);fx.globalAlpha=1;fx.clearRect(0,0,1280,720);fx2.clearRect(0,0,1280,720);let h='';const st=srcTime(t);let act=null;for(const c of CAPS)if(t>=c.a&&t<c.b)act=SPK[c.ws[0].spk];
  const all=t>at('Terima kasih semua')-.05&&t<TALK;
  for(const p of PAN)if(t>=p.a&&t<p.b){const a=io((t-p.a)/.4)*cl((p.b-t)/.2),r=RG[p.spk];bg.globalAlpha=a;bg.fillStyle=TH.panel;bg.beginPath();bg.roundRect(...r,16);bg.fill();bg.globalAlpha=1;fx.globalAlpha=1;$('#fx').style.opacity=1;h+=`<div style="opacity:${a}">${p.draw(t,a)}</div>`;fx.globalAlpha=1;if(a<1&&t>p.a+.5){fx.save();fx.globalCompositeOperation='destination-in';fx.globalAlpha=a;fx.fillStyle='#000';fx.fillRect(0,0,1280,720);fx.restore()}fx2.canvas.style.opacity=a}
  const main=CUE[NOW(t)][1][0],pk=t>COVE?punch(t):0,jobs=[];
- for(const id of'LMA'){const e=$('#'+id),r=rect(id,t),im=e.firstChild,full=r[2]>=1280,on=all||act==id;e.style.cssText=`left:${r[0]}px;top:${r[1]}px;width:${r[2]}px;height:${r[3]}px;border-radius:${full?0:16}px;box-shadow:${on&&!full?'0 0 0 4px var(--acc)':'0 0 0 2px color-mix(in srgb,var(--ink) 33%,transparent)'}`;e.classList.toggle('on',on);
+ for(const id of'LMA'){const e=$('#'+id),r=rect(id,t),im=e.firstChild,full=r[2]>=1280,on=all||act==id;e.style.cssText=`left:${r[0]}px;top:${r[1]}px;width:${r[2]}px;height:${r[3]}px;border-radius:${full?0:16}px;box-shadow:${on&&!full?'0 0 0 5px var(--ring)':'0 0 0 2px color-mix(in srgb,var(--ink) 33%,transparent)'}`;e.classList.toggle('on',on);
   const lt=LT.find(l=>t>l.a&&t<l.b);e.querySelector('.tag').style.cssText=lt&&main==id&&t>COVE?'opacity:0':full?'left:28px;top:28px;bottom:auto;font-size:24px':'';
   const vis=r[0]<1280&&r[0]+r[2]>0&&t<TALK+.8;e.style.display=vis?'':'none';im.style.objectPosition=id=='A'&&r[2]/r[3]>.8?'50% 42%':id=='A'?'50% 60%':r[2]/r[3]<1.7?'46% 50%':'50% 50%';
-  let z=1;if(full){const s=id=='M'?0:E.hook_ameera.start;z=1.02+.05*io((t-s)/7);if(id=='L'&&t>wt('hook_ameera','ai'))z+=.09}else if(id==main)z=1+.13*pk;im.style.transform=`scale(${z})`;im.style.transformOrigin='46% 38%';
+  let z=1;if(full){const s=0;z=1.02+.05*io((t-s)/7);}else if(id==main)z=1+.13*pk;else z=1;im.style.transform=`scale(${z})`;im.style.transformOrigin='46% 38%';
   if(vis){const f=FR+id+'/'+String(Math.floor(st*16+.001)).padStart(6,'0')+'.jpg';if(im.dataset.f!=f){im.dataset.f=f;im.src=f;jobs.push(im.decode().catch(()=>console.log('missing '+f)))}}}
- if(t>=E.hook_aina.start-.05&&t<COV+.3){const a=E.hook_aina.start,u=cl((t-a)/1.6),d=cl((t-a-.7)/1),q=wt('hook_aina','ai'),px=io((t-q)/.6),X=860,Y=290,Z=2;fx.save();fx.beginPath();fx.rect(500,0,X-500+400*(1-px),600);fx.clip();drawMotif(fx,'raya',X,Y,Z,u,d);fx.restore();if(px>0){fx.save();fx.beginPath();fx.rect(X+400*(1-px),0,500,600);fx.clip();pixelMotif(fx,'raya',X,Y,Z,20);fx.restore()}}
- const cv=$('#cv');if(t>=COV&&t<COVE){cv.style.display='';cv.style.opacity=cl((t-COV)/.2);coverDraw(t-COV)}else cv.style.display='none';
+ const cv=$('#cv');if(t<CAST+.12){cv.style.display='';coverDraw(t)}else{cv.style.display='none';$('#tv').style.display='none'}castDraw(ca,t);ca.canvas.style.display=t>CAST-.4&&t<HIT+1?'':'none';
  for(const l of LT)if(t>l.a&&t<l.b)h+=`<div class=abs id=lt style="${l.m?'left:40px;':''}clip-path:inset(0 ${100-100*ez((t-l.a)/.4)*ez((l.b-t)/.25)}% 0 0)"><div style="font:800 32px var(--disp)">${l.n}</div><div style="font:700 20px PJ">${l.r}</div></div>`;
- for(const s of ST)if(t>s.a&&t<s.b+.35){const k=io((t-s.a)/.7),o=1-io((t-s.b+.1)/.4),z0=s.a;fx2.canvas.style.opacity=1;const g=fx2;g.save();g.beginPath();const Q=1500*k;for(let i=0;i<=72;i++){const an=i/72*6.2832,r=Q*(1+.05*Math.sin(an*7+1)+.03*Math.sin(an*13));g[i?'lineTo':'moveTo'](640+r*Math.cos(an),360+r*Math.sin(an))}g.clip();if(o<1){g.beginPath();g.rect(0,0,1280,720*o);g.clip()}
-  g.fillStyle=TH.sting;g.fillRect(0,0,1280,720);g.globalAlpha=.5;drawMotif(g,'larat',1060,240,2.5,cl((t-z0-.2)/1),0);drawMotif(g,'larat',820,640,1.8,cl((t-z0-.2)/1),0,{r:3.1});g.restore();
-  if(t>z0+.45&&o>.75)h+=`<div style="position:absolute;z-index:9">`+div(120,232,`white-space:nowrap;font:700 30px PJ;color:var(--stl);opacity:${cl((t-z0-.45)/.2)}`,s.k)+div(120,276,`white-space:nowrap;font-size:104px;line-height:1;${wipe(t,z0+.5)}`,s.h,'bgf')+'</div>'}
+ for(const s of ST)if(t>s.a&&t<s.b+.35){const k=io((t-s.a)/.7),o=1-io((t-s.b+.1)/.4),z0=s.a;fx2.canvas.style.opacity=1;const g=fx2;[[0,K.mari],[.09,K.red],[.18,K.cream]].forEach(([q,f])=>{const r=1500*io((t-s.a-q+.12)/.7);if(r>0&&k<1){g.fillStyle=f;blob(g,640,360,r);g.fill()}});g.save();g.beginPath();const Q=1500*io((t-s.a-.15)/.6);for(let i=0;i<=72;i++){const an=i/72*6.2832,r=Q*(1+.05*Math.sin(an*7+1)+.03*Math.sin(an*13));g[i?'lineTo':'moveTo'](640+r*Math.cos(an),360+r*Math.sin(an))}g.clip();if(o<1){g.beginPath();g.rect(0,0,1280,720*o);g.clip()}
+  const SI=ST.indexOf(s)+1,yl=SI==1;g.fillStyle=SEC[SI].bg;rays(g,1010,360,t*.12,SEC[SI].bg,['','#F7C04E','#E5695A','#54996B','#B85690','#36A2A8'][SI]);g.fillStyle=yl?K.red:K.mari;blob(g,1010,360,250*back((t-z0-.4)/.4));g.fill();mic(g,1010,330+(1-back((t-z0-.47)/.4))*600,.86*(1+.04*Math.exp(-5*((t-z0-.47+9*BEAT)%BEAT)/BEAT)),.1);g.globalAlpha=.28;drawMotif(g,'larat',300,610,1.7,cl((t-z0-.2)/1),0,{r:3.1});g.restore();
+  if(t>z0+.45&&o>.75)h+=`<div style="position:absolute;z-index:9">`+div(120,232,`white-space:nowrap;font:800 30px PJ;color:${s==ST[0]?'#12303F':'#FFE27A'};opacity:${cl((t-z0-.45)/.2)}`,s.k)+div(120,276,`white-space:nowrap;font-size:104px;line-height:1;color:${s==ST[0]?'#12303F':'#fff'};${wipe(t,z0+.47,.35)}`,s.h,'bgf')+'</div>'}
  // closing cards
  if(t>TALK){const a=io((t-TALK-.1)/.5),g=fx2;fx2.canvas.style.opacity=1;const e1=TALK+9;g.globalAlpha=a;g.fillStyle=t<e1?TH.panel:C.nila;g.fillRect(0,0,1280,720);g.globalAlpha=1;
-  if(t<e1)h+=`<div id=ref style="opacity:${a}">`+title(t,80,TALK+.3,'Rujukan',52)+div(80,122,'',refs(1120,1.05))+title(t,80,TALK+.5,'Penggunaan AI',408)+div(80,476,'width:1120px;font:600 21px/1.5 PJ','<b>Skrip:</b> dirangka dengan bantuan Claude (Anthropic) dan disunting oleh ahli kumpulan.<br><b>Transkripsi, suntingan dan grafik bergerak:</b> Claude (Anthropic), Whisper dan Omnilingual ASR.<br><b>Muzik:</b> dijana dengan ElevenLabs Sound Effects. <b>Kesan bunyi:</b> Pixabay.<br><b>Suara dan video penutur:</b> rakaman asal ahli kumpulan.')+'</div>';
-  else{const k=t-e1;lattice(g,.62);drawMotif(g,'daun',250,540,1.15,cl(k/1.4),cl((k-.6)/1),{r:-2.1});drawMotif(g,'daun',1040,540,1.15,cl(k/1.4),cl((k-.6)/1),{r:2.1});drawMotif(g,'raya',150,600,1.7,cl(k/1.6),cl((k-.7)/1));drawMotif(g,'raya',1130,600,1.7,cl(k/1.6),cl((k-.7)/1),{r:.3});
+  if(t<e1)h+=`<div id=ref style="opacity:${a}">`+title(t,80,TALK+.3,'Rujukan',52)+div(80,122,'',refs(1120,1.05))+title(t,80,TALK+.5,'Penggunaan AI',408)+div(80,472,'width:1120px;font:600 21px/1.5 PJ','<b>Skrip:</b> dirangka dengan bantuan Claude (Anthropic) dan disunting oleh ahli kumpulan.<br><b>Transkripsi, suntingan dan grafik bergerak:</b> Claude (Anthropic), Whisper dan Omnilingual ASR.<br><b>Peningkatan kualiti video:</b> Real-ESRGAN. <b>Kesan bunyi:</b> Pixabay.<br><b>Muzik:</b> intro dijana dengan kod oleh Claude, latar dijana dengan ElevenLabs Sound Effects.<br><b>Suara dan video penutur:</b> rakaman asal ahli kumpulan.')+'</div>';
+  else{const k=t-e1;rays(g,640,375,t*.1,K.mari,K.mari2);lattice(g,.45);drawMotif(g,'daun',250,540,1.15,cl(k/1.4),cl((k-.6)/1),{r:-2.1});drawMotif(g,'daun',1040,540,1.15,cl(k/1.4),cl((k-.6)/1),{r:2.1});drawMotif(g,'raya',150,600,1.7,cl(k/1.6),cl((k-.7)/1));drawMotif(g,'raya',1130,600,1.7,cl(k/1.6),cl((k-.7)/1),{r:.3});
    g.fillStyle=TH.panel;g.beginPath();g.roundRect(330,250,620,250,18);g.fill();h+=`<div id=ref><div class=logos style="opacity:${cl(k/.4)};top:60px">${LOGO.map((l,i)=>`<img src="logo/${l}.png" style="height:${LH[i]}px">`).join('')}</div>`+div(330,284,`width:620px;text-align:center;font-size:92px;line-height:1;${wipe(t,e1+.2)}`,'Terima kasih','bgf')+div(330,396,`width:620px;text-align:center;font:700 26px/1.4 PJ;color:var(--acc);opacity:${cl((k-.6)/.4)}`,'Motif Siapa?<br>Batik, AI dan Harta Intelek')+'</div>'}
   if(t>END-1){g.globalAlpha=1;document.body.style.filter=`brightness(${cl((END-.1-t)/.9)})`}}
  else document.body.style.filter='';

@@ -51,7 +51,7 @@ let _lat;function lattice(g,alpha,shift=0){if(!_lat){const s=84,c=document.creat
   [[0,0],[s,0],[0,s],[s,s]].forEach(([x,y])=>fl(x,y,0));fl(s/2,s/2,0);
   [[s/2,0],[0,s/2],[s,s/2],[s/2,s]].forEach(([x,y])=>{h.beginPath();h.arc(x,y,2.6,0,7);h.fill();for(let i=0;i<8;i++){h.beginPath();h.arc(x+8*Math.cos(i*.785),y+8*Math.sin(i*.785),1.1,0,7);h.fill()}});_lat=c}
  g.save();g.globalAlpha=alpha;g.translate(-shift%84,-shift*.6%84);const p=g.createPattern(_lat,'repeat');p.setTransform(new DOMMatrix().scale(.5));g.fillStyle=p;g.fillRect(-90,-90,1500,960);g.restore()}
-const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>{x=cl(x);return 1-Math.pow(1-x,3)},io=x=>{x=cl(x);return x*x*(3-2*x)},back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>{x=cl(x);return 1-Math.pow(1-x,3)},io=x=>{x=cl(x);return x*x*(3-2*x)},back=x=>{x=cl(x);const c=1.7;return Math.max(0,1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2))};
 // u: 0..1 wax progress, dye: 0..1 colour bleed
 function drawMotif(g,name,x,y,s,u,dye,o={}){g.save();g.translate(x,y);g.rotate(o.r||0);g.scale(s,s);g.lineCap=g.lineJoin='round';const A=g.globalAlpha;
  for(const q of MOTIF[name]){const k=cl((u*1.0-q.delay*.72)/(q.dur*.72));

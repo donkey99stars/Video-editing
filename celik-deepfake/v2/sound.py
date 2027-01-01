@@ -70,4 +70,4 @@ for s in SC:
         v=mono(['-i',f"{DL}/{s['audio']}",'-af','highpass=f=80,loudnorm=I=-15:TP=-1.5:LRA=9'],0);i=int((s['s']+s['lead'])*SR);V[i:i+len(v)]+=v[:N-i]
 # muzik dinormalkan berasingan, suara di atas
 g=10**(-5/20);out=mix*g*.84+V*.71
-p=sp.Popen(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af','alimiter=limit=0.7:level=0','-c:a','aac','-b:a','192k',OUT],stdin=sp.PIPE);p.communicate(out.T.astype(np.float32).tobytes());assert p.returncode==0
+p=sp.Popen(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af','aresample=192000,alimiter=limit=0.56:attack=2:release=60:level=0,aresample=48000','-c:a','aac','-b:a','256k',OUT],stdin=sp.PIPE);p.communicate(out.T.astype(np.float32).tobytes());assert p.returncode==0
